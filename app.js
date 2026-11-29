@@ -99,6 +99,7 @@ function pairs(name) {
 const pairChip = m => `<span class="pair${(m.b && m.b.potm) || (m.w && m.w.potm) ? " potm" : ""}" title="${tip((m.b && m.b.potm) ? m.b : (m.w && m.w.potm) ? m.w : (m.b || m.w))}"><i>${esc(fdate(m.date).slice(5))}<em>v ${esc(m.opp || "?")}</em></i>` +
   `<span class="chip ${m.b ? cls(m.b.runs) : "none"}">${m.b ? m.b.runs + (m.b.out ? "" : "*") : "–"}</span>` +
   `<span class="chip ${m.w ? (m.w.wkts >= 3 ? "hi" : "") : "none"}">${m.w ? m.w.wkts + "/" + m.w.runs : "–"}</span></span>`;
+const regRole = n => { for (const c of ((window.IPL_REGISTERED || {}).countries || [])) for (const x of c.pl) if (x[0] === n) return x[1]; };
 function detail(name, all) {
   const rows = new Map();
   let seen = {};   // data without innings numbers (Tests): the 2nd entry with the same key is the 2nd innings, not a duplicate
@@ -111,7 +112,7 @@ function detail(name, all) {
   list(name, "bowl").forEach(i => { const m = get(i); m.bowl = `${i.wkts}/${i.runs}`; m.bowlT = bowlTier(i.wkts, i.runs, i.overs); m.overs = i.overs; if (i.potm) m.potm = true; });
   const ms = [...rows.values()].sort((x, y) => (y.date || "").localeCompare(x.date || "") || (y.inn || 0) - (x.inn || 0));
   if (!ms.length) return `<div class="empty">No recent matches found for ${esc(name)}${fmt !== "ALL" ? " in " + fmt : ""} yet.</div>`;
-  const role = ((R.players.find(p => p.name === name)) || {}).role;
+  const role = ((R.players.find(p => p.name === name)) || {}).role || regRole(name);
   const shown = all ? ms.slice(0, 30) : ms.slice(0, 5);
   const vs = m => esc(m.team ? m.team + " vs " + (m.opp || "?") : "vs " + (m.opp || "?"));
   const fm = m => esc((m.fmt || "–") + (m.no ? " # " + m.no : "") + (m.inn ? " · inns " + m.inn : ""));
@@ -316,10 +317,16 @@ function renderAuction(main) {
     const pc = n => (n * 100 / G.total).toFixed(1) + "%";
     rg.innerHTML = `<h3>Registered players by nationality</h3><p class="au-as">${G.total.toLocaleString("en-GB")} players registered for the auction (${esc(G.asof)})</p>` +
       `<div class="rg-sum"><div><b>${G.indian}</b><span>Indian<small>${G.capped.india} capped · ${G.uncapped.india} uncapped</small></span></div><div><b>${G.overseas}</b><span>Overseas<small>${G.capped.overseas} capped · ${G.uncapped.overseas} uncapped · ${G.associate} associate</small></span></div></div>` +
-      `<div class="au-scroll"><table><thead><tr><th>Nationality</th><th>Players</th><th>Share</th><th class="rg-ph">Major Players Registered</th></tr></thead><tbody>` +
-      G.countries.map(c => `<tr style="--c:${c.col};--ink:${ink(c.col)}" class="${c.n === "India" ? "rg-in" : ""}"><th scope="row"><span class="rg-fl">${flag(c.c)}</span>${esc(c.n)}</th><td class="au-money"><span>${c.k}</span></td><td class="rg-pc"><i style="width:${Math.max(2, c.k * 100 / G.countries[0].k)}%"></i><span>${pc(c.k)}</span></td><td class="rg-pl">${c.pl.length ? [...new Set(c.pl.map(x => x[2]))].map(b => `<div class="rg-bp">${b ? "Base price " + esc(b) : "Base price not reported"}</div>` + c.pl.filter(x => x[2] === b).map(([n, r, , id]) => `<div class="rg-p"><a class="rg-n" target="_blank" rel="noopener noreferrer" title="Search for ${esc(n)}" href="${ciUrl(n)}">${esc(n)}</a>${roleBadge(r)}</div>`).join("")).join("") : "—"}</td></tr>`).join("") +
-      `</tbody><tfoot><tr><th scope="row">All registered</th><td class="au-open">${G.total.toLocaleString("en-GB")}</td><td></td><td></td></tr></tfoot></table></div>`;
+      `<div class="au-scroll"><table><thead><tr><th>Nationality</th><th>Players</th><th>Share</th></tr></thead><tbody>` +
+      G.countries.map(c => `<tr style="--c:${c.col};--ink:${ink(c.col)}" class="${c.n === "India" ? "rg-in" : ""}"><th scope="row"><span class="rg-fl">${flag(c.c)}</span>${esc(c.n)}</th><td class="au-money"><span>${c.k}</span></td><td class="rg-pc"><i style="width:${Math.max(2, c.k * 100 / G.countries[0].k)}%"></i><span>${pc(c.k)}</span></td></td></tr>`).join("") +
+      `</tbody><tfoot><tr><th scope="row">All registered</th><td class="au-open">${G.total.toLocaleString("en-GB")}</td><td></td></tr></tfoot></table></div>`;
     main.appendChild(rg);
+    const mp = document.createElement("div"); mp.className = "au-tb au-rg au-mp";
+    mp.innerHTML = `<h3>Major Players Registered</h3><p class="au-as">Tap a player for their recent matches</p>` +
+      G.countries.filter(c => c.pl.length).map(c => `<div class="mp-c" style="--c:${c.col};--ink:${ink(c.col)}"><div class="mp-h"><span class="rg-fl">${flag(c.c)}</span><b>${esc(c.n)}</b><small>${c.pl.length} named</small></div>` +
+        [...new Set(c.pl.map(x => x[2]))].map(b => `<div class="rg-bp">${b ? "Base price " + esc(b) : "Base price not reported"}</div><div class="mp-g">` + c.pl.filter(x => x[2] === b).map(([n, r]) => `<article class="card rg-c" tabindex="0" data-n="${esc(n)}"><div class="rg-ch"><a class="nm-l" target="_blank" rel="noopener noreferrer" title="Search for ${esc(n)}" onclick="event.stopPropagation()" href="${ciUrl(n)}">${esc(n)}</a>${roleBadge(r)}</div><div class="ar"><div class="ar-h"><span>Recent matches</span><span class="ar-k">Bat&nbsp;|&nbsp;Bowl</span></div><div class="pairs">${pairs(n).map(pairChip).join("") || '<span class="dim">No recent matches found</span>'}</div></div><div class="more"></div></article>`).join("") + "</div>").join("") + "</div>").join("");
+    main.appendChild(mp);
+    wireCards(mp);
   }
   main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. The registered list is the long list from media reports; the IPL trims it to a final pool about a week before the auction.</p>`);
 }
