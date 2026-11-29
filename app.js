@@ -39,7 +39,7 @@ const ICON = {
   BOWL: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6.2 5.2c3.4 3.6 3.4 10 0 13.6M17.8 5.2c-3.4 3.6-3.4 10 0 13.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
   WK: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22v-6.5L4.6 10.2a1.3 1.3 0 0 1 2.3-1.1L8.4 12V4.6a1.3 1.3 0 0 1 2.6 0V10h.5V3.2a1.3 1.3 0 0 1 2.6 0V10h.5V4.4a1.3 1.3 0 0 1 2.6 0V11h.4V7.6a1.3 1.3 0 0 1 2.6 0V16c0 3.4-2.2 6-5.4 6z"/></svg>'};
 const ROLE = {BAT: ["Batter", ["BAT"]], BOWL: ["Bowler", ["BOWL"]], AR: ["All-rounder", ["BAT", "BOWL"]], WK: ["Wicket-keeper", ["WK"]]};
-const CNAME = {nl:"Netherlands",in:"India",au:"Australia",za:"South Africa",nz:"New Zealand","gb-eng":"England",af:"Afghanistan",lk:"Sri Lanka",tt:"Trinidad & Tobago",gy:"Guyana",jm:"Jamaica",bb:"Barbados",bd:"Bangladesh",zw:"Zimbabwe"};
+const CNAME = {nl:"Netherlands",in:"India",au:"Australia",za:"South Africa",nz:"New Zealand","gb-eng":"England",af:"Afghanistan",lk:"Sri Lanka",tt:"Trinidad & Tobago",gy:"Guyana",jm:"Jamaica",bb:"Barbados",bd:"Bangladesh",zw:"Zimbabwe",us:"USA",ae:"UAE",ie:"Ireland",jp:"Japan",sco:"Scotland",ca:"Canada",wi:"West Indies",np:"Nepal"};
 const flag = c => c ? `<img class="flag" src="assets/flags/${c}.svg" alt="${CNAME[c] || c}" title="${CNAME[c] || c}" onerror="this.remove()">` : "";
 const capBadge = p => p.captain ? '<span class="cap" title="Captain">C</span>' : "";
 const roleBadge = r => ROLE[r] ? `<span class="role" title="${ROLE[r][0]}">${ROLE[r][1].map(k => ICON[k]).join("")}</span>` : "";
@@ -293,7 +293,18 @@ function renderAuction(main) {
       return `<tr style="--c:${col}"><th scope="row"><span class="au-dot"></span>${esc(R.teams[c] || c)}</th><td class="au-money"><span style="--c:${col};--ink:${ink(col)}">₹${t.purse.toFixed(2)} Cr</span></td><td class="au-open">${t.slots}</td><td class="au-sg">${seg(c, held)}</td><td class="au-open">${t.os}</td></tr>`; }).join("") +
     `</tbody><tfoot><tr><th scope="row">All teams</th><td class="au-money"><span class="tot">₹${tot.p.toFixed(2)} Cr</span></td><td class="au-open">${tot.s}</td><td class="au-sg"></td><td class="au-open">${tot.o}</td></tr></tfoot></table></div>`;
   main.appendChild(tb);
-  main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. </p>`);
+  const G = window.IPL_REGISTERED;
+  if (G) {
+    const rg = document.createElement("div"); rg.className = "au-tb au-rg";
+    const pc = n => (n * 100 / G.total).toFixed(1) + "%";
+    rg.innerHTML = `<h3>Registered players by nationality</h3><p class="au-as">${G.total.toLocaleString("en-GB")} players registered for the auction (${esc(G.asof)})</p>` +
+      `<div class="rg-sum"><div><b>${G.indian}</b><span>Indian<small>${G.capped.india} capped · ${G.uncapped.india} uncapped</small></span></div><div><b>${G.overseas}</b><span>Overseas<small>${G.capped.overseas} capped · ${G.uncapped.overseas} uncapped · ${G.associate} associate</small></span></div></div>` +
+      `<div class="au-scroll"><table><thead><tr><th>Nationality</th><th>Players</th><th>Share</th><th class="rg-ph">Major Players Registered</th></tr></thead><tbody>` +
+      G.countries.map(c => `<tr style="--c:${c.col};--ink:${ink(c.col)}" class="${c.n === "India" ? "rg-in" : ""}"><th scope="row"><span class="rg-fl">${flag(c.c)}</span>${esc(c.n)}</th><td class="au-money"><span>${c.k}</span></td><td class="rg-pc"><i style="width:${Math.max(2, c.k * 100 / G.countries[0].k)}%"></i><span>${pc(c.k)}</span></td><td class="rg-pl">${c.pl.length ? [...new Set(c.pl.map(x => x[2]))].map(b => `<div class="rg-bp">${b ? "Base price " + esc(b) : "Base price not reported"}</div>` + c.pl.filter(x => x[2] === b).map(([n, r]) => `<div class="rg-p"><span class="rg-n">${esc(n)}</span>${roleBadge(r)}</div>`).join("")).join("") : "—"}</td></tr>`).join("") +
+      `</tbody><tfoot><tr><th scope="row">All registered</th><td class="au-open">${G.total.toLocaleString("en-GB")}</td><td></td><td></td></tr></tfoot></table></div>`;
+    main.appendChild(rg);
+  }
+  main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. The registered list is the long list from media reports; the IPL trims it to a final pool about a week before the auction.</p>`);
 }
 
 const TI = d => `<svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
