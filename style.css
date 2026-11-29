@@ -960,8 +960,8 @@ a.nm-l:hover,a.nm-l:focus-visible,a.rg-n:hover,a.rg-n:focus-visible{background-s
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
 .cards{perspective:1100px}
 section .card,section .card .mc{transition:transform .28s var(--ease),box-shadow .28s var(--ease);will-change:transform}
-section .card:hover{transform:translateZ(46px) translateY(-6px) rotateX(2.5deg) scale(1.025);z-index:3;box-shadow:0 22px 38px -10px #000a,0 0 0 var(--hair) var(--outline-variant),0 0 0 2px color-mix(in srgb,var(--c) 55%,transparent)}
-section .card .mc:hover{transform:translateZ(24px) translateY(-3px) scale(1.03);position:relative;z-index:4;box-shadow:0 14px 26px -8px #0009}
-html[data-theme="light"] section .card:hover{box-shadow:0 22px 38px -10px #3a2f1c55,0 0 0 2px color-mix(in srgb,var(--c) 55%,transparent)}
-html[data-theme="light"] section .card .mc:hover{box-shadow:0 14px 26px -8px #3a2f1c4d}
+section .card:hover{transform:translateZ(14px) translateY(-2px) scale(1.01);z-index:3;box-shadow:0 8px 16px -8px #0008,inset 0 0 0 var(--hair) var(--outline-variant)}
+section .card .mc:hover{transform:translateZ(8px) translateY(-1px) scale(1.01);position:relative;z-index:4;box-shadow:0 6px 12px -6px #0008}
+html[data-theme="light"] section .card:hover{box-shadow:0 8px 16px -8px #3a2f1c40}
+html[data-theme="light"] section .card .mc:hover{box-shadow:0 6px 12px -6px #3a2f1c33}
 }
