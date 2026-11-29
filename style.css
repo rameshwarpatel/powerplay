@@ -956,3 +956,12 @@ a.rg-n{color:inherit;text-decoration:none;border-bottom:1px dotted var(--outline
 a.rg-n:hover,a.rg-n:focus-visible{color:var(--accent,var(--c));border-bottom-style:solid}
 a.nm-l,a.rg-n{color:inherit;text-decoration:none;padding:0 5px;margin:0 -5px;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(105deg,transparent 0 5px,var(--hl,#19e0a0) 5px calc(100% - 5px),transparent calc(100% - 5px)) no-repeat right center/0% 100%;transition:background-size .7s var(--ease),color .3s var(--ease)}
 a.nm-l:hover,a.nm-l:focus-visible,a.rg-n:hover,a.rg-n:focus-visible{background-size:100% 100%;color:var(--hlt,#04281c);font-style:italic;border-bottom-color:transparent}
+
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.cards{perspective:1100px}
+section .card,section .card .mc{transition:transform .28s var(--ease),box-shadow .28s var(--ease);will-change:transform}
+section .card:hover{transform:translateZ(46px) translateY(-6px) rotateX(2.5deg) scale(1.025);z-index:3;box-shadow:0 22px 38px -10px #000a,0 0 0 var(--hair) var(--outline-variant),0 0 0 2px color-mix(in srgb,var(--c) 55%,transparent)}
+section .card .mc:hover{transform:translateZ(24px) translateY(-3px) scale(1.03);position:relative;z-index:4;box-shadow:0 14px 26px -8px #0009}
+html[data-theme="light"] section .card:hover{box-shadow:0 22px 38px -10px #3a2f1c55,0 0 0 2px color-mix(in srgb,var(--c) 55%,transparent)}
+html[data-theme="light"] section .card .mc:hover{box-shadow:0 14px 26px -8px #3a2f1c4d}
+}
