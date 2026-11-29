@@ -40,7 +40,7 @@ const ICON = {
   WK: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22v-6.5L4.6 10.2a1.3 1.3 0 0 1 2.3-1.1L8.4 12V4.6a1.3 1.3 0 0 1 2.6 0V10h.5V3.2a1.3 1.3 0 0 1 2.6 0V10h.5V4.4a1.3 1.3 0 0 1 2.6 0V11h.4V7.6a1.3 1.3 0 0 1 2.6 0V16c0 3.4-2.2 6-5.4 6z"/></svg>'};
 const ROLE = {BAT: ["Batter", ["BAT"]], BOWL: ["Bowler", ["BOWL"]], AR: ["All-rounder", ["BAT", "BOWL"]], WK: ["Wicket-keeper", ["WK"]]};
 const CNAME = {nl:"Netherlands",in:"India",au:"Australia",za:"South Africa",nz:"New Zealand","gb-eng":"England",af:"Afghanistan",lk:"Sri Lanka",tt:"Trinidad & Tobago",gy:"Guyana",jm:"Jamaica",bb:"Barbados",bd:"Bangladesh",zw:"Zimbabwe",us:"USA",ae:"UAE",ie:"Ireland",jp:"Japan",sco:"Scotland",ca:"Canada",wi:"West Indies",np:"Nepal"};
-const ciUrl = (n, id) => id ? "https://www.espncricinfo.com/cricketers/" + n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + id : "https://www.espncricinfo.com/search?q=" + encodeURIComponent(n);
+const ciUrl = (n, id) => id ? "https://www.cricinfo.com/cricketers/" + n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + id : "https://www.cricinfo.com/search?q=" + encodeURIComponent(n);
 const nmLink = p => `<a class="nm-l" target="_blank" rel="noopener noreferrer" title="Open ${esc(p.name)} on ESPNcricinfo" onclick="event.stopPropagation()" href="${ciUrl(p.name, p.cricinfo)}">${esc(p.name)}</a>`;
 const flag = c => c ? `<img class="flag" src="assets/flags/${c}.svg" alt="${CNAME[c] || c}" title="${CNAME[c] || c}" onerror="this.remove()">` : "";
 const capBadge = p => p.captain ? '<span class="cap" title="Captain">C</span>' : "";
