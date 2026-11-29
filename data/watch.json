@@ -1,0 +1,137 @@
+{
+ "_note": "Registered auction players who are not on a team roster. The updater builds recent form for them too (shown in the Auction tab).",
+ "players": [
+  {
+   "name": "Umesh Yadav",
+   "country": "in"
+  },
+  {
+   "name": "Deepak Hooda",
+   "country": "in"
+  },
+  {
+   "name": "Mayank Agarwal",
+   "country": "in"
+  },
+  {
+   "name": "Saransh Jain",
+   "country": "in"
+  },
+  {
+   "name": "David Warner",
+   "country": "au"
+  },
+  {
+   "name": "Jake Fraser-McGurk",
+   "country": "au"
+  },
+  {
+   "name": "Jhye Richardson",
+   "country": "au"
+  },
+  {
+   "name": "Mahli Beardman",
+   "country": "au"
+  },
+  {
+   "name": "Shai Hope",
+   "country": "bb"
+  },
+  {
+   "name": "Ben Sears",
+   "country": "nz"
+  },
+  {
+   "name": "Bevon Jacobs",
+   "country": "nz"
+  },
+  {
+   "name": "Daryl Mitchell",
+   "country": "nz"
+  },
+  {
+   "name": "Devon Conway",
+   "country": "nz"
+  },
+  {
+   "name": "Will O'Rourke",
+   "country": "nz"
+  },
+  {
+   "name": "Fazalhaq Farooqi",
+   "country": "af"
+  },
+  {
+   "name": "Mujeeb Ur Rahman",
+   "country": "af"
+  },
+  {
+   "name": "Rahmanullah Gurbaz",
+   "country": "af"
+  },
+  {
+   "name": "Ben Stokes",
+   "country": "gb-eng"
+  },
+  {
+   "name": "Jonny Bairstow",
+   "country": "gb-eng"
+  },
+  {
+   "name": "Sam Billings",
+   "country": "gb-eng"
+  },
+  {
+   "name": "Sonny Baker",
+   "country": "gb-eng"
+  },
+  {
+   "name": "Tom Curran",
+   "country": "gb-eng"
+  },
+  {
+   "name": "Hasan Mahmud",
+   "country": "bd"
+  },
+  {
+   "name": "Parvez Hossain Emon",
+   "country": "bd"
+  },
+  {
+   "name": "Ripon Mondol",
+   "country": "bd"
+  },
+  {
+   "name": "Rishad Hossain",
+   "country": "bd"
+  },
+  {
+   "name": "Saif Hassan",
+   "country": "bd"
+  },
+  {
+   "name": "Shak Mahedi Hasan",
+   "country": "bd"
+  },
+  {
+   "name": "Shamim Hossain",
+   "country": "bd"
+  },
+  {
+   "name": "Shoriful Islam",
+   "country": "bd"
+  },
+  {
+   "name": "Tanzim Hasan Sakib",
+   "country": "bd"
+  },
+  {
+   "name": "Towhid Hridoy",
+   "country": "bd"
+  },
+  {
+   "name": "Md Rubel",
+   "country": "bd"
+  }
+ ]
+}

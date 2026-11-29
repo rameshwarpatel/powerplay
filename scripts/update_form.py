@@ -313,6 +313,10 @@ def ipl_last(form, roster):
 def build(use_cricsheet=True):
     roster = load_json(DATA / "roster.json", {"players": [], "teams": {}})
     (DATA / "roster.js").write_text("window.IPL_ROSTER = " + json.dumps(roster, indent=1) + ";\n")
+    # registered auction players who are on no roster: their form is built too (data/watch.json), but they are not added to roster.js
+    have = {p["name"] for p in roster["players"]}
+    roster = {**roster, "players": roster["players"] + [{"name": w["name"], "country": w.get("country", "in"), "watch": True}
+                                                         for w in load_json(DATA / "watch.json", {"players": []}).get("players", []) if w["name"] not in have]}
     names = sorted({p["name"] for p in roster["players"]})
     exact = {" ".join(norm(n)): n for n in names}
     by_key = {}
@@ -444,7 +448,7 @@ def build(use_cricsheet=True):
                         any(w.lower() in str(i.get("team") or "").lower() for w in rule.get("drop_own_teams", []))   # own team only, so real matches against that country stay
         for k in ("bat", "bowl"):
             form[who][k] = [i for i in form[who][k] if not bad(i)]
-    last = ipl_last(form, load_json(DATA / "roster.json", {"players": []}))
+    last = ipl_last({k: v for k, v in form.items() if k in have}, load_json(DATA / "roster.json", {"players": []}))
     for who in form:
         for k in ("bat", "bowl"):
             form[who][k].sort(key=lambda i: (i["date"], i.get("inn", 0)), reverse=True)

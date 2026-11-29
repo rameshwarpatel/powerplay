@@ -999,3 +999,11 @@ html[data-theme="light"] .catch .ct tbody tr:not(.ct-open):not(.open):hover td{b
 .catch .ct tbody tr:hover,.catch .ct tbody tr.open{background:transparent}
 .catch .ct tbody tr.ct-open>td{background:transparent;border-radius:0}
 a.nm-l.rel{--hl:#19e0a0;--hlt:#04281c}
+
+.rg-pl{min-width:440px}
+.rg-c{margin:6px 0;padding:10px 12px;font-weight:500}
+.rg-ch{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700}
+.rg-c .ar{margin-top:8px}
+.rg-c .more{font-weight:400;white-space:normal}
+.rg-c.open{box-shadow:var(--e1)}
+.rg-c .pairs{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}
