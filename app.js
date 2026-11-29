@@ -41,7 +41,7 @@ const ICON = {
 const ROLE = {BAT: ["Batter", ["BAT"]], BOWL: ["Bowler", ["BOWL"]], AR: ["All-rounder", ["BAT", "BOWL"]], WK: ["Wicket-keeper", ["WK"]]};
 const CNAME = {nl:"Netherlands",in:"India",au:"Australia",za:"South Africa",nz:"New Zealand","gb-eng":"England",af:"Afghanistan",lk:"Sri Lanka",tt:"Trinidad & Tobago",gy:"Guyana",jm:"Jamaica",bb:"Barbados",bd:"Bangladesh",zw:"Zimbabwe",us:"USA",ae:"UAE",ie:"Ireland",jp:"Japan",sco:"Scotland",ca:"Canada",wi:"West Indies",np:"Nepal"};
 const ciUrl = n => "https://www.google.com/search?q=" + encodeURIComponent(n + " cricketer");
-const nmLink = p => `<a class="nm-l" target="_blank" rel="noopener noreferrer" title="Search for ${esc(p.name)}" onclick="event.stopPropagation()" href="${ciUrl(p.name)}">${esc(p.name)}</a>`;
+const nmLink = p => `<a class="nm-l${p.released ? " rel" : ""}" target="_blank" rel="noopener noreferrer" title="Search for ${esc(p.name)}" onclick="event.stopPropagation()" href="${ciUrl(p.name)}">${esc(p.name)}</a>`;
 const flag = c => c ? `<img class="flag" src="assets/flags/${c}.svg" alt="${CNAME[c] || c}" title="${CNAME[c] || c}" onerror="this.remove()">` : "";
 const capBadge = p => p.captain ? '<span class="cap" title="Captain">C</span>' : "";
 const roleBadge = r => ROLE[r] ? `<span class="role" title="${ROLE[r][0]}">${ROLE[r][1].map(k => ICON[k]).join("")}</span>` : "";
@@ -162,6 +162,21 @@ function catchup() {
       }).join("") + `</tbody></table></div></div>`;
   });
   sec.innerHTML = h;
+  sec.querySelectorAll(".ct").forEach(ct => {
+    const hd = ct.querySelector(".ct-h"), code = (ct.querySelector(".ct-mark") || {}).textContent || "";
+    if (!hd || !code) return;
+    const b = document.createElement("button"); b.type = "button"; b.className = "h2-col ct-col";
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const sync = () => { const on = ct.classList.contains("collapsed"); b.setAttribute("aria-expanded", String(!on)); b.title = on ? "Show players" : "Hide players"; b.setAttribute("aria-label", b.title + ", " + code); };
+    if ((colState.CATCHUP || []).includes(code)) ct.classList.add("collapsed");
+    b.onclick = e => {
+      e.stopPropagation();
+      const s = new Set(colState.CATCHUP || []); s.has(code) ? s.delete(code) : s.add(code); colState.CATCHUP = [...s];
+      try { localStorage.setItem(COLKEY, JSON.stringify(colState)); } catch {}
+      ct.classList.toggle("collapsed", s.has(code)); sync();
+    };
+    sync(); hd.appendChild(b);
+  });
   sec.querySelectorAll(".catch-d button").forEach(b => b.onclick = () => { catchDays = +b.dataset.d; render(); });
   // tapping a player opens their recent matches right under the row; it stays on this tab
   sec.querySelectorAll("tbody tr").forEach(tr => {
@@ -256,7 +271,7 @@ function renderReleased(q, main) {
     const key = p => { const st = L.stats[p.name] || {}; return sortBy === "bowl" ? (st.bowl ? st.bowl.wkts : -1) : (st.bat ? st.bat.runs : -1); };
     ps.sort((x, y) => sortBy === "name" ? x.name.localeCompare(y.name) : (key(y) - key(x)) || x.name.localeCompare(y.name));
     const sec = document.createElement("section");
-    const col = (R.colors || {})[c]; if (col) { sec.style.setProperty("--c", col); sec.style.setProperty("--ink", ink(col)); }
+    const col = (R.colors || {})[c]; if (col) { sec.style.setProperty("--c", col); sec.style.setProperty("--ink", ink(col)); sec.style.setProperty("--hl", col); sec.style.setProperty("--hlt", ink(col)); }
     sec.innerHTML = `<h2><span class="lm sm" aria-hidden="true">${LM[c] || ""}</span>${esc(n)} (${c}) <small class="rel-n">${ps.length} released</small></h2>`;
     addCollapse(sec, "RELEASED", c, q);
     const grid = document.createElement("div"); grid.className = "cards"; grid.innerHTML = ps.map(releasedCard).join("");
@@ -407,7 +422,7 @@ function render() {
       : sortBy === "bowl" ? (y.k - x.k) || x.p.name.localeCompare(y.p.name)
       : ((y.a ?? -1) - (x.a ?? -1)) || x.p.name.localeCompare(y.p.name)));
     const s = document.createElement("section");
-    const col = (R.colors || {})[c]; if (col) { s.style.setProperty("--c", col); s.style.setProperty("--ink", ink(col)); }
+    const col = (R.colors || {})[c]; if (col) { s.style.setProperty("--c", col); s.style.setProperty("--ink", ink(col)); s.style.setProperty("--hl", col); s.style.setProperty("--hlt", ink(col)); }
     s.innerHTML = `<h2><span class="lm sm" aria-hidden="true">${LM[c] || ""}</span>${esc(n)} (${c})<button class="h2-fav${getFav() === c ? " on" : ""}" data-t="${c}" aria-pressed="${getFav() === c}">${STAR}${getFav() === c ? "Favourite" : "Set as favourite"}</button><button class="h2-build" data-t="${c}">★ Build XII</button></h2>`;
     s.querySelector(".h2-fav").onclick = () => { setFav(getFav() === c ? null : c); render(); };
     s.querySelector(".h2-build").onclick = () => { window.buildTeam = c; team = "BUILD"; render(); window.scrollTo(0, 0); };
@@ -701,7 +716,7 @@ render();
     document.documentElement.dataset.theme = t;
     btn.innerHTML = t === "dark" ? SUN : MOON;            // icon shows what you will switch to
     btn.title = t === "dark" ? "Switch to light mode" : "Switch to dark mode";
-    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = t === "dark" ? "#000000" : "#f3f6fc";
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = t === "dark" ? "#000000" : "#f1ede2";
     const c = document.querySelector('meta[name="color-scheme"]'); if (c) c.content = t;
   };
   apply(document.documentElement.dataset.theme === "light" ? "light" : "dark");
