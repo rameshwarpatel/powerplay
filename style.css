@@ -956,3 +956,5 @@ a.rg-n{color:inherit;text-decoration:none;border-bottom:1px dotted var(--outline
 a.rg-n:hover,a.rg-n:focus-visible{color:var(--accent,var(--c));border-bottom-style:solid}
 a.nm-l{color:inherit;text-decoration:none}
 a.nm-l:hover,a.nm-l:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
+a.nm-l,a.rg-n{border-radius:4px;transition:background-color .15s var(--ease),color .15s var(--ease),box-shadow .15s var(--ease)}
+a.nm-l:hover,a.nm-l:focus-visible,a.rg-n:hover,a.rg-n:focus-visible{color:#04281c;background:#19e0a0;box-shadow:0 0 0 3px #19e0a0;text-decoration:none;border-bottom-color:transparent}
