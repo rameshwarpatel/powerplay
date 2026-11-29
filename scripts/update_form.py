@@ -365,11 +365,12 @@ def build(use_cricsheet=True):
                 "venue": str(sc.get("venue") or meta.get("venue") or ""), "result": str(sc.get("status") or meta.get("status") or "")}
         short = lambda t: abbr.get(t.lower(), t) if t else ""
         _seen, _labels = {}, [str(i.get("inning", "")).lower() for i in innings]
-        _bt = [next((t for t in teams if t.lower() in lb), None) for lb in _labels]
+        _pick = lambda lb: max((t for t in teams if t.lower() in lb), key=len, default=None)   # longest name wins ("North East Zone" is not "East Zone")
+        _bt = [_pick(lb) for lb in _labels]
         _multi = len([b for b in _bt if b]) > len({b for b in _bt if b})      # a team bats twice (Test / first-class): number the innings
         for inn in innings:
             label = str(inn.get("inning", "")).lower()
-            bat_team = next((t for t in teams if t.lower() in label), None)
+            bat_team = _pick(label)
             bowl_team = next((t for t in teams if t != bat_team), None) if bat_team else None
             _seen[bat_team] = _seen.get(bat_team, 0) + 1
             tag = {"inn": _seen[bat_team]} if _multi and bat_team else {}
@@ -385,6 +386,8 @@ def build(use_cricsheet=True):
                     unmatched[name] = unmatched.get(name, 0) + 1
                     continue
                 text = str(row.get("dismissal-text") or row.get("dismissal") or "")
+                if int(row.get("r") or 0) == 0 and not int(row.get("b") or 0) and "not out" in text.lower():
+                    continue      # "not out, 0 off 0 balls" = never faced a ball: did not bat, not an innings
                 form.setdefault(who, {"bat": [], "bowl": []})["bat"].append({
                     **base, **tag, "team": short(bat_team), "opponent": short(bowl_team), "runs": int(row["r"]), "balls": int(row.get("b") or 0),
                     "out": bool(text) and "not out" not in text.lower() and text.lower() != "batting",
