@@ -256,7 +256,7 @@ function renderReleased(q, main) {
     const key = p => { const st = L.stats[p.name] || {}; return sortBy === "bowl" ? (st.bowl ? st.bowl.wkts : -1) : (st.bat ? st.bat.runs : -1); };
     ps.sort((x, y) => sortBy === "name" ? x.name.localeCompare(y.name) : (key(y) - key(x)) || x.name.localeCompare(y.name));
     const sec = document.createElement("section");
-    const col = (R.colors || {})[c]; if (col) { sec.style.setProperty("--c", col); sec.style.setProperty("--ink", ink(col)); }
+    const col = (R.colors || {})[c]; if (col) { sec.style.setProperty("--c", col); sec.style.setProperty("--ink", ink(col)); sec.style.setProperty("--hl", col); sec.style.setProperty("--hlt", ink(col)); }
     sec.innerHTML = `<h2><span class="lm sm" aria-hidden="true">${LM[c] || ""}</span>${esc(n)} (${c}) <small class="rel-n">${ps.length} released</small></h2>`;
     addCollapse(sec, "RELEASED", c, q);
     const grid = document.createElement("div"); grid.className = "cards"; grid.innerHTML = ps.map(releasedCard).join("");
@@ -407,7 +407,7 @@ function render() {
       : sortBy === "bowl" ? (y.k - x.k) || x.p.name.localeCompare(y.p.name)
       : ((y.a ?? -1) - (x.a ?? -1)) || x.p.name.localeCompare(y.p.name)));
     const s = document.createElement("section");
-    const col = (R.colors || {})[c]; if (col) { s.style.setProperty("--c", col); s.style.setProperty("--ink", ink(col)); }
+    const col = (R.colors || {})[c]; if (col) { s.style.setProperty("--c", col); s.style.setProperty("--ink", ink(col)); s.style.setProperty("--hl", col); s.style.setProperty("--hlt", ink(col)); }
     s.innerHTML = `<h2><span class="lm sm" aria-hidden="true">${LM[c] || ""}</span>${esc(n)} (${c})<button class="h2-fav${getFav() === c ? " on" : ""}" data-t="${c}" aria-pressed="${getFav() === c}">${STAR}${getFav() === c ? "Favourite" : "Set as favourite"}</button><button class="h2-build" data-t="${c}">★ Build XII</button></h2>`;
     s.querySelector(".h2-fav").onclick = () => { setFav(getFav() === c ? null : c); render(); };
     s.querySelector(".h2-build").onclick = () => { window.buildTeam = c; team = "BUILD"; render(); window.scrollTo(0, 0); };
