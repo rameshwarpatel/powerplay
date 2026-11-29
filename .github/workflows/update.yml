@@ -35,7 +35,7 @@ jobs:
       - name: Fetch new matches and rebuild data
         env:
           CRICAPI_KEY: ${{ secrets.CRICAPI_KEY }}
-          HIGHLIGHTLY_KEY: ${{ secrets.HIGHLIGHTLY_KEY }}
+          HIGHLIGHTLY_KEY: ${{ secrets.HIGHLIGHTLY_KEY || secrets.HIGHLIGHTY_KEY }}
         run: |
           if [ -n "$CRICAPI_KEY" ] || [ -n "$HIGHLIGHTLY_KEY" ]; then
             python3 scripts/update_form.py
