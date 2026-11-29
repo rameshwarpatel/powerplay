@@ -928,5 +928,8 @@ section.collapsed>:not(h2){display:none}
 .rg-pc{position:relative;min-width:120px;text-align:left!important}
 .rg-pc i{display:block;height:8px;border-radius:4px;background:var(--primary,#4d7cff);opacity:.55}
 .rg-pc span{display:block;margin-top:3px;font-size:12px;color:var(--on-surface-variant)}
-.rg-top{text-align:left!important;white-space:normal!important;font-weight:500!important;font-size:13px;min-width:220px}
 .rg-in th,.rg-in td{background:color-mix(in srgb,var(--primary,#4d7cff) 8%,transparent)}
+.rg-sum,.rg-sum b,.rg-sum span,.rg-pc span,.au-rg h3,.au-rg .au-as,.pl-nat,.pl-bp{font-family:var(--font-num)}
+.pl-nat{text-align:left!important;font-weight:600!important}
+.pl-bp{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+.au-pl th[scope=row]{font-size:15px}

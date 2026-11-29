@@ -299,10 +299,16 @@ function renderAuction(main) {
     const pc = n => (n * 100 / G.total).toFixed(1) + "%";
     rg.innerHTML = `<h3>Registered players by nationality</h3><p class="au-as">${G.total.toLocaleString("en-GB")} players registered for the auction (${esc(G.asof)})</p>` +
       `<div class="rg-sum"><div><b>${G.indian}</b><span>Indian<small>${G.capped.india} capped · ${G.uncapped.india} uncapped</small></span></div><div><b>${G.overseas}</b><span>Overseas<small>${G.capped.overseas} capped · ${G.uncapped.overseas} uncapped · ${G.associate} associate</small></span></div></div>` +
-      `<div class="au-scroll"><table><thead><tr><th>Nationality</th><th>Players</th><th>Share</th><th>₹2 crore base price</th></tr></thead><tbody>` +
-      G.countries.map(c => `<tr class="${c.n === "India" ? "rg-in" : ""}"><th scope="row"><span class="rg-fl">${flag(c.c)}</span>${esc(c.n)}</th><td class="au-open">${c.k}</td><td class="rg-pc"><i style="width:${Math.max(2, c.k * 100 / G.countries[0].k)}%"></i><span>${pc(c.k)}</span></td><td class="rg-top">${c.top.length ? esc(c.top.join(", ")) : "—"}</td></tr>`).join("") +
-      `</tbody><tfoot><tr><th scope="row">All registered</th><td class="au-open">${G.total.toLocaleString("en-GB")}</td><td></td><td></td></tr></tfoot></table></div>`;
+      `<div class="au-scroll"><table><thead><tr><th>Nationality</th><th>Players</th><th>Share</th></tr></thead><tbody>` +
+      G.countries.map(c => `<tr class="${c.n === "India" ? "rg-in" : ""}"><th scope="row"><span class="rg-fl">${flag(c.c)}</span>${esc(c.n)}</th><td class="au-open">${c.k}</td><td class="rg-pc"><i style="width:${Math.max(2, c.k * 100 / G.countries[0].k)}%"></i><span>${pc(c.k)}</span></td></tr>`).join("") +
+      `</tbody><tfoot><tr><th scope="row">All registered</th><td class="au-open">${G.total.toLocaleString("en-GB")}</td><td></td></tr></tfoot></table></div>`;
     main.appendChild(rg);
+    const flOf = Object.fromEntries(G.countries.map(c => [c.n, c.c])), rank = {"₹2 crore": 0, "₹1 crore": 1, "₹75 lakh": 2, "": 3}, order = G.countries.map(c => c.n);
+    const pt = document.createElement("div"); pt.className = "au-tb au-rg au-pl";
+    pt.innerHTML = `<h3>Named registered players</h3><p class="au-as">Highest base prices first, one player per row. Base prices for the rest of the list were not published.</p><div class="au-scroll"><table><thead><tr><th>Player</th><th>Nationality</th><th>Base price</th></tr></thead><tbody>` +
+      [...G.players].sort((x, y) => rank[x.p] - rank[y.p] || order.indexOf(x.k) - order.indexOf(y.k)).map(p => `<tr><th scope="row">${esc(p.n)}</th><td class="pl-nat"><span class="rg-fl">${flag(flOf[p.k])}</span>${esc(p.k)}</td><td class="pl-bp">${p.p ? esc(p.p) : "—"}</td></tr>`).join("") +
+      `</tbody></table></div>`;
+    main.appendChild(pt);
   }
   main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. The registered list is the long list from media reports; the IPL trims it to a final pool about a week before the auction.</p>`);
 }
