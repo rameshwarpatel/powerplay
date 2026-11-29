@@ -41,7 +41,7 @@ const ICON = {
 const ROLE = {BAT: ["Batter", ["BAT"]], BOWL: ["Bowler", ["BOWL"]], AR: ["All-rounder", ["BAT", "BOWL"]], WK: ["Wicket-keeper", ["WK"]]};
 const CNAME = {nl:"Netherlands",in:"India",au:"Australia",za:"South Africa",nz:"New Zealand","gb-eng":"England",af:"Afghanistan",lk:"Sri Lanka",tt:"Trinidad & Tobago",gy:"Guyana",jm:"Jamaica",bb:"Barbados",bd:"Bangladesh",zw:"Zimbabwe",us:"USA",ae:"UAE",ie:"Ireland",jp:"Japan",sco:"Scotland",ca:"Canada",wi:"West Indies",np:"Nepal"};
 const ciUrl = n => "https://www.google.com/search?q=" + encodeURIComponent(n + " cricketer");
-const nmLink = p => `<a class="nm-l" target="_blank" rel="noopener noreferrer" title="Search for ${esc(p.name)}" onclick="event.stopPropagation()" href="${ciUrl(p.name)}">${esc(p.name)}</a>`;
+const nmLink = p => `<a class="nm-l${p.released ? " rel" : ""}" target="_blank" rel="noopener noreferrer" title="Search for ${esc(p.name)}" onclick="event.stopPropagation()" href="${ciUrl(p.name)}">${esc(p.name)}</a>`;
 const flag = c => c ? `<img class="flag" src="assets/flags/${c}.svg" alt="${CNAME[c] || c}" title="${CNAME[c] || c}" onerror="this.remove()">` : "";
 const capBadge = p => p.captain ? '<span class="cap" title="Captain">C</span>' : "";
 const roleBadge = r => ROLE[r] ? `<span class="role" title="${ROLE[r][0]}">${ROLE[r][1].map(k => ICON[k]).join("")}</span>` : "";
