@@ -952,3 +952,7 @@ section.collapsed>:not(h2){display:none}
 .au-rg .au-money span{min-width:64px;font-family:var(--font-num);box-shadow:0 2px 10px color-mix(in srgb,var(--c) 40%,transparent),inset 0 0 0 1px #ffffff26}
 .au-rg .rg-pc i{background:var(--c);opacity:.9}
 .au-rg .rg-in th,.au-rg .rg-in td{background:none}
+a.rg-n{color:inherit;text-decoration:none;border-bottom:1px dotted var(--outline)}
+a.rg-n:hover,a.rg-n:focus-visible{color:var(--accent,var(--c));border-bottom-style:solid}
+a.nm-l,a.rg-n{color:inherit;text-decoration:none;padding:0 5px;margin:0 -5px;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(105deg,transparent 0 5px,#19e0a0 5px calc(100% - 5px),transparent calc(100% - 5px)) no-repeat right center/0% 100%;transition:background-size .7s var(--ease),color .3s var(--ease)}
+a.nm-l:hover,a.nm-l:focus-visible,a.rg-n:hover,a.rg-n:focus-visible{background-size:100% 100%;color:#04281c;font-style:italic;border-bottom-color:transparent}

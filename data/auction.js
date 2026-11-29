@@ -24,7 +24,7 @@ window.IPL_AUCTION = {
 
 // Players registered for the 16 Dec 2026 mini-auction (long list, before the IPL shortlists the final pool).
 // Source: media roundups of the IPL registration list (the iplt20.com page could not be read); counts add up to 1,220.
-// col = colour of the national side. c = flag file in assets/flags. pl = the players named in those roundups: [name, role (BAT/BOWL/AR/WK), base price]. Roles added by hand. Bangladesh base prices were not reported.
+// col = colour of the national side. c = flag file in assets/flags. pl = the players named in those roundups: [name, role (BAT/BOWL/AR/WK), base price]. Roles added by hand. An optional 4th value is the ESPNcricinfo player id (gives a direct profile link); without it the name links to a Google search for the Cricinfo profile. Bangladesh base prices were not reported.
 window.IPL_REGISTERED = {
   asof: "late Nov 2026",
   total: 1220, indian: 939, overseas: 281,
@@ -35,7 +35,7 @@ window.IPL_REGISTERED = {
     {n: "South Africa", col: "#007a4d", c: "za", k: 40, pl: [["Anrich Nortje", "BOWL", "₹2 cr"], ["Gerald Coetzee", "BOWL", "₹2 cr"]]},
     {n: "West Indies", col: "#7b0c2e", c: "wi", k: 36, pl: [["Shai Hope", "WK", "₹2 cr"], ["Shimron Hetmyer", "BAT", "₹2 cr"]]},
     {n: "New Zealand", col: "#2a2d34", c: "nz", k: 25, pl: [["Adam Milne", "BOWL", "₹2 cr"], ["Ben Sears", "BOWL", "₹2 cr"], ["Bevon Jacobs", "BAT", "₹2 cr"], ["Daryl Mitchell", "AR", "₹2 cr"], ["Devon Conway", "WK", "₹2 cr"], ["Rachin Ravindra", "AR", "₹2 cr"], ["Trent Boult", "BOWL", "₹2 cr"], ["Will O'Rourke", "BOWL", "₹2 cr"]]},
-    {n: "Afghanistan", col: "#1e6fb8", c: "af", k: 23, pl: [["Fazalhaq Farooqi", "BOWL", "₹2 cr"], ["Mujeeb Ur Rahman", "BOWL", "₹2 cr"], ["Rahmanullah Gurbaz", "WK", "₹2 cr"]]},
+    {n: "Afghanistan", col: "#1e6fb8", c: "af", k: 23, pl: [["Fazalhaq Farooqi", "BOWL", "₹2 cr"], ["Mujeeb Ur Rahman", "BOWL", "₹2 cr"], ["Rahmanullah Gurbaz", "WK", "₹2 cr", 974087]]},
     {n: "Sri Lanka", col: "#1f3c88", c: "lk", k: 21, pl: [["Matheesha Pathirana", "BOWL", "₹2 cr"], ["Wanindu Hasaranga", "AR", "₹2 cr"]]},
     {n: "England", col: "#c8102e", c: "gb-eng", k: 16, pl: [["Ben Stokes", "AR", "₹2 cr"], ["Jonny Bairstow", "WK", "₹2 cr"], ["Sam Billings", "WK", "₹2 cr"], ["Sonny Baker", "BOWL", "₹2 cr"], ["Tom Curran", "AR", "₹2 cr"]]},
     {n: "USA", col: "#3c3b6e", c: "us", k: 13, pl: []},

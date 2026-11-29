@@ -11,6 +11,7 @@ NAT = {"India": "IND", "Australia": "AUS", "England": "ENG", "South Africa": "SA
        "United Arab Emirates": "UAE", "United States of America": "USA", "Namibia": "NAM", "Oman": "OMA", "Canada": "CAN"}
 FRANCHISE = {"royal challengers bangalore": "RCB", "punjab kings": "PBKS", "kings xi punjab": "PBKS",
              "delhi daredevils": "DC", "rising pune supergiants": "RPS"}
+IDS = {}                      # {roster name: {cricsheet identifier: matches}} filled by collect(); used for Cricinfo links
 NOT_BOWLER_WICKET = {"run out", "retired hurt", "retired out", "obstructing the field", "retired not out"}
 
 
@@ -232,6 +233,10 @@ def collect(cache, roster, aliases, since):
                     continue
                 rec.pop("_team", None)
                 if who:
+                    ident = ((d.get("info") or {}).get("registry") or {}).get("people", {}).get(cs_name)
+                    if ident:
+                        IDS.setdefault(who, {}).setdefault(ident, 0)
+                        IDS[who][ident] += 1
                     form.setdefault(who, {"bat": [], "bowl": []})[kind].append(rec)
                 elif kind == "bat":
                     near[cs_name] = near.get(cs_name, 0) + 1
@@ -327,4 +332,35 @@ def covered(cache, since):
                     continue
             if info.get("gender") == "male" and info.get("dates") and len(info.get("teams", [])) == 2:
                 out.append((str(info["dates"][0]), info["teams"]))
+    return out
+
+
+PEOPLE_URL = "https://cricsheet.org/register/people.csv"
+
+
+def cricinfo_ids(cache, previous):
+    """{roster name: ESPNcricinfo player id}. Cricsheet's people register links each player identifier to a Cricinfo id.
+    Failures are not fatal: ids found on earlier runs (data/cricinfo.json) are kept."""
+    import csv
+    out = dict(previous)
+    f = cache / "people.csv"
+    try:
+        if not f.exists() or time.time() - f.stat().st_mtime > 7 * 86400:
+            req = urllib.request.Request(PEOPLE_URL, headers={"User-Agent": "Mozilla/5.0 (ipl-form-site)"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                f.write_bytes(r.read())
+            print("  cricsheet people register: downloaded")
+    except Exception as e:
+        print(f"  cricsheet people register: {e} (keeping earlier Cricinfo ids)")
+    if not f.exists():
+        return out
+    key = {}
+    with open(f, newline="", encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            if (row.get("key_cricinfo") or "").strip().isdigit():
+                key[row["identifier"]] = row["key_cricinfo"].strip()
+    for who, idents in IDS.items():
+        best = max(idents.items(), key=lambda kv: kv[1])[0]
+        if best in key:
+            out[who] = key[best]
     return out
