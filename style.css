@@ -965,3 +965,10 @@ section .card .mc:hover{transform:translateZ(8px) translateY(-1px) scale(1.01);p
 html[data-theme="light"] section .card:hover{box-shadow:0 8px 16px -8px #3a2f1c40}
 html[data-theme="light"] section .card .mc:hover{box-shadow:0 6px 12px -6px #3a2f1c33}
 }
+
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.tiles{perspective:1100px}
+.tile{transition:transform .28s var(--ease),box-shadow .28s var(--ease);will-change:transform}
+.tile:hover{transform:translateZ(14px) translateY(-2px) scale(1.01);z-index:3;box-shadow:0 8px 16px -8px #0008}
+html[data-theme="light"] .tile:hover{box-shadow:0 8px 16px -8px #3a2f1c40}
+}
