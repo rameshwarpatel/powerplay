@@ -701,7 +701,7 @@ render();
     document.documentElement.dataset.theme = t;
     btn.innerHTML = t === "dark" ? SUN : MOON;            // icon shows what you will switch to
     btn.title = t === "dark" ? "Switch to light mode" : "Switch to dark mode";
-    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = t === "dark" ? "#000000" : "#f5f2ea";
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = t === "dark" ? "#000000" : "#f1ede2";
     const c = document.querySelector('meta[name="color-scheme"]'); if (c) c.content = t;
   };
   apply(document.documentElement.dataset.theme === "light" ? "light" : "dark");
