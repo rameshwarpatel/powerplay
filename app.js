@@ -162,6 +162,21 @@ function catchup() {
       }).join("") + `</tbody></table></div></div>`;
   });
   sec.innerHTML = h;
+  sec.querySelectorAll(".ct").forEach(ct => {
+    const hd = ct.querySelector(".ct-h"), code = (ct.querySelector(".ct-mark") || {}).textContent || "";
+    if (!hd || !code) return;
+    const b = document.createElement("button"); b.type = "button"; b.className = "h2-col ct-col";
+    b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const sync = () => { const on = ct.classList.contains("collapsed"); b.setAttribute("aria-expanded", String(!on)); b.title = on ? "Show players" : "Hide players"; b.setAttribute("aria-label", b.title + ", " + code); };
+    if ((colState.CATCHUP || []).includes(code)) ct.classList.add("collapsed");
+    b.onclick = e => {
+      e.stopPropagation();
+      const s = new Set(colState.CATCHUP || []); s.has(code) ? s.delete(code) : s.add(code); colState.CATCHUP = [...s];
+      try { localStorage.setItem(COLKEY, JSON.stringify(colState)); } catch {}
+      ct.classList.toggle("collapsed", s.has(code)); sync();
+    };
+    sync(); hd.appendChild(b);
+  });
   sec.querySelectorAll(".catch-d button").forEach(b => b.onclick = () => { catchDays = +b.dataset.d; render(); });
   // tapping a player opens their recent matches right under the row; it stays on this tab
   sec.querySelectorAll("tbody tr").forEach(tr => {

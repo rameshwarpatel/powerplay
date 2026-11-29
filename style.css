@@ -972,3 +972,14 @@ html[data-theme="light"] section .card .mc:hover{box-shadow:0 6px 12px -6px #3a2
 .tile:hover{transform:translateZ(14px) translateY(-2px) scale(1.01);z-index:3;box-shadow:0 8px 16px -8px #0008}
 html[data-theme="light"] .tile:hover{box-shadow:0 8px 16px -8px #3a2f1c40}
 }
+
+.ct-h .ct-col{margin-left:auto}
+.ct.collapsed .ct-col svg{transform:rotate(-90deg)}
+.ct.collapsed>:not(.ct-h){display:none}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.catch .ct,.catch .ct .mc{transition:transform .28s var(--ease),box-shadow .28s var(--ease)}
+.catch .ct:hover{transform:translateZ(14px) translateY(-2px) scale(1.005);box-shadow:0 8px 16px -8px #0008}
+.catch .ct .mc:hover{transform:translateZ(8px) translateY(-1px) scale(1.01);position:relative;z-index:4;box-shadow:0 6px 12px -6px #0008}
+html[data-theme="light"] .catch .ct:hover{box-shadow:0 8px 16px -8px #3a2f1c40}
+html[data-theme="light"] .catch .ct .mc:hover{box-shadow:0 6px 12px -6px #3a2f1c33}
+}
