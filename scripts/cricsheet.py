@@ -47,20 +47,21 @@ def download(cache, listfile):
             print(f"  cricsheet {t}: cached file is not a valid zip, downloading again")
         for attempt in (1, 2, 3):
             try:
-                req = urllib.request.Request(BASE + f"{t}_json.zip", headers={"User-Agent": "Mozilla/5.0 (ipl-form-site)"})
+                req = urllib.request.Request(BASE + f"{t}_json.zip", headers=HEADERS)
                 with urllib.request.urlopen(req, timeout=120) as r:
-                    data = r.read()
+                    data, status, ctype = r.read(), r.status, r.headers.get("Content-Type", "")
                 tmp = f.with_suffix(".tmp")
                 tmp.write_bytes(data)
                 if not _is_zip(tmp):
                     tmp.unlink()
-                    raise ValueError(f"response was not a zip ({len(data)} bytes)")
+                    peek = re.sub(r"\s+", " ", data[:160].decode("utf-8", "replace"))
+                    raise ValueError(f"response was not a zip ({len(data)} bytes, HTTP {status}, {ctype or 'no content-type'}: {peek!r})")
                 tmp.replace(f)
                 print(f"  cricsheet {t}: downloaded {len(data) // 1024} KB")
                 break
             except Exception as e:
                 print(f"  cricsheet {t}: attempt {attempt} failed ({e})")
-                time.sleep(3 * attempt)
+                time.sleep(5 * attempt * attempt)
         else:
             if f.exists() and not _is_zip(f):
                 f.unlink()          # never keep a broken file around
@@ -335,6 +336,8 @@ def covered(cache, since):
     return out
 
 
+HEADERS = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+           "Accept": "application/zip,application/octet-stream,*/*;q=0.8", "Accept-Language": "en", "Referer": "https://cricsheet.org/downloads/"}
 PEOPLE_URL = "https://cricsheet.org/register/people.csv"
 
 
