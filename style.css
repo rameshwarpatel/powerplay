@@ -1007,3 +1007,14 @@ a.nm-l.rel{--hl:#19e0a0;--hlt:#04281c}
 .rg-c .more{font-weight:400;white-space:normal}
 .rg-c.open{box-shadow:var(--e1)}
 .rg-c .pairs{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}
+
+.rg-pl{display:none}
+.au-mp{padding-bottom:14px}
+.mp-c{margin:0 12px 14px;padding:10px 12px 12px;border-radius:var(--r-md);background:color-mix(in srgb,var(--c) 11%,transparent);box-shadow:inset 6px 0 0 var(--c)}
+.mp-h{display:flex;align-items:center;gap:10px;margin:0 0 4px 8px;font-family:var(--font-num)}
+.mp-h b{font-size:17px;font-weight:800}
+.mp-h small{margin-left:auto;font-size:12px;color:var(--on-surface-variant)}
+.mp-c .rg-bp{margin-left:8px}
+.mp-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;margin:6px 0 4px 8px}
+.mp-g .rg-c{margin:0;background:var(--surface-container)}
+.mp-g .card.open{grid-column:1/-1}
