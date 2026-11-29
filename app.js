@@ -40,6 +40,8 @@ const ICON = {
   WK: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22v-6.5L4.6 10.2a1.3 1.3 0 0 1 2.3-1.1L8.4 12V4.6a1.3 1.3 0 0 1 2.6 0V10h.5V3.2a1.3 1.3 0 0 1 2.6 0V10h.5V4.4a1.3 1.3 0 0 1 2.6 0V11h.4V7.6a1.3 1.3 0 0 1 2.6 0V16c0 3.4-2.2 6-5.4 6z"/></svg>'};
 const ROLE = {BAT: ["Batter", ["BAT"]], BOWL: ["Bowler", ["BOWL"]], AR: ["All-rounder", ["BAT", "BOWL"]], WK: ["Wicket-keeper", ["WK"]]};
 const CNAME = {nl:"Netherlands",in:"India",au:"Australia",za:"South Africa",nz:"New Zealand","gb-eng":"England",af:"Afghanistan",lk:"Sri Lanka",tt:"Trinidad & Tobago",gy:"Guyana",jm:"Jamaica",bb:"Barbados",bd:"Bangladesh",zw:"Zimbabwe",us:"USA",ae:"UAE",ie:"Ireland",jp:"Japan",sco:"Scotland",ca:"Canada",wi:"West Indies",np:"Nepal"};
+const ciUrl = (n, id) => id ? "https://www.espncricinfo.com/cricketers/" + n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + id : "https://www.espncricinfo.com/search?q=" + encodeURIComponent(n);
+const nmLink = p => `<a class="nm-l" target="_blank" rel="noopener noreferrer" title="Open ${esc(p.name)} on ESPNcricinfo" onclick="event.stopPropagation()" href="${ciUrl(p.name, p.cricinfo)}">${esc(p.name)}</a>`;
 const flag = c => c ? `<img class="flag" src="assets/flags/${c}.svg" alt="${CNAME[c] || c}" title="${CNAME[c] || c}" onerror="this.remove()">` : "";
 const capBadge = p => p.captain ? '<span class="cap" title="Captain">C</span>' : "";
 const roleBadge = r => ROLE[r] ? `<span class="role" title="${ROLE[r][0]}">${ROLE[r][1].map(k => ICON[k]).join("")}</span>` : "";
@@ -156,7 +158,7 @@ function catchup() {
       byTeam[t].map(r => {
         const bc = r.bat.length ? r.bat.map(bat).join("") + `<small class="ct-s">${r.runs} runs${r.avg != null ? " · avg " + r.avg.toFixed(1) : ""}</small>` : '<span class="dim">–</span>';
         const bwc = r.bowl.length ? r.bowl.map(bowl).join("") + `<small class="ct-s">${r.wk} wkt${r.wk === 1 ? "" : "s"}${r.wk ? " · avg " + (r.rc / r.wk).toFixed(1) : ""}</small>` : '<span class="dim">–</span>';
-        return `<tr data-n="${esc(r.p.name)}" tabindex="0"><td class="ct-p"><b>${esc(r.p.name)}${capBadge(r.p)}${r.p.released ? ' <span class="rl">released</span>' : ""}</b><span>${flag(r.p.country)}${roleBadge(r.p.role)}</span></td><td class="ct-m">${r.n}</td><td>${bc}</td><td>${bwc}</td></tr>`;
+        return `<tr data-n="${esc(r.p.name)}" tabindex="0"><td class="ct-p"><b>${nmLink(r.p)}${capBadge(r.p)}${r.p.released ? ' <span class="rl">released</span>' : ""}</b><span>${flag(r.p.country)}${roleBadge(r.p.role)}</span></td><td class="ct-m">${r.n}</td><td>${bc}</td><td>${bwc}</td></tr>`;
       }).join("") + `</tbody></table></div></div>`;
   });
   sec.innerHTML = h;
@@ -216,7 +218,7 @@ function releasedCard(p) {
   const dash = '<span class="dim">–</span>';
   const bt = lastList(p.name, "bat"), bw = lastList(p.name, "bowl");
   return `<article class="card rcard" tabindex="0" data-n="${esc(p.name)}">` +
-    `<div class="top"><span class="av">${esc(ini)}</span><div class="who"><b class="nm">${esc(p.name)}${capBadge(p)}</b><span class="meta">${flag(p.country)}${roleBadge(p.role)}<small>${meta}${p.note ? ' · <span class="rl">' + esc(p.note) + "</span>" : ""}</small></span></div>` +
+    `<div class="top"><span class="av">${esc(ini)}</span><div class="who"><b class="nm">${nmLink(p)}${capBadge(p)}</b><span class="meta">${flag(p.country)}${roleBadge(p.role)}<small>${meta}${p.note ? ' · <span class="rl">' + esc(p.note) + "</span>" : ""}</small></span></div>` +
     `<div class="avg">${key ? `<b class="${keyCls}">${key[0]}</b><small>${key[1]}</small>` : `<b class="dimv">–</b><small>no ${esc(LSEASON)}</small>`}</div></div>` +
     (b ? `<div class="ss"><em>Batting</em>${ssT(b.runs, "Runs")}${ssT(b.avg == null ? "–" : b.avg.toFixed(1), "Avg")}${ssT(b.sr == null ? "–" : b.sr.toFixed(0), "SR")}${ssT(b.hs + (b.hsno ? "*" : ""), "HS")}${ssT(b.f + "/" + b.h, "50/100")}</div>` : "") +
     (w ? `<div class="ss"><em>Bowling</em>${ssT(w.wkts, "Wkts")}${ssT(w.econ.toFixed(1), "Econ")}${ssT(w.avg == null ? "–" : w.avg.toFixed(1), "Avg")}${ssT(w.best, "Best")}${ssT(w.overs, "Overs")}</div>` : "") +
@@ -300,7 +302,7 @@ function renderAuction(main) {
     rg.innerHTML = `<h3>Registered players by nationality</h3><p class="au-as">${G.total.toLocaleString("en-GB")} players registered for the auction (${esc(G.asof)})</p>` +
       `<div class="rg-sum"><div><b>${G.indian}</b><span>Indian<small>${G.capped.india} capped · ${G.uncapped.india} uncapped</small></span></div><div><b>${G.overseas}</b><span>Overseas<small>${G.capped.overseas} capped · ${G.uncapped.overseas} uncapped · ${G.associate} associate</small></span></div></div>` +
       `<div class="au-scroll"><table><thead><tr><th>Nationality</th><th>Players</th><th>Share</th><th class="rg-ph">Major Players Registered</th></tr></thead><tbody>` +
-      G.countries.map(c => `<tr style="--c:${c.col};--ink:${ink(c.col)}" class="${c.n === "India" ? "rg-in" : ""}"><th scope="row"><span class="rg-fl">${flag(c.c)}</span>${esc(c.n)}</th><td class="au-money"><span>${c.k}</span></td><td class="rg-pc"><i style="width:${Math.max(2, c.k * 100 / G.countries[0].k)}%"></i><span>${pc(c.k)}</span></td><td class="rg-pl">${c.pl.length ? [...new Set(c.pl.map(x => x[2]))].map(b => `<div class="rg-bp">${b ? "Base price " + esc(b) : "Base price not reported"}</div>` + c.pl.filter(x => x[2] === b).map(([n, r, , id]) => `<div class="rg-p"><a class="rg-n" target="_blank" rel="noopener noreferrer" title="Open ${esc(n)} on ESPNcricinfo" href="${id ? "https://www.espncricinfo.com/cricketers/" + n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + id : "https://www.espncricinfo.com/search?q=" + encodeURIComponent(n)}">${esc(n)}</a>${roleBadge(r)}</div>`).join("")).join("") : "—"}</td></tr>`).join("") +
+      G.countries.map(c => `<tr style="--c:${c.col};--ink:${ink(c.col)}" class="${c.n === "India" ? "rg-in" : ""}"><th scope="row"><span class="rg-fl">${flag(c.c)}</span>${esc(c.n)}</th><td class="au-money"><span>${c.k}</span></td><td class="rg-pc"><i style="width:${Math.max(2, c.k * 100 / G.countries[0].k)}%"></i><span>${pc(c.k)}</span></td><td class="rg-pl">${c.pl.length ? [...new Set(c.pl.map(x => x[2]))].map(b => `<div class="rg-bp">${b ? "Base price " + esc(b) : "Base price not reported"}</div>` + c.pl.filter(x => x[2] === b).map(([n, r, , id]) => `<div class="rg-p"><a class="rg-n" target="_blank" rel="noopener noreferrer" title="Open ${esc(n)} on ESPNcricinfo" href="${ciUrl(n, id)}">${esc(n)}</a>${roleBadge(r)}</div>`).join("")).join("") : "—"}</td></tr>`).join("") +
       `</tbody><tfoot><tr><th scope="row">All registered</th><td class="au-open">${G.total.toLocaleString("en-GB")}</td><td></td><td></td></tr></tfoot></table></div>`;
     main.appendChild(rg);
   }
@@ -420,7 +422,7 @@ function render() {
       const hd = groupBy === "role" && (idx === 0 || rord(ps[idx - 1].p) !== rord(p)) ? `<h3 class="grp">${RGRP[p.role || ""] || RGRP[""]} <small>${ps.filter(x => rord(x.p) === rord(p)).length}</small></h3>` : "";
       const stale = last && META.since && last.date < META.since;
       return hd + `<article class="card${stale ? " stale" : ""}" tabindex="0" data-n="${esc(p.name)}">` +
-        `<div class="top"><span class="av">${esc(ini)}${photo(p.name)}</span><div class="who"><b class="nm">${esc(p.name)}${capBadge(p)}${potmBadge(p.name)}</b><span class="meta">${flag(p.country)}${roleBadge(p.role)}` +
+        `<div class="top"><span class="av">${esc(ini)}${photo(p.name)}</span><div class="who"><b class="nm">${nmLink(p)}${capBadge(p)}${potmBadge(p.name)}</b><span class="meta">${flag(p.country)}${roleBadge(p.role)}` +
         `<small>${last ? "Last played " + esc(last.date) + (stale ? ' · <span class="old">not recent</span>' : "") : "No matches found"}${p.released ? ' · <span class="rl">' + esc(p.note || "released") + "</span>" : p.withdrawn ? ' · <span class="wd">withdrawn</span>' : ""}</small></span></div>` +
         `<div class="avg"><b class="${bowler ? bowlAvgTier(stat) : batAvgTier(stat)}">${stat == null ? "–" : stat.toFixed(1)}</b><small>${bowler ? "bowl avg" : "bat avg"}</small></div></div>` +
         (p.role === "AR"
