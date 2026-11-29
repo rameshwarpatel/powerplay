@@ -24,7 +24,7 @@ window.IPL_AUCTION = {
 
 // Players registered for the 16 Dec 2026 mini-auction (long list, before the IPL shortlists the final pool).
 // Source: media roundups of the IPL registration list (the iplt20.com page could not be read); counts add up to 1,220.
-// col = colour of the national side. c = flag file in assets/flags. pl = the players named in those roundups: [name, role (BAT/BOWL/AR/WK), base price]. Roles added by hand. An optional 4th value is the ESPNcricinfo player id (gives a direct profile link); without it the name links to a Cricinfo search. Bangladesh base prices were not reported.
+// col = colour of the national side. c = flag file in assets/flags. pl = the players named in those roundups: [name, role (BAT/BOWL/AR/WK), base price]. Roles added by hand. An optional 4th value is the ESPNcricinfo player id (gives a direct profile link); without it the name links to a Google search for the Cricinfo profile. Bangladesh base prices were not reported.
 window.IPL_REGISTERED = {
   asof: "late Nov 2026",
   total: 1220, indian: 939, overseas: 281,
