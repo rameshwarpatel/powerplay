@@ -933,3 +933,11 @@ section.collapsed>:not(h2){display:none}
 .pl-nat{text-align:left!important;font-weight:600!important}
 .pl-bp{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
 .au-pl th[scope=row]{font-size:15px}
+.rg-pl{text-align:left!important;white-space:normal!important;min-width:240px;font-weight:500!important;vertical-align:top}
+.rg-ph{text-align:left!important}
+.rg-p{display:flex;align-items:center;gap:8px;padding:3px 0;font-size:14px}
+.rg-n{font-weight:700}
+.rg-p .role{display:inline-flex;vertical-align:middle}
+.rg-p em{margin-left:auto;font-style:normal;font-size:12px;color:var(--on-surface-variant);font-variant-numeric:tabular-nums}
+.au-rg td,.au-rg th[scope=row]{vertical-align:top}
+.au-rg .rg-pc{vertical-align:top}
