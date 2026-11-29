@@ -960,3 +960,6 @@ a.nm-l,a.rg-n{border-radius:4px;transition:background-color .15s var(--ease),col
 a.nm-l:hover,a.nm-l:focus-visible,a.rg-n:hover,a.rg-n:focus-visible{color:#04281c;background:#19e0a0;box-shadow:0 0 0 3px #19e0a0;text-decoration:none;border-bottom-color:transparent}
 a.nm-l,a.rg-n{background:linear-gradient(#19e0a0,#19e0a0) no-repeat right center/0% 100%;transition:background-size .28s var(--ease),color .2s var(--ease)}
 a.nm-l:hover,a.nm-l:focus-visible,a.rg-n:hover,a.rg-n:focus-visible{background-size:100% 100%;color:#04281c;font-style:italic;box-shadow:none;text-decoration:none;border-bottom-color:transparent}
+a.nm-l,a.rg-n{position:relative;isolation:isolate;background:none!important;transition:color .3s var(--ease)}
+a.nm-l::before,a.rg-n::before{content:"";position:absolute;z-index:-1;top:-2px;bottom:-2px;right:-6px;width:0;background:#19e0a0;transform:skewX(-20deg);transition:width .7s var(--ease);pointer-events:none}
+a.nm-l:hover::before,a.nm-l:focus-visible::before,a.rg-n:hover::before,a.rg-n:focus-visible::before{width:calc(100% + 12px)}
