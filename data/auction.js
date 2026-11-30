@@ -1,5 +1,5 @@
 // Auction purse and squad slots after the IPL 2027 retention deadline (17 Nov 2026).
-// Sources: the IPL's Team Purses panel and news roundups (MI corrected from 30.25 to 32.60 cr; the ten purses now add up to the 297.95 cr, 66 slots and 25 overseas places that the IPL reported). Auction start time (11:00 AM IST, ITC Grand Goa) is from the IPL's 18 Nov announcement.
+// Sources: the official IPL site's Team Purses panel (MI Rs 30.25 crore, kept as supplied) plus news roundups for the other nine. Auction start time (11:00 AM IST, ITC Grand Goa) is from the IPL's 18 Nov announcement.
 // Edit this file after trades or the auction.
 // purse = crore rupees left; slots = open squad places (max squad 25); os = open overseas places.
 window.IPL_AUCTION = {
@@ -13,7 +13,7 @@ window.IPL_AUCTION = {
     KKR:  {purse: 41.65, slots: 8, os: 3},
     SRH:  {purse: 40.15, slots: 7, os: 3},
     DC:   {purse: 39.50, slots: 9, os: 4},
-    MI:   {purse: 32.60, slots: 9, os: 2},
+    MI:   {purse: 30.25, slots: 9, os: 2},
     CSK:  {purse: 28.05, slots: 6, os: 2},
     RR:   {purse: 27.05, slots: 6, os: 3},
     PBKS: {purse: 18.60, slots: 6, os: 2},
