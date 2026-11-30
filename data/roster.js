@@ -1103,6 +1103,13 @@ window.IPL_ROSTER = {
    "released": true
   },
   {
+   "name": "Marco Jansen",
+   "team": "PBKS",
+   "role": "AR",
+   "country": "za",
+   "released": true
+  },
+  {
    "name": "Marcus Stoinis",
    "team": "PBKS",
    "role": "AR",
