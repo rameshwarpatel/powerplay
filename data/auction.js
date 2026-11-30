@@ -16,7 +16,7 @@ window.IPL_AUCTION = {
     MI:   {purse: 30.25, slots: 9, os: 2},
     CSK:  {purse: 28.05, slots: 6, os: 2},
     RR:   {purse: 27.05, slots: 6, os: 3},
-    PBKS: {purse: 18.60, slots: 6, os: 2},
+    PBKS: {purse: 25.60, slots: 6, os: 2},
     RCB:  {purse: 14.15, slots: 5, os: 1},
     GT:   {purse: 8.75,  slots: 3, os: 2}
   }
