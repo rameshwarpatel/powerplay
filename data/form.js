@@ -460,6 +460,18 @@ window.IPL_FORM = {
  "Abhishek Sharma": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "runs": 1,
+    "balls": 5,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "ODI",
     "competition": "ACC Men's Asia Cup Rising Stars 2026",
@@ -812,21 +824,21 @@ window.IPL_FORM = {
     "runs": 56,
     "balls": 22,
     "out": true
-   },
-   {
-    "date": "2026-05-18",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "MA Chidambaram Stadium, Chennai",
-    "result": "Sunrisers Hyderabad won by 5 wickets",
-    "team": "SRH",
-    "opponent": "CSK",
-    "runs": 26,
-    "balls": 21,
-    "out": true
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "overs": 2,
+    "runs": 21,
+    "wkts": 0
+   },
    {
     "date": "2026-11-26",
     "format": "ODI",
@@ -2146,6 +2158,18 @@ window.IPL_FORM = {
  },
  "Salil Arora": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "runs": 6,
+    "balls": 13,
+    "out": false
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -8970,6 +8994,18 @@ window.IPL_FORM = {
  "Ramandeep Singh": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "runs": 15,
+    "balls": 16,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -11862,6 +11898,18 @@ window.IPL_FORM = {
  "Naman Dhir": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "runs": 0,
+    "balls": 1,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -12210,18 +12258,6 @@ window.IPL_FORM = {
     "balls": 13,
     "out": true,
     "top": true
-   },
-   {
-    "date": "2026-04-04",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Arun Jaitley Stadium, Delhi",
-    "result": "Delhi Capitals won by 6 wickets",
-    "team": "MI",
-    "opponent": "DC",
-    "runs": 28,
-    "balls": 21,
-    "out": true
    }
   ],
   "bowl": [
@@ -26326,6 +26362,18 @@ window.IPL_FORM = {
  "Prabhsimran Singh": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "runs": 28,
+    "balls": 15,
+    "out": true
+   },
+   {
     "date": "2026-11-24",
     "format": "ODI",
     "competition": "Asia Cup Rising Stars 2026",
@@ -38993,6 +39041,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Rajasthan",
+    "opponent": "Punjab",
+    "overs": 4,
+    "runs": 20,
+    "wkts": 4
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -45038,6 +45098,19 @@ window.IPL_FORM = {
  "Krish Bhagat": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "runs": 38,
+    "balls": 34,
+    "out": true,
+    "top": true
+   },
+   {
     "date": "2026-11-20",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -45075,6 +45148,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "overs": 2,
+    "runs": 20,
+    "wkts": 0
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -46770,6 +46855,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Rajasthan",
+    "opponent": "Punjab",
+    "overs": 4,
+    "runs": 22,
+    "wkts": 2
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -48808,6 +48905,18 @@ window.IPL_FORM = {
  "Harpreet Brar": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "runs": 1,
+    "balls": 4,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -48870,6 +48979,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "overs": 2,
+    "runs": 20,
+    "wkts": 1
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -58878,6 +58999,19 @@ window.IPL_FORM = {
  "Will O'Rourke": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "TEST",
+    "competition": "Plunket Shield 2026",
+    "venue": "University Oval, Dunedin",
+    "result": "Canterbury won by 8 wickets",
+    "inn": 1,
+    "team": "Canterbury",
+    "opponent": "Auckland",
+    "runs": 0,
+    "balls": 9,
+    "out": true
+   },
+   {
     "date": "2026-06-25",
     "format": "Test",
     "competition": "New Zealand tour of England 2026",
@@ -58981,6 +59115,32 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-27",
+    "format": "TEST",
+    "competition": "Plunket Shield 2026",
+    "venue": "University Oval, Dunedin",
+    "result": "Canterbury won by 8 wickets",
+    "inn": 2,
+    "team": "Canterbury",
+    "opponent": "Auckland",
+    "overs": 11,
+    "runs": 24,
+    "wkts": 3
+   },
+   {
+    "date": "2026-11-27",
+    "format": "TEST",
+    "competition": "Plunket Shield 2026",
+    "venue": "University Oval, Dunedin",
+    "result": "Canterbury won by 8 wickets",
+    "inn": 1,
+    "team": "Canterbury",
+    "opponent": "Auckland",
+    "overs": 13,
+    "runs": 27,
+    "wkts": 2
+   },
    {
     "date": "2026-06-25",
     "format": "Test",
@@ -60116,6 +60276,33 @@ window.IPL_FORM = {
  },
  "Bevon Jacobs": {
   "bat": [
+   {
+    "date": "2026-11-27",
+    "format": "TEST",
+    "competition": "Plunket Shield 2026",
+    "venue": "University Oval, Dunedin",
+    "result": "Canterbury won by 8 wickets",
+    "inn": 2,
+    "team": "Auckland",
+    "opponent": "Canterbury",
+    "runs": 34,
+    "balls": 30,
+    "out": true
+   },
+   {
+    "date": "2026-11-27",
+    "format": "TEST",
+    "competition": "Plunket Shield 2026",
+    "venue": "University Oval, Dunedin",
+    "result": "Canterbury won by 8 wickets",
+    "inn": 1,
+    "team": "Auckland",
+    "opponent": "Canterbury",
+    "runs": 51,
+    "balls": 101,
+    "out": true,
+    "top": true
+   },
    {
     "date": "2026-11-19",
     "format": "FC",
@@ -61740,6 +61927,18 @@ window.IPL_FORM = {
  },
  "Mahipal Lomror": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Rajasthan",
+    "opponent": "Punjab",
+    "runs": 29,
+    "balls": 12,
+    "out": false
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -64119,8 +64318,33 @@ window.IPL_FORM = {
   ]
  },
  "Umesh Yadav": {
-  "bat": [],
+  "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "runs": 0,
+    "balls": 2,
+    "out": true
+   }
+  ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy 2026",
+    "venue": "Vidarbha Cricket Association Ground, Nagpur",
+    "result": "Rajasthan won by 8 wickets (with 56 balls remaining)",
+    "team": "Punjab",
+    "opponent": "Rajasthan",
+    "overs": 1.4,
+    "runs": 27,
+    "wkts": 0
+   },
    {
     "date": "2026-11-24",
     "format": "T20",
@@ -66283,6 +66507,6 @@ window.IPL_FORM = {
   ]
  }
 };
-window.IPL_FORM_META = {"updated": "2026-11-29", "since": "2026-03-28", "matches": 1115, "players": 289};
+window.IPL_FORM_META = {"updated": "2026-11-30", "since": "2026-03-28", "matches": 1119, "players": 289};
 window.IPL_LAST = {"season":"","stats":{},"matches":{}};
 window.IPL_CRICINFO = {"Rohit Sharma":"924355"};
