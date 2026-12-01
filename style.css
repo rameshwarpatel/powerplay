@@ -91,7 +91,7 @@ footer{padding:0 24px 32px;color:var(--on-surface-variant);font-size:12px;letter
 /* ---- scoreboard theme (Sora, uppercase labels, dark) ---- */
 header{background:linear-gradient(180deg,#1a1a1d,var(--surface-container));border-bottom:var(--hair) solid var(--outline-variant)}
 h1{font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:26px}
-#sub{font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+#sub{font-family:var(--font-num);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 #fmts button,nav button{font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
 #fmts button.on,nav button.on{background:var(--primary);color:#fff}
 nav button.tm.on{background:var(--c);color:var(--ink)}
