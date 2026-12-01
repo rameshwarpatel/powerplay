@@ -2541,6 +2541,18 @@ window.IPL_FORM = {
  "Harsh Dubey": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Vidarbha won by 45 runs",
+    "team": "Vidarbha",
+    "opponent": "Kerala",
+    "runs": 5,
+    "balls": 3,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "ODI",
     "competition": "ACC Men's Asia Cup Rising Stars 2026",
@@ -2666,6 +2678,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Vidarbha won by 45 runs",
+    "team": "Vidarbha",
+    "opponent": "Kerala",
+    "overs": 4,
+    "runs": 35,
+    "wkts": 3
+   },
    {
     "date": "2026-11-26",
     "format": "ODI",
@@ -3346,6 +3370,19 @@ window.IPL_FORM = {
  "Jacob Duffy": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "New Zealand",
+    "opponent": "India",
+    "runs": 2,
+    "balls": 2,
+    "out": false
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -3432,6 +3469,32 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "New Zealand",
+    "opponent": "India",
+    "overs": 15,
+    "runs": 28,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "New Zealand",
+    "opponent": "India",
+    "overs": 17,
+    "runs": 57,
+    "wkts": 2
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -4610,6 +4673,18 @@ window.IPL_FORM = {
  "Suyash Sharma": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "runs": 0,
+    "balls": 3,
+    "out": true
+   },
+   {
     "date": "2026-11-20",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -4623,6 +4698,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "overs": 3.5,
+    "runs": 40,
+    "wkts": 1
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -5003,6 +5090,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Baroda",
+    "opponent": "Delhi",
+    "overs": 4,
+    "runs": 31,
+    "wkts": 0
+   },
    {
     "date": "2026-11-24",
     "format": "T20",
@@ -5777,6 +5876,32 @@ window.IPL_FORM = {
  "Devdutt Padikkal": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 59,
+    "balls": 156,
+    "out": false
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 21,
+    "balls": 20,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -6403,6 +6528,19 @@ window.IPL_FORM = {
  },
  "Jitesh Sharma": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Baroda",
+    "opponent": "Delhi",
+    "runs": 55,
+    "balls": 26,
+    "out": false,
+    "top": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -7622,6 +7760,18 @@ window.IPL_FORM = {
  "Finn Allen": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Zayed Cricket Stadium, Abu Dhabi",
+    "result": "MI Emirates won by 4 wickets (with 9 balls remaining)",
+    "team": "Abu Dhabi Knight Riders",
+    "opponent": "MI Emirates",
+    "runs": 0,
+    "balls": 2,
+    "out": true
+   },
+   {
     "date": "2026-11-29",
     "format": "T20",
     "competition": "International League T20 2026",
@@ -8502,6 +8652,18 @@ window.IPL_FORM = {
  },
  "Angkrish Raghuvanshi": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "runs": 16,
+    "balls": 14,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -9882,6 +10044,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Zayed Cricket Stadium, Abu Dhabi",
+    "result": "MI Emirates won by 4 wickets (with 9 balls remaining)",
+    "team": "MI Emirates",
+    "opponent": "Abu Dhabi Knight Riders",
+    "overs": 4,
+    "runs": 15,
+    "wkts": 3
+   },
+   {
     "date": "2026-11-28",
     "format": "T20",
     "competition": "International League T20 2026",
@@ -10115,6 +10289,19 @@ window.IPL_FORM = {
  "Jasprit Bumrah": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 4,
+    "balls": 17,
+    "out": false
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -10165,6 +10352,32 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "India",
+    "opponent": "New Zealand",
+    "overs": 16,
+    "runs": 49,
+    "wkts": 2
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "overs": 26,
+    "runs": 49,
+    "wkts": 0
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -10474,6 +10687,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "overs": 4,
+    "runs": 35,
+    "wkts": 2
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -11255,6 +11480,19 @@ window.IPL_FORM = {
  },
  "Suryakumar Yadav": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "runs": 47,
+    "balls": 25,
+    "out": true,
+    "top": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -13539,6 +13777,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Zayed Cricket Stadium, Abu Dhabi",
+    "result": "MI Emirates won by 4 wickets (with 9 balls remaining)",
+    "team": "Abu Dhabi Knight Riders",
+    "opponent": "MI Emirates",
+    "overs": 4,
+    "runs": 20,
+    "wkts": 1
+   },
+   {
     "date": "2026-11-29",
     "format": "T20",
     "competition": "International League T20 2026",
@@ -14329,6 +14579,18 @@ window.IPL_FORM = {
  "Sanju Samson": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Vidarbha won by 45 runs",
+    "team": "Kerala",
+    "opponent": "Vidarbha",
+    "runs": 11,
+    "balls": 9,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -14681,18 +14943,6 @@ window.IPL_FORM = {
     "out": false,
     "top": true,
     "potm": true
-   },
-   {
-    "date": "2026-05-02",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "MA Chidambaram Stadium, Chennai",
-    "result": "Chennai Super Kings won by 8 wickets",
-    "team": "CSK",
-    "opponent": "MI",
-    "runs": 11,
-    "balls": 9,
-    "out": true
    }
   ],
   "bowl": []
@@ -15290,6 +15540,18 @@ window.IPL_FORM = {
  "Sarfaraz Khan": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "runs": 7,
+    "balls": 6,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -15799,6 +16061,18 @@ window.IPL_FORM = {
  "Shivam Dube": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "runs": 40,
+    "balls": 24,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -16146,21 +16420,21 @@ window.IPL_FORM = {
     "runs": 45,
     "balls": 27,
     "out": false
-   },
-   {
-    "date": "2026-03-30",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Barsapara Cricket Stadium, Guwahati",
-    "result": "Rajasthan Royals won by 8 wickets",
-    "team": "CSK",
-    "opponent": "RR",
-    "runs": 6,
-    "balls": 4,
-    "out": true
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "overs": 4,
+    "runs": 31,
+    "wkts": 0
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -16454,6 +16728,18 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "England",
+    "opponent": "Western Australia",
+    "runs": 2,
+    "balls": 10,
+    "out": true
+   },
+   {
     "date": "2026-10-25",
     "format": "ODI",
     "competition": "Pakistan ODI Tri-Series 2026/27",
@@ -16647,6 +16933,18 @@ window.IPL_FORM = {
     "overs": 4.3,
     "runs": 35,
     "wkts": 1
+   },
+   {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "England",
+    "opponent": "Western Australia",
+    "overs": 5,
+    "runs": 33,
+    "wkts": 2
    },
    {
     "date": "2026-10-25",
@@ -17191,6 +17489,19 @@ window.IPL_FORM = {
  "Matt Henry": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "New Zealand",
+    "opponent": "India",
+    "runs": 19,
+    "balls": 25,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -17296,6 +17607,32 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "New Zealand",
+    "opponent": "India",
+    "overs": 17,
+    "runs": 42,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "New Zealand",
+    "opponent": "India",
+    "overs": 23,
+    "runs": 58,
+    "wkts": 2
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -17440,6 +17777,19 @@ window.IPL_FORM = {
  },
  "Anshul Kamboj": {
   "bat": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 0,
+    "balls": 5,
+    "out": true
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -17593,6 +17943,32 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "India",
+    "opponent": "New Zealand",
+    "overs": 11,
+    "runs": 62,
+    "wkts": 1
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "overs": 22,
+    "runs": 79,
+    "wkts": 2
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -17915,6 +18291,18 @@ window.IPL_FORM = {
     "opponent": "Australia",
     "runs": 11,
     "balls": 16,
+    "out": true
+   },
+   {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "England",
+    "opponent": "Western Australia",
+    "runs": 13,
+    "balls": 17,
     "out": true
    },
    {
@@ -18242,6 +18630,18 @@ window.IPL_FORM = {
     "wkts": 1
    },
    {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "England",
+    "opponent": "Western Australia",
+    "overs": 8,
+    "runs": 34,
+    "wkts": 3
+   },
+   {
     "date": "2026-09-27",
     "format": "ODI",
     "competition": "Sri Lanka tour of England 2026",
@@ -18564,18 +18964,6 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 39,
     "wkts": 1
-   },
-   {
-    "date": "2026-05-17",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Arun Jaitley Stadium, Delhi",
-    "result": "Delhi Capitals won by 5 wickets",
-    "team": "RR",
-    "opponent": "DC",
-    "overs": 4,
-    "runs": 35,
-    "wkts": 2
    }
   ]
  },
@@ -19994,6 +20382,32 @@ window.IPL_FORM = {
  "Yashasvi Jaiswal": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 22,
+    "balls": 55,
+    "out": true
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 0,
+    "balls": 6,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -20732,6 +21146,20 @@ window.IPL_FORM = {
  },
  "Dhruv Jurel": {
   "bat": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 88,
+    "balls": 170,
+    "out": true,
+    "top": true
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -21636,6 +22064,19 @@ window.IPL_FORM = {
  "Shubman Gill": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 17,
+    "balls": 29,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -22000,19 +22441,6 @@ window.IPL_FORM = {
     "runs": 56,
     "balls": 40,
     "out": true
-   },
-   {
-    "date": "2026-04-08",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Arun Jaitley Stadium, Delhi",
-    "result": "Gujarat Titans won by 1 runs",
-    "team": "GT",
-    "opponent": "DC",
-    "runs": 70,
-    "balls": 45,
-    "out": true,
-    "top": true
    }
   ],
   "bowl": [
@@ -22391,6 +22819,32 @@ window.IPL_FORM = {
  "Glenn Phillips": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "New Zealand",
+    "opponent": "India",
+    "runs": 10,
+    "balls": 7,
+    "out": false
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "New Zealand",
+    "opponent": "India",
+    "runs": 36,
+    "balls": 67,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -22621,6 +23075,19 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "New Zealand",
+    "opponent": "India",
+    "overs": 6,
+    "runs": 21,
+    "wkts": 0
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -22637,6 +23104,19 @@ window.IPL_FORM = {
  },
  "Washington Sundar": {
   "bat": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 10,
+    "balls": 60,
+    "out": true
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -22931,6 +23411,32 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "India",
+    "opponent": "New Zealand",
+    "overs": 18,
+    "runs": 63,
+    "wkts": 2
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "overs": 9,
+    "runs": 36,
+    "wkts": 1
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -23711,6 +24217,18 @@ window.IPL_FORM = {
  "Rashid Khan": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Zayed Cricket Stadium, Abu Dhabi",
+    "result": "MI Emirates won by 4 wickets (with 9 balls remaining)",
+    "team": "MI Emirates",
+    "opponent": "Abu Dhabi Knight Riders",
+    "runs": 24,
+    "balls": 17,
+    "out": true
+   },
+   {
     "date": "2026-11-24",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -23845,6 +24363,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Zayed Cricket Stadium, Abu Dhabi",
+    "result": "MI Emirates won by 4 wickets (with 9 balls remaining)",
+    "team": "MI Emirates",
+    "opponent": "Abu Dhabi Knight Riders",
+    "overs": 4,
+    "runs": 27,
+    "wkts": 2
+   },
    {
     "date": "2026-11-28",
     "format": "T20",
@@ -26097,6 +26627,18 @@ window.IPL_FORM = {
  "Priyansh Arya": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "runs": 30,
+    "balls": 21,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -27182,6 +27724,18 @@ window.IPL_FORM = {
  "Shreyas Iyer": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "runs": 37,
+    "balls": 23,
+    "out": true
+   },
+   {
     "date": "2026-11-15",
     "format": "ODI",
     "competition": "India tour of New Zealand 2026/27",
@@ -27534,18 +28088,6 @@ window.IPL_FORM = {
     "team": "India",
     "opponent": "Ireland",
     "runs": 10,
-    "balls": 7,
-    "out": true
-   },
-   {
-    "date": "2026-06-26",
-    "format": "T20I",
-    "competition": "India tour of Ireland 2026",
-    "venue": "Civil Service Cricket Club, Stormont, Belfast",
-    "result": "Ireland won by 34 runs",
-    "team": "India",
-    "opponent": "Ireland",
-    "runs": 3,
     "balls": 7,
     "out": true
    }
@@ -29382,6 +29924,19 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "India",
+    "opponent": "New Zealand",
+    "overs": 16,
+    "runs": 55,
+    "wkts": 0
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -29738,18 +30293,6 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 43,
     "wkts": 1
-   },
-   {
-    "date": "2026-03-31",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
-    "result": "Punjab Kings won by 3 wickets",
-    "team": "GT",
-    "opponent": "PBKS",
-    "overs": 4,
-    "runs": 29,
-    "wkts": 3
    }
   ]
  },
@@ -30121,6 +30664,19 @@ window.IPL_FORM = {
  },
  "Rishabh Pant": {
   "bat": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 23,
+    "balls": 39,
+    "out": true
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -30822,6 +31378,18 @@ window.IPL_FORM = {
  "Ayush Badoni": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "runs": 1,
+    "balls": 3,
+    "out": true
+   },
+   {
     "date": "2026-11-22",
     "format": "ODI",
     "competition": "Asia Cup Rising Stars 2026",
@@ -31112,6 +31680,18 @@ window.IPL_FORM = {
  },
  "Nicholas Pooran": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Zayed Cricket Stadium, Abu Dhabi",
+    "result": "MI Emirates won by 4 wickets (with 9 balls remaining)",
+    "team": "MI Emirates",
+    "opponent": "Abu Dhabi Knight Riders",
+    "runs": 0,
+    "balls": 4,
+    "out": true
+   },
    {
     "date": "2026-11-28",
     "format": "T20",
@@ -33379,6 +33959,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "overs": 10,
+    "runs": 54,
+    "wkts": 2
+   },
+   {
     "date": "2026-05-24",
     "format": "T20",
     "competition": "Indian Premier League 2026",
@@ -34946,6 +35538,33 @@ window.IPL_FORM = {
  "KL Rahul": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 62,
+    "balls": 185,
+    "out": false,
+    "top": true
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 25,
+    "balls": 80,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -35552,6 +36171,18 @@ window.IPL_FORM = {
  "Nitish Rana": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "runs": 17,
+    "balls": 11,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -36018,6 +36649,18 @@ window.IPL_FORM = {
  "Tristan Stubbs": {
   "bat": [
    {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "runs": 21,
+    "balls": 24,
+    "out": false
+   },
+   {
     "date": "2026-11-19",
     "format": "TEST",
     "competition": "CSA 4-Day Series Division 1 2026",
@@ -36048,24 +36691,24 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 36 runs",
-    "team": "Warriors",
-    "opponent": "Lions",
-    "runs": 1,
-    "balls": 2,
-    "out": true
-   },
-   {
-    "date": "2026-11-14",
-    "format": "T20",
-    "competition": "CSA T20 Challenge 2026",
-    "venue": "Newlands, Cape Town",
     "result": "Warriors won by 8 wickets (with 11 balls remaining)",
     "team": "Warriors",
     "opponent": "Boland",
     "runs": 44,
     "balls": 40,
     "out": false
+   },
+   {
+    "date": "2026-11-14",
+    "format": "T20",
+    "competition": "CSA T20 Challenge 2026",
+    "venue": "Newlands, Cape Town",
+    "result": "Warriors won by 36 runs",
+    "team": "Warriors",
+    "opponent": "Lions",
+    "runs": 1,
+    "balls": 2,
+    "out": true
    },
    {
     "date": "2026-10-09",
@@ -36279,6 +36922,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "overs": 6,
+    "runs": 25,
+    "wkts": 1
+   },
+   {
     "date": "2026-11-19",
     "format": "TEST",
     "competition": "CSA 4-Day Series Division 1 2026",
@@ -36296,11 +36951,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 36 runs",
+    "result": "Warriors won by 8 wickets (with 11 balls remaining)",
     "team": "Warriors",
-    "opponent": "Lions",
-    "overs": 1,
-    "runs": 9,
+    "opponent": "Boland",
+    "overs": 2,
+    "runs": 20,
     "wkts": 0
    },
    {
@@ -36308,11 +36963,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 8 wickets (with 11 balls remaining)",
+    "result": "Warriors won by 36 runs",
     "team": "Warriors",
-    "opponent": "Boland",
-    "overs": 2,
-    "runs": 20,
+    "opponent": "Lions",
+    "overs": 1,
+    "runs": 9,
     "wkts": 0
    },
    {
@@ -36331,6 +36986,18 @@ window.IPL_FORM = {
  },
  "Prince Yadav": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "runs": 0,
+    "balls": 1,
+    "out": true
+   },
    {
     "date": "2026-11-22",
     "format": "T20",
@@ -36501,6 +37168,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "overs": 2,
+    "runs": 28,
+    "wkts": 0
+   },
    {
     "date": "2026-11-22",
     "format": "ODI",
@@ -36849,18 +37528,6 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 47,
     "wkts": 1
-   },
-   {
-    "date": "2026-04-05",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
-    "result": "Lucknow Super Giants won by 5 wickets",
-    "team": "LSG",
-    "opponent": "SRH",
-    "overs": 4,
-    "runs": 34,
-    "wkts": 2
    }
   ]
  },
@@ -37741,6 +38408,18 @@ window.IPL_FORM = {
  "Sherfane Rutherford": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Zayed Cricket Stadium, Abu Dhabi",
+    "result": "MI Emirates won by 4 wickets (with 9 balls remaining)",
+    "team": "MI Emirates",
+    "opponent": "Abu Dhabi Knight Riders",
+    "runs": 14,
+    "balls": 11,
+    "out": false
+   },
+   {
     "date": "2026-11-28",
     "format": "T20",
     "competition": "International League T20 2026",
@@ -38090,18 +38769,6 @@ window.IPL_FORM = {
     "runs": 0,
     "balls": 1,
     "out": true
-   },
-   {
-    "date": "2026-04-20",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Narendra Modi Stadium, Ahmedabad",
-    "result": "Mumbai Indians won by 99 runs",
-    "team": "MI",
-    "opponent": "GT",
-    "runs": 1,
-    "balls": 2,
-    "out": false
    }
   ],
   "bowl": [
@@ -38592,6 +39259,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "overs": 4,
+    "runs": 34,
+    "wkts": 0
+   },
    {
     "date": "2026-09-30",
     "format": "ODI",
@@ -39968,6 +40647,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "overs": 4,
+    "runs": 39,
+    "wkts": 1
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -40366,6 +41057,18 @@ window.IPL_FORM = {
  "Digvesh Rathi": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "runs": 3,
+    "balls": 3,
+    "out": true
+   },
+   {
     "date": "2026-11-22",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -40427,6 +41130,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "overs": 4,
+    "runs": 21,
+    "wkts": 2
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -43234,6 +43949,18 @@ window.IPL_FORM = {
  "Lhuan-dre Pretorius": {
   "bat": [
    {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "runs": 57,
+    "balls": 37,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "TEST",
     "competition": "CSA 4-Day Series Division 1 2026",
@@ -43658,6 +44385,18 @@ window.IPL_FORM = {
  "Dewald Brevis": {
   "bat": [
    {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "runs": 10,
+    "balls": 12,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "TEST",
     "competition": "CSA 4-Day Series Division 1 2026",
@@ -43897,6 +44636,19 @@ window.IPL_FORM = {
  },
  "Quinton de Kock": {
   "bat": [
+   {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "runs": 70,
+    "balls": 48,
+    "out": true,
+    "top": true
+   },
    {
     "date": "2026-09-30",
     "format": "ODI",
@@ -44859,6 +45611,18 @@ window.IPL_FORM = {
  "Himmat Singh": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "runs": 2,
+    "balls": 3,
+    "out": true
+   },
+   {
     "date": "2026-11-24",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -44996,6 +45760,18 @@ window.IPL_FORM = {
  },
  "Danish Malewar": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Vidarbha won by 45 runs",
+    "team": "Vidarbha",
+    "opponent": "Kerala",
+    "runs": 19,
+    "balls": 12,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -45554,6 +46330,18 @@ window.IPL_FORM = {
  "Shubham Dubey": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Vidarbha won by 45 runs",
+    "team": "Vidarbha",
+    "opponent": "Kerala",
+    "runs": 5,
+    "balls": 5,
+    "out": true
+   },
+   {
     "date": "2026-11-24",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -45965,6 +46753,18 @@ window.IPL_FORM = {
  "Jason Holder": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Zayed Cricket Stadium, Abu Dhabi",
+    "result": "MI Emirates won by 4 wickets (with 9 balls remaining)",
+    "team": "Abu Dhabi Knight Riders",
+    "opponent": "MI Emirates",
+    "runs": 11,
+    "balls": 6,
+    "out": true
+   },
+   {
     "date": "2026-11-29",
     "format": "T20",
     "competition": "International League T20 2026",
@@ -46148,6 +46948,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Zayed Cricket Stadium, Abu Dhabi",
+    "result": "MI Emirates won by 4 wickets (with 9 balls remaining)",
+    "team": "Abu Dhabi Knight Riders",
+    "opponent": "MI Emirates",
+    "overs": 2,
+    "runs": 24,
+    "wkts": 0
+   },
    {
     "date": "2026-11-29",
     "format": "T20",
@@ -48042,6 +48854,19 @@ window.IPL_FORM = {
  "Kyle Jamieson": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "New Zealand",
+    "opponent": "India",
+    "runs": 19,
+    "balls": 26,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -48157,6 +48982,32 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "New Zealand",
+    "opponent": "India",
+    "overs": 14.4,
+    "runs": 28,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "New Zealand",
+    "opponent": "India",
+    "overs": 25.1,
+    "runs": 69,
+    "wkts": 4
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -48616,6 +49467,18 @@ window.IPL_FORM = {
  },
  "Suryansh Shedge": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "runs": 29,
+    "balls": 21,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "ODI",
@@ -49152,6 +50015,18 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "England",
+    "opponent": "Western Australia",
+    "runs": 34,
+    "balls": 35,
+    "out": true
+   },
+   {
     "date": "2026-10-29",
     "format": "ODI",
     "competition": "Pakistan ODI Tri-Series 2026/27",
@@ -49440,6 +50315,18 @@ window.IPL_FORM = {
     "opponent": "Australia",
     "overs": 2,
     "runs": 12,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "England",
+    "opponent": "Western Australia",
+    "overs": 3,
+    "runs": 24,
     "wkts": 0
    },
    {
@@ -52161,6 +53048,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Vidarbha won by 45 runs",
+    "team": "Vidarbha",
+    "opponent": "Kerala",
+    "overs": 3.2,
+    "runs": 20,
+    "wkts": 1
+   },
+   {
     "date": "2026-11-24",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -52545,6 +53444,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Vidarbha won by 45 runs",
+    "team": "Vidarbha",
+    "opponent": "Kerala",
+    "overs": 4,
+    "runs": 29,
+    "wkts": 2
+   },
    {
     "date": "2026-11-24",
     "format": "T20",
@@ -53005,6 +53916,18 @@ window.IPL_FORM = {
  },
  "Vishnu Vinod": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Vidarbha won by 45 runs",
+    "team": "Kerala",
+    "opponent": "Vidarbha",
+    "runs": 0,
+    "balls": 3,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -54042,6 +54965,18 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "England",
+    "opponent": "Western Australia",
+    "runs": 14,
+    "balls": 23,
+    "out": true
+   },
+   {
     "date": "2026-10-29",
     "format": "ODI",
     "competition": "Pakistan ODI Tri-Series 2026/27",
@@ -54204,6 +55139,18 @@ window.IPL_FORM = {
     "runs": 16,
     "wkts": 0,
     "potm": true
+   },
+   {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "England",
+    "opponent": "Western Australia",
+    "overs": 1,
+    "runs": 1,
+    "wkts": 1
    }
   ]
  },
@@ -54246,6 +55193,19 @@ window.IPL_FORM = {
     "runs": 9,
     "balls": 14,
     "out": true
+   },
+   {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "England",
+    "opponent": "Western Australia",
+    "runs": 59,
+    "balls": 66,
+    "out": true,
+    "top": true
    },
    {
     "date": "2026-10-29",
@@ -55065,6 +56025,18 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "England",
+    "opponent": "Western Australia",
+    "runs": 14,
+    "balls": 14,
+    "out": true
+   },
+   {
     "date": "2026-10-29",
     "format": "ODI",
     "competition": "Pakistan ODI Tri-Series 2026/27",
@@ -55537,11 +56509,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 36 runs",
+    "result": "LIONS won by 16 runs",
     "team": "Lions",
-    "opponent": "Warriors",
-    "runs": 16,
-    "balls": 7,
+    "opponent": "Western Province",
+    "runs": 0,
+    "balls": 1,
     "out": false
    },
    {
@@ -55549,11 +56521,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "LIONS won by 16 runs",
+    "result": "Warriors won by 36 runs",
     "team": "Lions",
-    "opponent": "Western Province",
-    "runs": 0,
-    "balls": 1,
+    "opponent": "Warriors",
+    "runs": 16,
+    "balls": 7,
     "out": false
    },
    {
@@ -55614,11 +56586,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 36 runs",
+    "result": "LIONS won by 16 runs",
     "team": "Lions",
-    "opponent": "Warriors",
+    "opponent": "Western Province",
     "overs": 4,
-    "runs": 47,
+    "runs": 29,
     "wkts": 0
    },
    {
@@ -55626,11 +56598,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "LIONS won by 16 runs",
+    "result": "Warriors won by 36 runs",
     "team": "Lions",
-    "opponent": "Western Province",
+    "opponent": "Warriors",
     "overs": 4,
-    "runs": 29,
+    "runs": 47,
     "wkts": 0
    },
    {
@@ -56224,6 +57196,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "overs": 10,
+    "runs": 41,
+    "wkts": 1
+   },
+   {
     "date": "2026-11-19",
     "format": "TEST",
     "competition": "CSA 4-Day Series Division 1 2026",
@@ -56575,6 +57559,19 @@ window.IPL_FORM = {
  "Gurnoor Singh Brar": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 10,
+    "balls": 46,
+    "out": true
+   },
+   {
     "date": "2026-11-13",
     "format": "ODI",
     "competition": "India tour of New Zealand 2026/27",
@@ -56675,6 +57672,32 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "India",
+    "opponent": "New Zealand",
+    "overs": 14,
+    "runs": 77,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "overs": 28,
+    "runs": 78,
+    "wkts": 2
+   },
    {
     "date": "2026-11-13",
     "format": "ODI",
@@ -56936,6 +57959,18 @@ window.IPL_FORM = {
     "opponent": "Australia",
     "runs": 0,
     "balls": 7,
+    "out": true
+   },
+   {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "England",
+    "opponent": "Western Australia",
+    "runs": 12,
+    "balls": 17,
     "out": true
    },
    {
@@ -57245,6 +58280,18 @@ window.IPL_FORM = {
  "Shoriful Islam": {
   "bat": [
    {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "runs": 1,
+    "balls": 2,
+    "out": true
+   },
+   {
     "date": "2026-11-23",
     "format": "Test",
     "competition": "Bangladesh tour of South Africa 2026/27",
@@ -57435,6 +58482,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "overs": 7,
+    "runs": 51,
+    "wkts": 0
+   },
    {
     "date": "2026-11-23",
     "format": "Test",
@@ -57723,6 +58782,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "overs": 6,
+    "runs": 41,
+    "wkts": 1
+   },
    {
     "date": "2026-11-25",
     "format": "T20",
@@ -58597,6 +59668,19 @@ window.IPL_FORM = {
  "Towhid Hridoy": {
   "bat": [
    {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "runs": 68,
+    "balls": 87,
+    "out": true,
+    "top": true
+   },
+   {
     "date": "2026-11-23",
     "format": "Test",
     "competition": "Bangladesh tour of South Africa 2026/27",
@@ -58966,21 +60050,21 @@ window.IPL_FORM = {
     "runs": 30,
     "balls": 31,
     "out": false
-   },
-   {
-    "date": "2026-04-17",
-    "format": "ODI",
-    "competition": "New Zealand tour of Bangladesh 2026",
-    "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
-    "result": "New Zealand won by 26 runs",
-    "team": "Bangladesh",
-    "opponent": "New Zealand",
-    "runs": 55,
-    "balls": 60,
-    "out": true
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "overs": 1,
+    "runs": 16,
+    "wkts": 0
+   },
    {
     "date": "2026-11-23",
     "format": "Test",
@@ -59741,6 +60825,32 @@ window.IPL_FORM = {
  "Daryl Mitchell": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "New Zealand",
+    "opponent": "India",
+    "runs": 76,
+    "balls": 111,
+    "out": false
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "New Zealand",
+    "opponent": "India",
+    "runs": 31,
+    "balls": 74,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -60046,11 +61156,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 36 runs",
+    "result": "LIONS won by 16 runs",
     "team": "Lions",
-    "opponent": "Warriors",
-    "runs": 34,
-    "balls": 23,
+    "opponent": "Western Province",
+    "runs": 38,
+    "balls": 16,
     "out": true
    },
    {
@@ -60058,11 +61168,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "LIONS won by 16 runs",
+    "result": "Warriors won by 36 runs",
     "team": "Lions",
-    "opponent": "Western Province",
-    "runs": 38,
-    "balls": 16,
+    "opponent": "Warriors",
+    "runs": 34,
+    "balls": 23,
     "out": true
    },
    {
@@ -60244,6 +61354,18 @@ window.IPL_FORM = {
     "runs": 13,
     "balls": 29,
     "out": false
+   },
+   {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "Western Australia",
+    "opponent": "England",
+    "runs": 1,
+    "balls": 5,
+    "out": true
    }
   ],
   "bowl": [
@@ -60271,6 +61393,18 @@ window.IPL_FORM = {
     "runs": 24,
     "wkts": 6,
     "potm": true
+   },
+   {
+    "date": "2026-11-07",
+    "format": "",
+    "competition": "England tour of Australia, 2026",
+    "venue": "W.A.C.A. Ground, Perth",
+    "result": "England won by 92 runs",
+    "team": "Western Australia",
+    "opponent": "England",
+    "overs": 10,
+    "runs": 53,
+    "wkts": 0
    }
   ]
  },
@@ -61156,6 +62290,19 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-11-07",
+    "format": "T20",
+    "competition": "Nepal Premier League 2026",
+    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+    "result": "Kathmandu Gorkhas won by 36 runs",
+    "team": "Kathmandu Gorkhas",
+    "opponent": "Lumbini Lions",
+    "runs": 66,
+    "balls": 50,
+    "out": true,
+    "top": true
+   },
+   {
     "date": "2026-11-05",
     "format": "T20",
     "competition": "Nepal Premier League 2026/27",
@@ -61251,6 +62398,32 @@ window.IPL_FORM = {
  },
  "Devon Conway": {
   "bat": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "New Zealand",
+    "opponent": "India",
+    "runs": 51,
+    "balls": 97,
+    "out": true
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "New Zealand",
+    "opponent": "India",
+    "runs": 31,
+    "balls": 79,
+    "out": true
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -61376,6 +62549,33 @@ window.IPL_FORM = {
  "Rachin Ravindra": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "New Zealand",
+    "opponent": "India",
+    "runs": 120,
+    "balls": 174,
+    "out": true,
+    "top": true
+   },
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "New Zealand",
+    "opponent": "India",
+    "runs": 0,
+    "balls": 9,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -61495,6 +62695,19 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "New Zealand",
+    "opponent": "India",
+    "overs": 3,
+    "runs": 2,
+    "wkts": 0
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -61538,6 +62751,19 @@ window.IPL_FORM = {
  "Akash Deep": {
   "bat": [
    {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "runs": 29,
+    "balls": 52,
+    "out": true
+   },
+   {
     "date": "2026-11-19",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -61578,6 +62804,19 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-27",
+    "format": "",
+    "competition": "India tour of New Zealand 2026",
+    "venue": "Hagley Oval, Christchurch",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "India",
+    "opponent": "New Zealand",
+    "overs": 31.3,
+    "runs": 99,
+    "wkts": 5
+   },
    {
     "date": "2026-11-19",
     "format": "Test",
@@ -61634,6 +62873,18 @@ window.IPL_FORM = {
  },
  "Deepak Hooda": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Baroda",
+    "opponent": "Delhi",
+    "runs": 0,
+    "balls": 1,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -63026,6 +64277,18 @@ window.IPL_FORM = {
  "Ishant Sharma": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "runs": 4,
+    "balls": 2,
+    "out": false
+   },
+   {
     "date": "2026-11-20",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -63039,6 +64302,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+    "result": "Baroda won by 7 wkts",
+    "team": "Delhi",
+    "opponent": "Baroda",
+    "overs": 2,
+    "runs": 32,
+    "wkts": 0
+   },
    {
     "date": "2026-11-24",
     "format": "T20",
@@ -63650,6 +64925,18 @@ window.IPL_FORM = {
  "Atharva Ankolekar": {
   "bat": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "runs": 1,
+    "balls": 1,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -63699,6 +64986,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "overs": 3.4,
+    "runs": 45,
+    "wkts": 1
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -63775,6 +65074,18 @@ window.IPL_FORM = {
  },
  "Musheer Khan": {
   "bat": [
+   {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+    "result": "Andhra won by 4 wkts",
+    "team": "Mumbai",
+    "opponent": "Andhra",
+    "runs": 0,
+    "balls": 4,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -65134,6 +66445,18 @@ window.IPL_FORM = {
   "bat": [],
   "bowl": [
    {
+    "date": "2026-11-30",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Zayed Cricket Stadium, Abu Dhabi",
+    "result": "MI Emirates won by 4 wickets (with 9 balls remaining)",
+    "team": "MI Emirates",
+    "opponent": "Abu Dhabi Knight Riders",
+    "overs": 2,
+    "runs": 11,
+    "wkts": 0
+   },
+   {
     "date": "2026-11-28",
     "format": "T20",
     "competition": "International League T20 2026",
@@ -65531,6 +66854,18 @@ window.IPL_FORM = {
  },
  "Parvez Hossain Emon": {
   "bat": [
+   {
+    "date": "2026-12-01",
+    "format": "ODI",
+    "competition": "Bangladesh in South Africa 2026",
+    "venue": "Buffalo Park, East London",
+    "result": "South Africa won by 6 wickets (with 79 balls remaining)",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "runs": 43,
+    "balls": 69,
+    "out": true
+   },
    {
     "date": "2026-11-23",
     "format": "ODI",
@@ -66118,6 +67453,126 @@ window.IPL_FORM = {
    }
   ]
  },
+ "Mangesh Yadav": {
+  "bat": [
+   {
+    "date": "2026-11-26",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+    "result": "Puducherry won by 2 wkts",
+    "team": "Madhya Pradesh",
+    "opponent": "Puducherry",
+    "runs": 1,
+    "balls": 5,
+    "out": true
+   }
+  ],
+  "bowl": [
+   {
+    "date": "2026-11-26",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
+    "result": "Puducherry won by 2 wkts",
+    "team": "Madhya Pradesh",
+    "opponent": "Puducherry",
+    "overs": 1,
+    "runs": 16,
+    "wkts": 0
+   }
+  ]
+ },
+ "Md Rubel": {
+  "bat": [
+   {
+    "date": "2026-11-27",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Pakistan A",
+    "runs": 0,
+    "balls": 2,
+    "out": true
+   },
+   {
+    "date": "2026-11-23",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Sri Lanka A",
+    "runs": 4,
+    "balls": 11,
+    "out": true
+   },
+   {
+    "date": "2026-11-21",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Afghanistan A",
+    "runs": 10,
+    "balls": 30,
+    "out": true
+   }
+  ],
+  "bowl": [
+   {
+    "date": "2026-11-27",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Pakistan A",
+    "overs": 10,
+    "runs": 33,
+    "wkts": 1
+   },
+   {
+    "date": "2026-11-23",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Sri Lanka A",
+    "overs": 6,
+    "runs": 30,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-21",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Afghanistan A",
+    "overs": 10,
+    "runs": 21,
+    "wkts": 2
+   },
+   {
+    "date": "2026-11-19",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "University of Doha for Science and Technology",
+    "result": "Bangladesh A won by 8 wickets (with 54 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Hong Kong",
+    "overs": 10,
+    "runs": 43,
+    "wkts": 1
+   }
+  ]
+ },
  "Kuldip Yadav": {
   "bat": [
    {
@@ -66256,23 +67711,6 @@ window.IPL_FORM = {
    }
   ]
  },
- "Amit Kumar": {
-  "bat": [],
-  "bowl": [
-   {
-    "date": "2026-11-26",
-    "format": "T20",
-    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
-    "venue": "Sharad Pawar Cricket Academy BKC, Mumbai",
-    "result": "Jharkhand won by 7 wkts",
-    "team": "Jharkhand",
-    "opponent": "Chandigarh",
-    "overs": 4,
-    "runs": 29,
-    "wkts": 3
-   }
-  ]
- },
  "Aman Perala": {
   "bat": [
    {
@@ -66301,6 +67739,23 @@ window.IPL_FORM = {
    }
   ],
   "bowl": []
+ },
+ "Amit Kumar": {
+  "bat": [],
+  "bowl": [
+   {
+    "date": "2026-11-26",
+    "format": "T20",
+    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
+    "venue": "Sharad Pawar Cricket Academy BKC, Mumbai",
+    "result": "Jharkhand won by 7 wkts",
+    "team": "Jharkhand",
+    "opponent": "Chandigarh",
+    "overs": 4,
+    "runs": 29,
+    "wkts": 3
+   }
+  ]
  },
  "Shreyas Gopal": {
   "bat": [
@@ -66385,128 +67840,8 @@ window.IPL_FORM = {
     "wkts": 1
    }
   ]
- },
- "Md Rubel": {
-  "bat": [
-   {
-    "date": "2026-11-27",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Pakistan A",
-    "runs": 0,
-    "balls": 2,
-    "out": true
-   },
-   {
-    "date": "2026-11-23",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Sri Lanka A",
-    "runs": 4,
-    "balls": 11,
-    "out": true
-   },
-   {
-    "date": "2026-11-21",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Afghanistan A",
-    "runs": 10,
-    "balls": 30,
-    "out": true
-   }
-  ],
-  "bowl": [
-   {
-    "date": "2026-11-27",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Pakistan A",
-    "overs": 10,
-    "runs": 33,
-    "wkts": 1
-   },
-   {
-    "date": "2026-11-23",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Sri Lanka A",
-    "overs": 6,
-    "runs": 30,
-    "wkts": 0
-   },
-   {
-    "date": "2026-11-21",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Afghanistan A",
-    "overs": 10,
-    "runs": 21,
-    "wkts": 2
-   },
-   {
-    "date": "2026-11-19",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "University of Doha for Science and Technology",
-    "result": "Bangladesh A won by 8 wickets (with 54 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Hong Kong",
-    "overs": 10,
-    "runs": 43,
-    "wkts": 1
-   }
-  ]
- },
- "Mangesh Yadav": {
-  "bat": [
-   {
-    "date": "2026-11-26",
-    "format": "T20",
-    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
-    "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
-    "result": "Puducherry won by 2 wkts",
-    "team": "Madhya Pradesh",
-    "opponent": "Puducherry",
-    "runs": 1,
-    "balls": 5,
-    "out": true
-   }
-  ],
-  "bowl": [
-   {
-    "date": "2026-11-26",
-    "format": "T20",
-    "competition": "Syed Mushtaq Ali Trophy Elite 2026",
-    "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali",
-    "result": "Puducherry won by 2 wkts",
-    "team": "Madhya Pradesh",
-    "opponent": "Puducherry",
-    "overs": 1,
-    "runs": 16,
-    "wkts": 0
-   }
-  ]
  }
 };
-window.IPL_FORM_META = {"updated": "2026-11-30", "since": "2026-03-28", "matches": 1119, "players": 289};
+window.IPL_FORM_META = {"updated": "2026-12-01", "since": "2026-03-28", "matches": 1128, "players": 289};
 window.IPL_LAST = {"season":"","stats":{},"matches":{}};
 window.IPL_CRICINFO = {"Rohit Sharma":"924355"};
