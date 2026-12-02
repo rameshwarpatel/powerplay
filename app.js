@@ -41,6 +41,16 @@ const ICON = {
 const ROLE = {BAT: ["Batter", ["BAT"]], BOWL: ["Bowler", ["BOWL"]], AR: ["All-rounder", ["BAT", "BOWL"]], WK: ["Wicket-keeper", ["WK"]]};
 const CNAME = {nl:"Netherlands",in:"India",au:"Australia",za:"South Africa",nz:"New Zealand","gb-eng":"England",af:"Afghanistan",lk:"Sri Lanka",tt:"Trinidad & Tobago",gy:"Guyana",jm:"Jamaica",bb:"Barbados",bd:"Bangladesh",zw:"Zimbabwe",us:"USA",ae:"UAE",ie:"Ireland",jp:"Japan",sco:"Scotland",ca:"Canada",wi:"West Indies",np:"Nepal"};
 const ciUrl = n => "https://www.google.com/search?q=" + encodeURIComponent(n + " cricketer");
+const ROLEW = {BAT: "batter batsman batting", WK: "wicket-keeper wicketkeeper keeper wk", AR: "all-rounder allrounder all rounder", BOWL: "bowler bowling"};
+// Search: every word must match the name, team code or team name, role, country, or the words captain / released
+function pMatch(p, q) {
+  const ws = q.toLowerCase().split(/\s+/).filter(Boolean);
+  if (!ws.length) return true;
+  const hay = [p.name, p.team, (R.teams || {})[p.team] || "", ROLEW[p.role] || "", CNAME[p.country] || "", p.captain ? "captain" : "", p.released ? "released retired" : ""].join(" ").toLowerCase();
+  const codes = Object.keys(R.teams || {}).map(c => c.toLowerCase()), words = p.name.toLowerCase().split(/\s+/);
+  // a word that is a team code (MI, RCB...) means that team, or a name starting with it, not any name containing it
+  return ws.every(w => codes.includes(w) ? p.team.toLowerCase() === w || words.some(x => x.startsWith(w)) : hay.includes(w));
+}
 const nmLink = p => `<a class="nm-l${p.released ? " rel" : ""}" target="_blank" rel="noopener noreferrer" title="Search for ${esc(p.name)}" onclick="event.stopPropagation()" href="${ciUrl(p.name)}">${esc(p.name)}</a>`;
 const flag = c => c ? `<img class="flag" src="assets/flags/${c}.svg" alt="${CNAME[c] || c}" title="${CNAME[c] || c}" onerror="this.remove()">` : "";
 const capBadge = p => p.captain ? '<span class="cap" title="Captain">C</span>' : "";
@@ -240,7 +250,7 @@ function releasedCard(p) {
     (w ? `<div class="ss"><em>Bowling</em>${ssT(w.wkts, "Wkts")}${ssT(w.econ.toFixed(1), "Econ")}${ssT(w.avg == null ? "–" : w.avg.toFixed(1), "Avg")}${ssT(w.best, "Best")}${ssT(w.overs, "Overs")}</div>` : "") +
     (bt.length ? `<div class="row"><span class="lbl">Batting</span><span>${bt.map(bat).join("")}</span></div>` : "") +
     (bw.length ? `<div class="row"><span class="lbl">Bowling</span><span>${bw.map(bowl).join("")}</span></div>` : "") +
-    (!st && !last ? `<div class="row"><span class="lbl">Data</span><span>${dash}</span></div>` : "") +
+    (!st && !last ? `<div class="nodata"><b>No matches recorded</b><span>Nothing in the data for this player yet.</span></div>` : "") +
     `<div class="more"></div></article>`;
 }
 // Collapse / expand a team's section (All players and Released tabs). The choice is remembered on this device.
@@ -261,7 +271,7 @@ function addCollapse(sec, tab, c, q) {
   sync(); h.appendChild(b);
 }
 function renderReleased(q, main) {
-  const all = R.players.filter(p => p.released), shown = all.filter(p => p.name.toLowerCase().includes(q));
+  const all = R.players.filter(p => p.released), shown = all.filter(p => pMatch(p, q));
   const played = all.filter(p => L.stats[p.name]).length;
   const head = document.createElement("div"); head.className = "rel-head";
   head.innerHTML = `<h2>Released players</h2><p>${all.length} players were released or retired ahead of the IPL 2027 auction (16 December, Goa). Cards show their ${esc(LSEASON)} season, ${played} of them played, grouped by the team that let them go. Tap a card for recent matches.</p>`;
@@ -420,7 +430,7 @@ function render() {
     return d;
   };
   Object.entries(R.teams).filter(([c]) => team === "ALL" || team === "HOME" || c === team).forEach(([c, n]) => {
-    const ps = R.players.filter(p => p.team === c && p.name.toLowerCase().includes(q)).map(p => {
+    const ps = R.players.filter(p => p.team === c && pMatch(p, q)).map(p => {
       const b = list(p.name, "bat"), w = list(p.name, "bowl");
       const w5 = w.slice(0, 5), wk = w5.reduce((s, i) => s + i.wkts, 0), rc = w5.reduce((s, i) => s + i.runs, 0);
       return {p, b, w, a: avg(b.slice(0, 5)), k: wk, ba: wk ? rc / wk : null};
@@ -447,7 +457,8 @@ function render() {
         `<div class="top"><span class="av">${esc(ini)}${photo(p.name)}</span><div class="who"><b class="nm">${nmLink(p)}${capBadge(p)}${potmBadge(p.name)}</b><span class="meta">${flag(p.country)}${roleBadge(p.role)}` +
         `<small>${last ? "Last played " + esc(last.date) + (stale ? ' · <span class="old">not recent</span>' : "") : "No matches found"}${p.released ? ' · <span class="rl">' + esc(p.note || "released") + "</span>" : p.withdrawn ? ' · <span class="wd">withdrawn</span>' : ""}</small></span></div>` +
         `<div class="avg"><b class="${bowler ? bowlAvgTier(stat) : batAvgTier(stat)}">${stat == null ? "–" : stat.toFixed(1)}</b><small>${bowler ? "bowl avg" : "bat avg"}</small></div></div>` +
-        (p.role === "AR"
+        (!last ? `<div class="nodata"><b>No matches recorded</b><span>Form will appear here once they play.</span></div>`
+        : p.role === "AR"
           ? `<div class="ar"><div class="ar-h"><span>Recent matches</span><span class="ar-k">Bat&nbsp;|&nbsp;Bowl</span></div><div class="pairs">${pairs(p.name).map(pairChip).join("") || dash}</div></div>`
           : `<div class="row"><span class="lbl">Batting</span><span>${b.slice(0, 5).map(bat).join("") || dash}</span></div>` +
             `<div class="row"><span class="lbl">Bowling</span><span>${w.slice(0, 5).map(bowl).join("") || dash}</span></div>`) +
@@ -469,6 +480,11 @@ function render() {
     }
     main.appendChild(s);
   });
+  if (q.trim() && !R.players.some(p => (team === "ALL" || team === "HOME" || p.team === team) && pMatch(p, q))) {
+    const e = document.createElement("div"); e.className = "empty nores";
+    e.innerHTML = `<b>No players match “${esc(q.trim())}”</b><span>Search by name, team, role or country, for example “Mumbai bowler”, “India captain” or “keeper”.${team !== "ALL" && team !== "HOME" ? " You are searching inside this tab only; try All players." : ""}</span>`;
+    main.appendChild(e);
+  }
 }
 // type-ahead: 3+ characters list matching players; picking one jumps to that player's card
 const qEl = document.getElementById("q"), sg = document.createElement("ul");
@@ -478,8 +494,8 @@ const sgHide = () => { sg.hidden = true; sgIdx = -1; };
 const sgMark = () => [...sg.children].forEach((li, i) => li.classList.toggle("on", i === sgIdx));
 function sgShow() {
   const t = qEl.value.trim().toLowerCase();
-  if (t.length < 3) return sgHide();
-  sgList = R.players.filter(p => p.name.toLowerCase().includes(t))
+  if (t.length < 2) return sgHide();
+  sgList = R.players.filter(p => pMatch(p, t))
     .sort((x, y) => (x.name.toLowerCase().startsWith(t) ? 0 : 1) - (y.name.toLowerCase().startsWith(t) ? 0 : 1) || x.name.localeCompare(y.name)).slice(0, 8);
   sg.innerHTML = sgList.length ? sgList.map((p, i) => `<li role="option" data-i="${i}" style="--c:${(R.colors || {})[p.team] || "#2f6bff"};--ink:${ink((R.colors || {})[p.team] || "#2f6bff")}"><b>${esc(p.name)}</b><span>${flag(p.country)}${roleBadge(p.role)}<em>${p.released ? "Released · " + esc(p.team) : esc(p.team)}</em></span></li>`).join("")
     : '<li class="none">No player found</li>';
@@ -495,6 +511,8 @@ function focusPlayer(p) {
 }
 sg.onmousedown = e => { const li = e.target.closest("li[data-i]"); if (li) { e.preventDefault(); focusPlayer(sgList[+li.dataset.i]); } };
 qEl.oninput = () => { render(); sgShow(); };
+{ const pinEl = document.getElementById("pin"), setPin = () => document.documentElement.style.setProperty("--pin-h", pinEl.offsetHeight + "px");
+  setPin(); if (window.ResizeObserver) new ResizeObserver(setPin).observe(pinEl); addEventListener("resize", setPin); }
 qEl.onfocus = sgShow;
 qEl.onblur = () => setTimeout(sgHide, 120);
 qEl.onkeydown = e => {
