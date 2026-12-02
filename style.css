@@ -1048,3 +1048,7 @@ nav#tabs .tg-teams button.tm.on::before{background:var(--ink);box-shadow:none}
 .au-tb thead th{font-size:12px;letter-spacing:.1em}
 table.inn th{font-size:11px;letter-spacing:.1em}
 .recent .inn th{font-family:var(--font-num);font-weight:700;color:var(--on-surface);font-size:12px}
+
+/* Captain badge: larger, gold gradient with a crisp dark ring, bolder letter */
+.cap{width:22px;height:22px;margin-left:8px;vertical-align:1px;background:linear-gradient(145deg,#ffe27a,#ffb300);color:#1a1200;font-family:var(--font-num);font-size:12px;font-weight:800;line-height:1;box-shadow:0 0 0 2px #1a1200,0 0 0 3.5px #ffd54a,0 2px 6px #0007}
+html[data-theme="light"] .cap{box-shadow:0 0 0 2px #1a1200,0 0 0 3.5px #ffb300,0 2px 6px #0003}
