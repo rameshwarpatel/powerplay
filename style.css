@@ -1066,3 +1066,8 @@ html[data-theme="light"] .cap{box-shadow:0 0 0 2px #1a1200,0 0 0 3.5px #ffb300,0
   .ct-wrap,.au-scroll{overflow:visible}
   .ct th,.au-tb thead th{position:sticky;top:var(--pin-h,0px);z-index:6;background:var(--surface-container);box-shadow:0 1px 0 var(--outline-variant)}
 }
+
+/* City under the stadium name: location pin in the team colour, clearer type */
+.ti-g>b{font-family:var(--font-num);font-size:19px;font-weight:700;letter-spacing:.01em}
+.ti-g>small{display:inline-flex;align-items:center;gap:6px;margin:2px 0 12px;font-family:var(--font-num);font-size:13px;line-height:18px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--on-surface)}
+.ti-g>small::before{content:"";flex:none;width:15px;height:15px;background:var(--c,#19e0a0);-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z'/></svg>") center/contain no-repeat;mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z'/></svg>") center/contain no-repeat}
