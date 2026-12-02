@@ -1035,3 +1035,16 @@ nav#tabs .tg-teams button.tm.on::before{background:var(--ink);box-shadow:none}
 /* Team info labels (Home ground, Coaching staff): larger, Sora, with a team-colour accent bar */
 .ti-l{display:flex;align-items:center;gap:10px;margin-bottom:12px;font-family:var(--font-num);font-size:13px;line-height:18px;font-weight:700;letter-spacing:.14em;color:var(--on-surface)}
 .ti-l::before{content:"";flex:none;width:4px;height:16px;border-radius:2px;background:var(--c,#19e0a0)}
+
+/* Same label treatment on the other small headings and on table column headings */
+.cards .grp,.pcard h4,.cmp tr.sec th{font-family:var(--font-num);font-weight:700;letter-spacing:.14em;color:var(--on-surface)}
+.cards .grp{font-size:13px;line-height:18px}
+.pcard h4{font-size:13px;line-height:18px}
+.cmp tr.sec th{font-size:12.5px}
+.cards .grp,.pcard h4{display:flex;align-items:center;gap:10px}
+.cards .grp::before,.pcard h4::before{content:"";flex:none;width:4px;height:16px;border-radius:2px;background:var(--c,#19e0a0)}
+.ct th,.au-tb thead th,table.inn th{font-family:var(--font-num);font-weight:700;color:var(--on-surface)}
+.ct th{font-size:11.5px;letter-spacing:.12em}
+.au-tb thead th{font-size:12px;letter-spacing:.1em}
+table.inn th{font-size:11px;letter-spacing:.1em}
+.recent .inn th{font-family:var(--font-num);font-weight:700;color:var(--on-surface);font-size:12px}
