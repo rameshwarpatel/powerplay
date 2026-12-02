@@ -1031,3 +1031,7 @@ nav#tabs .tg-teams button.tm:hover::before{background:var(--ink);box-shadow:none
 nav#tabs .tg-teams button.tm.on{background:var(--c);color:var(--ink);box-shadow:0 4px 14px color-mix(in srgb,var(--c) 45%,transparent),inset 0 0 0 1.5px var(--c)}
 nav#tabs .tg-teams button.tm.on::before{background:var(--ink);box-shadow:none}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){nav#tabs .tg-teams button.tm:hover{transform:translateY(-2px)}}
+
+/* Team info labels (Home ground, Coaching staff): larger, Sora, with a team-colour accent bar */
+.ti-l{display:flex;align-items:center;gap:10px;margin-bottom:12px;font-family:var(--font-num);font-size:13px;line-height:18px;font-weight:700;letter-spacing:.14em;color:var(--on-surface)}
+.ti-l::before{content:"";flex:none;width:4px;height:16px;border-radius:2px;background:var(--c,#19e0a0)}
