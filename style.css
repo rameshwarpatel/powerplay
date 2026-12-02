@@ -1022,3 +1022,12 @@ a.nm-l.rel{--hl:#19e0a0;--hlt:#04281c}
 .mp-c .rg-bp{display:inline-flex;align-items:center;gap:8px;margin:14px 0 8px 8px;padding:8px 20px;font-size:18px;line-height:24px;font-weight:800;letter-spacing:.02em;border-radius:var(--r-full);color:var(--ink);background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 68%,#000));box-shadow:0 3px 12px color-mix(in srgb,var(--c) 40%,transparent),inset 0 0 0 1px #ffffff26}
 .mp-c .rg-bp:first-of-type{margin-top:8px}
 .mp-c .rg-bp::before{content:"";width:9px;height:9px;transform:rotate(45deg);background:currentColor;opacity:.85}
+
+/* Teams bar: each team button is tinted and outlined in its own colour, fills solid on hover and when selected */
+nav#tabs .tg-teams button.tm{border:0;background:color-mix(in srgb,var(--c) 24%,var(--surface));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 75%,transparent);color:var(--on-surface);font-weight:800;transition:background .2s var(--ease),box-shadow .2s var(--ease),transform .2s var(--ease),color .2s var(--ease)}
+nav#tabs .tg-teams button.tm::before{width:11px;height:11px;box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 35%,transparent)}
+nav#tabs .tg-teams button.tm:hover{background:var(--c);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--c)}
+nav#tabs .tg-teams button.tm:hover::before{background:var(--ink);box-shadow:none}
+nav#tabs .tg-teams button.tm.on{background:var(--c);color:var(--ink);box-shadow:0 4px 14px color-mix(in srgb,var(--c) 45%,transparent),inset 0 0 0 1.5px var(--c)}
+nav#tabs .tg-teams button.tm.on::before{background:var(--ink);box-shadow:none}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){nav#tabs .tg-teams button.tm:hover{transform:translateY(-2px)}}
