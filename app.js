@@ -1031,8 +1031,8 @@ render();
   const blank = () => ({top4: [null, null, null, null], q1: null, el: null, q2: null, fin: null, orange: [null, null, null], orangeRuns: "", purple: [null, null, null], purpleWkts: ""});
   const rd = k => { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch { return null; } };
   const hasP = p => p.top4.some(Boolean) || p.fin || p.orange.some(Boolean) || p.purple.some(Boolean);
-  const mine = () => {
-    const u = PPusers.active(), p = Object.assign(blank(), rd(PPusers.key("pp-predict-2027", u.id)) || {}), x = {};
+  const mine = id => {
+    const u = (id && PPusers.everyone().find(x => x.id === id)) || PPusers.active(), p = Object.assign(blank(), rd(PPusers.key("pp-predict-2027", u.id)) || {}), x = {};
     Object.keys(R.teams).forEach(t => { const v = rd(PPusers.key("ipl-xii-" + t, u.id)); if (Array.isArray(v) && v.length === 12 && v.some(Boolean)) x[t] = v; });
     return {u, p, x, any: hasP(p) || Object.keys(x).length > 0};
   };
@@ -1062,9 +1062,10 @@ render();
   const toast = (box, msg, bad) => { box.textContent = msg; box.className = "fr-msg" + (bad ? " bad" : ""); };
 
   window.PPfriends = {
+    clean, mine,
     panel() {
       const m = mine(), fr = PPusers.everyone().filter(u => u.f);
-      return `<section class="fr"><h3>Play with friends</h3>` +
+      return `<section class="fr"><h3>Play with friends</h3><div class="lv"></div>` +
         `<p>Send your picks as a link. Your friend opens it and your predictions and playing XIs appear in their Compare tab. Their picks come to you the same way. Everything stays on each person's own phone.</p>` +
         (m.any ? `<div class="fr-row"><button type="button" class="fr-b main" data-fr="share">Share my picks</button><a class="fr-b" data-fr="wa" target="_blank" rel="noopener">WhatsApp</a><button type="button" class="fr-b" data-fr="copy">Copy link</button></div>`
           : `<p class="fr-note">Make some picks first (Predict 2027 or Build XII), then you can share them from here.</p>`) +
@@ -1073,7 +1074,8 @@ render();
         (fr.length ? `<div class="fr-list">${fr.map(u => `<span class="fr-chip" style="--c:${u.c};--ink:${ink(u.c)}"><i>${esc(PPusers.ini(u.name))}</i>${esc(u.name)}<button type="button" data-fr="rm" data-id="${u.id}" aria-label="Remove ${esc(u.name)}">×</button></span>`).join("")}</div>` : "") + `</section>`;
     },
     wire(root, again) {
-      const msg = root.querySelector(".fr-msg"), wa = root.querySelector('[data-fr="wa"]');
+      if (window.PPlive) window.PPlive.mount(root.querySelector(".lv"));
+      const msg = root.querySelector(".fr > .fr-msg"), wa = root.querySelector('[data-fr="wa"]');
       const text = () => `${mine().u.name} wants to compare IPL 2027 predictions on Powerplay. Open this to see my picks and add yours:\n${link()}`;
       if (wa) wa.href = "https://wa.me/?text=" + encodeURIComponent(text());
       const sh = root.querySelector('[data-fr="share"]');
