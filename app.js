@@ -77,6 +77,8 @@ const bowlCls = i => {
 const bowl = i => `<span class="chip ${bowlCls(i)}${i.potm ? " potm" : ""}" title="${tip(i)}">${i.wkts}/${i.runs}</span>`;
 
 const city = v => { const p = String(v || "").split(",").map(x => x.trim()).filter(Boolean); return p.length > 1 ? p[p.length - 1] : (p[0] || "–"); };
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const mcDate = d => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ""); return m ? `<b>${+m[3]} ${MON[+m[2] - 1]}</b> <i>${m[1]}</i>` : "–"; };
 const fdate = d => String(d || "–").slice(0, 10);
 // season-average colours: batting higher = better, bowling LOWER = better (high bowling average shows red)
 const batAvgTier = a => a == null ? "" : a >= 35 ? "t5" : a >= 28 ? "t4" : a >= 20 ? "t3" : a >= 12 ? "t2" : "t1";
@@ -127,10 +129,10 @@ function detail(name, all) {
   const vs = m => esc(m.team ? m.team + " vs " + (m.opp || "?") : "vs " + (m.opp || "?"));
   const fm = m => esc((m.fmt || "–") + (m.no ? " # " + m.no : "") + (m.inn ? " · inns " + m.inn : ""));
   const body = '<div class="mcards">' + shown.map(m => `<div class="mc ${cardTier(m, role)}" title="${esc(m.result || "")}">` +
-    `<div class="mc-top"><span>${esc(fdate(m.date))}</span><span class="tag">${m.potm ? `<span class="potm-b" title="Player of the Match">${TROPHY}POTM</span> ` : ""}${m.top ? `<span class="star" title="Top scorer for ${esc(m.team || "his team")} in this match">★</span> ` : ""}${fm(m)}</span></div>` +
-    `<div class="mc-main"><div><b class="${m.bat ? m.batT : "none"}">${m.bat || (m.bowl ? "DNB" : "--")}</b><small>${m.bat ? "bat" : (m.bowl ? "did not bat" : "no score")}${m.balls != null && m.bat ? " · " + m.balls + " balls" : ""}</small></div>` +
-    (m.bowl ? `<div><b class="${m.bowlT}">${m.bowl}</b><small>bowl${m.overs != null ? " · " + m.overs + " ov" : ""}</small></div>` : "") + `</div>` +
-    `<div class="mc-vs">${vs(m)}</div><div class="mc-sub">${esc(city(m.venue))}${m.comp ? " · " + esc(m.comp) : ""}</div></div>`).join("") + "</div>";
+    `<div class="mc-top"><span class="mc-d" title="${esc(fdate(m.date))}">${mcDate(m.date)}</span><span class="tag">${m.potm ? `<span class="potm-b" title="Player of the Match">${TROPHY}POTM</span> ` : ""}${m.top ? `<span class="star" title="Top scorer for ${esc(m.team || "his team")} in this match">★</span> ` : ""}${fm(m)}</span></div>` +
+    `<div class="mc-main"><div><b class="${m.bat ? m.batT : "none"}">${m.bat || (m.bowl ? "DNB" : "--")}</b><small>${m.bat ? "bat" : (m.bowl ? "did not bat" : "no score")}${m.balls != null && m.bat ? ' · <em class="bl">' + m.balls + "</em> balls" : ""}</small></div>` +
+    (m.bowl ? `<div><b class="${m.bowlT}">${m.bowl}</b><small>bowl${m.overs != null ? ' · <em class="bl">' + m.overs + "</em> ov" : ""}</small></div>` : "") + `</div>` +
+    `<div class="mc-vs">${vs(m)}</div><div class="mc-sub"><span class="mc-city">${esc(city(m.venue))}</span>${m.comp ? `<span class="mc-comp">${esc(m.comp)}</span>` : ""}</div></div>`).join("") + "</div>";
   return `<div class="recent"><div class="rh"><h3>Recent matches of ${esc(name)}</h3></div>${body}` +
     (ms.length > 5 ? `<button class="vm" data-all="${all ? 0 : 1}">${all ? "Show less" : "View more"}</button>` : "") + "</div>";
 }
