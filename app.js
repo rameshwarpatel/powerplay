@@ -130,8 +130,8 @@ function detail(name, all) {
   const fm = m => esc((m.fmt || "–") + (m.no ? " # " + m.no : "") + (m.inn ? " · inns " + m.inn : ""));
   const body = '<div class="mcards">' + shown.map(m => `<div class="mc ${cardTier(m, role)}" title="${esc(m.result || "")}">` +
     `<div class="mc-top"><span class="mc-d" title="${esc(fdate(m.date))}">${mcDate(m.date)}</span><span class="tag">${m.potm ? `<span class="potm-b" title="Player of the Match">${TROPHY}POTM</span> ` : ""}${m.top ? `<span class="star" title="Top scorer for ${esc(m.team || "his team")} in this match">★</span> ` : ""}${fm(m)}</span></div>` +
-    `<div class="mc-main"><div><b class="${m.bat ? m.batT : "none"}">${m.bat || (m.bowl ? "DNB" : "--")}</b><small>${m.bat ? "bat" : (m.bowl ? "did not bat" : "no score")}${m.balls != null && m.bat ? ' · <em class="bl">' + m.balls + "</em> balls" : ""}</small></div>` +
-    (m.bowl ? `<div><b class="${m.bowlT}">${m.bowl}</b><small>bowl${m.overs != null ? ' · <em class="bl">' + m.overs + "</em> ov" : ""}</small></div>` : "") + `</div>` +
+    `<div class="mc-main"><div><b class="${m.bat ? m.batT : "none"}">${m.bat || (m.bowl ? "DNB" : "--")}</b><small>${m.bat ? (m.balls != null ? '<em class="bl">' + m.balls + "</em> balls" : "") : (m.bowl ? "did not bat" : "no score")}</small></div>` +
+    (m.bowl ? `<div><b class="${m.bowlT}">${m.bowl}</b><small>${m.overs != null ? '<em class="bl">' + m.overs + "</em> ov" : ""}</small></div>` : "") + `</div>` +
     `<div class="mc-vs">${vs(m)}</div><div class="mc-sub"><span class="mc-city">${esc(city(m.venue))}</span>${m.comp ? `<span class="mc-comp">${esc(m.comp)}</span>` : ""}</div></div>`).join("") + "</div>";
   return `<div class="recent"><div class="rh"><h3>Recent matches of ${esc(name)}</h3></div>${body}` +
     (ms.length > 5 ? `<button class="vm" data-all="${all ? 0 : 1}">${all ? "Show less" : "View more"}</button>` : "") + "</div>";
