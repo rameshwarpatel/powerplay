@@ -325,7 +325,6 @@ function renderAuction(main) {
     `</tbody><tfoot><tr><th scope="row">All teams</th><td class="au-money"><span class="tot">₹${tot.p.toFixed(2)} Cr</span></td><td class="au-open">${tot.s}</td><td class="au-sg"></td><td class="au-open">${tot.o}</td></tr></tfoot></table></div>`;
   main.appendChild(tb);
   const AL = window.IPL_AUCTION_LIST;
-  const slTag = n => { if (!AL) return ""; const r = AL.rows.find(x => alName(x[3]) === alName(n)); return r ? `<span class="sl-tag">Set ${r[1]}</span>` : '<span class="sl-tag no">Not on final list</span>'; };
   if (AL) {
     const rows = AL.rows, cr = l => l >= 100 ? "₹" + (l / 100) + " cr" : "₹" + l + " lakh";
     const ind = rows.filter(r => r[4] === "in"), ovs = rows.filter(r => r[4] !== "in");
@@ -372,24 +371,7 @@ function renderAuction(main) {
     };
     ex.querySelectorAll("input,select").forEach(e => e.addEventListener("input", paint)); paint();
   }
-  const G = window.IPL_REGISTERED;
-  if (G) {
-    const rg = document.createElement("div"); rg.className = "au-tb au-rg";
-    const pc = n => (n * 100 / G.total).toFixed(1) + "%";
-    rg.innerHTML = `<h3>Registered players by nationality</h3><p class="au-as">${G.total.toLocaleString("en-GB")} players registered for the auction (${esc(G.asof)})</p>` +
-      `<div class="rg-sum"><div><b>${G.indian}</b><span>Indian<small>${G.capped.india} capped · ${G.uncapped.india} uncapped</small></span></div><div><b>${G.overseas}</b><span>Overseas<small>${G.capped.overseas} capped · ${G.uncapped.overseas} uncapped · ${G.associate} associate</small></span></div></div>` +
-      `<div class="au-scroll"><table><thead><tr><th>Nationality</th><th>Registered</th>${AL ? "<th>Final list</th>" : ""}<th>Share</th></tr></thead><tbody>` +
-      G.countries.map(c => `<tr style="--c:${c.col};--ink:${ink(c.col)}" class="${c.n === "India" ? "rg-in" : ""}"><th scope="row"><span class="rg-fl">${flag(c.c)}</span>${esc(c.n)}</th><td class="au-money"><span>${c.k}</span></td>${AL ? `<td class="au-open">${AL.rows.filter(r => (CNAME[r[4]] || "") === c.n).length || "–"}</td>` : ""}<td class="rg-pc"><i style="width:${Math.max(2, c.k * 100 / G.countries[0].k)}%"></i><span>${pc(c.k)}</span></td></td></tr>`).join("") +
-      `</tbody><tfoot><tr><th scope="row">All registered</th><td class="au-open">${G.total.toLocaleString("en-GB")}</td>${AL ? `<td class="au-open">${AL.rows.length}</td>` : ""}<td></td></tr></tfoot></table></div>`;
-    main.appendChild(rg);
-    const mp = document.createElement("div"); mp.className = "au-tb au-rg au-mp";
-    mp.innerHTML = `<h3>Major Players Registered</h3><p class="au-as">Tap a player for their recent matches</p>` +
-      G.countries.filter(c => c.pl.length).map(c => `<div class="mp-c" style="--c:${c.col};--ink:${ink(c.col)}"><div class="mp-h"><span class="rg-fl">${flag(c.c)}</span><b>${esc(c.n)}</b><small>${c.pl.length} named</small></div>` +
-        [...new Set(c.pl.map(x => x[2]))].map(b => `<div class="rg-bp">${b ? "Base price " + esc(b) : "Base price not reported"}</div><div class="mp-g">` + c.pl.filter(x => x[2] === b).map(([n, r]) => `<article class="card rg-c" tabindex="0" data-n="${esc(n)}"><div class="rg-ch"><a class="nm-l" target="_blank" rel="noopener noreferrer" title="Search for ${esc(n)}" onclick="event.stopPropagation()" href="${ciUrl(n)}">${esc(n)}</a>${roleBadge(r)}${slTag(n)}</div><div class="ar"><div class="ar-h"><span>Recent matches</span><span class="ar-k">Bat&nbsp;|&nbsp;Bowl</span></div><div class="pairs">${pairs(n).map(pairChip).join("") || '<span class="dim">No recent matches found</span>'}</div></div><div class="more"></div></article>`).join("") + "</div>").join("") + "</div>").join("");
-    main.appendChild(mp);
-    wireCards(mp);
-  }
-  main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. The final auction list and sets are from the IPL's official list of 3 Dec 2026. The registered list is the earlier long list from media reports, so some of those players did not make the final pool.</p>`);
+  main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. The final auction list and sets are from the IPL's official list of 3 Dec 2026.</p>`);
 }
 
 const TI = d => `<svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
