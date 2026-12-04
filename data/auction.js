@@ -3,7 +3,7 @@
 // Edit this file after trades or the auction.
 // purse = crore rupees left; slots = open squad places (max squad 25); os = open overseas places.
 window.IPL_AUCTION = {
-  asof: "30 Nov 2026 (after the 17 Nov retention deadline; trading is open until 9 Dec)",
+  asof: "3 Dec 2026 (final auction list out; trading is open until 9 Dec)",
   auction: "16 December 2026, ITC Grand Goa · 11:00 AM IST",
   // countdown target: the IPL confirmed a start of 11:00 AM IST on 16 Dec 2026 (05:30 UTC) at ITC Grand Goa.
   when: "2026-12-16T05:30:00Z",
@@ -50,3 +50,4 @@ window.IPL_REGISTERED = {
     {n: "Scotland", col: "#005eb8", c: "sco", k: 2, pl: []}
   ]
 };
+

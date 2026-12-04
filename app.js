@@ -51,6 +51,7 @@ function pMatch(p, q) {
   // a word that is a team code (MI, RCB...) means that team, or a name starting with it, not any name containing it
   return ws.every(w => codes.includes(w) ? p.team.toLowerCase() === w || words.some(x => x.startsWith(w)) : hay.includes(w));
 }
+const alName = s => String(s).toLowerCase().replace(/[^a-z]/g, "");
 const nmLink = p => `<a class="nm-l${p.released ? " rel" : ""}" target="_blank" rel="noopener noreferrer" title="Search for ${esc(p.name)}" onclick="event.stopPropagation()" href="${ciUrl(p.name)}">${esc(p.name)}</a>`;
 const flag = c => c ? `<img class="flag" src="assets/flags/${c}.svg" alt="${CNAME[c] || c}" title="${CNAME[c] || c}" onerror="this.remove()">` : "";
 const capBadge = p => p.captain ? '<span class="cap" title="Captain">C</span>' : "";
@@ -139,11 +140,12 @@ function detail(name, all) {
 
 
 // Weekly catch-up: who played in the last N days, grouped by team, with their numbers
-let catchDays = 7;
-function catchup() {
-  const sec = document.createElement("section"); sec.className = "catch";
+let catchDays = 7, dailyDays = 1;
+function catchup(daily) {
+  const sec = document.createElement("section"); sec.className = "catch" + (daily ? " daily" : "");
+  const KEY = daily ? "DAILY" : "CATCHUP", sel = daily ? dailyDays : catchDays;
   const ld = t => new Date(t).toLocaleDateString("en-CA");   // viewer's own calendar day, YYYY-MM-DD
-  const cut = ld(Date.now() - catchDays * 864e5), today = ld(Date.now());
+  const today = ld(Date.now()), cut = daily && sel === 0 ? (latestMatch() || today) : ld(Date.now() - sel * 864e5);
   const byTeam = {};
   R.players.forEach(p => {
     if (p.released) return;
@@ -160,9 +162,9 @@ function catchup() {
   const latest = t => byTeam[t].reduce((m, r) => r.last > m ? r.last : m, "");
   const teams = Object.keys(R.teams).filter(t => byTeam[t]).sort((a, b) => latest(b).localeCompare(latest(a)) || R.teams[a].localeCompare(R.teams[b]));
   const total = teams.reduce((s, t) => s + byTeam[t].length, 0);
-  const btn = d => `<button class="${d === catchDays ? "on" : ""}" data-d="${d}">${d} days</button>`;
-  let h = `<div class="catch-h"><div><h2>Weekly catch-up</h2><p>${total} player${total === 1 ? "" : "s"} played between ${esc(cut)} and ${esc(today)}</p></div><div class="catch-d">${[7, 14, 30].map(btn).join("")}</div></div>`;
-  if (!teams.length) h += `<div class="empty">Nobody in the data played in the last ${catchDays} days. Try a longer range, or run the updater for fresher matches.</div>`;
+  const btn = d => `<button class="${d === sel ? "on" : ""}" data-d="${d}">${daily ? (d === 0 ? "Latest match day" : d === 1 ? "Since yesterday" : "Last " + d + " days") : d + " days"}</button>`;
+  let h = `<div class="catch-h"><div><h2>${daily ? "Daily update" : "Weekly catch-up"}</h2><p>${total} player${total === 1 ? "" : "s"} played ${daily && sel === 0 ? "on " + esc(cut) : "between " + esc(cut) + " and " + esc(today)}</p></div><div class="catch-d">${(daily ? [1, 2, 0] : [7, 14, 30]).map(btn).join("")}</div></div>`;
+  if (!teams.length) h += daily ? `<div class="empty">No matches in the data since ${esc(cut)}. The latest match recorded is ${esc(latestMatch() || "n/a")}; try <b>Latest match day</b>, or run the updater for fresher results.</div>` : `<div class="empty">Nobody in the data played in the last ${catchDays} days. Try a longer range, or run the updater for fresher matches.</div>`;
   teams.forEach(t => {
     const col = (R.colors || {})[t] || "#2f6bff";
     byTeam[t].sort((x, y) => y.last.localeCompare(x.last) || (y.runs + y.wk * 20) - (x.runs + x.wk * 20) || x.p.name.localeCompare(y.p.name));
@@ -181,16 +183,16 @@ function catchup() {
     const b = document.createElement("button"); b.type = "button"; b.className = "h2-col ct-col";
     b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
     const sync = () => { const on = ct.classList.contains("collapsed"); b.setAttribute("aria-expanded", String(!on)); b.title = on ? "Show players" : "Hide players"; b.setAttribute("aria-label", b.title + ", " + code); };
-    if ((colState.CATCHUP || []).includes(code)) ct.classList.add("collapsed");
+    if ((colState[KEY] || []).includes(code)) ct.classList.add("collapsed");
     b.onclick = e => {
       e.stopPropagation();
-      const s = new Set(colState.CATCHUP || []); s.has(code) ? s.delete(code) : s.add(code); colState.CATCHUP = [...s];
+      const s = new Set(colState[KEY] || []); s.has(code) ? s.delete(code) : s.add(code); colState[KEY] = [...s];
       try { localStorage.setItem(COLKEY, JSON.stringify(colState)); } catch {}
       ct.classList.toggle("collapsed", s.has(code)); sync();
     };
     sync(); hd.appendChild(b);
   });
-  sec.querySelectorAll(".catch-d button").forEach(b => b.onclick = () => { catchDays = +b.dataset.d; render(); });
+  sec.querySelectorAll(".catch-d button").forEach(b => b.onclick = () => { if (daily) dailyDays = +b.dataset.d; else catchDays = +b.dataset.d; render(); });
   // tapping a player opens their recent matches right under the row; it stays on this tab
   sec.querySelectorAll("tbody tr").forEach(tr => {
     const wire = (box, all) => { const vm = box.querySelector(".vm"); if (vm) vm.onclick = e => { e.stopPropagation(); box.innerHTML = detail(tr.dataset.n, vm.dataset.all === "1"); wire(box, vm.dataset.all === "1"); }; };
@@ -323,29 +325,60 @@ function renderAuction(main) {
       return `<tr style="--c:${col}"><th scope="row"><span class="au-dot"></span>${esc(R.teams[c] || c)}</th><td class="au-money"><span style="--c:${col};--ink:${ink(col)}">₹${t.purse.toFixed(2)} Cr</span></td><td class="au-open">${t.slots}</td><td class="au-sg">${seg(c, held)}</td><td class="au-open">${t.os}</td></tr>`; }).join("") +
     `</tbody><tfoot><tr><th scope="row">All teams</th><td class="au-money"><span class="tot">₹${tot.p.toFixed(2)} Cr</span></td><td class="au-open">${tot.s}</td><td class="au-sg"></td><td class="au-open">${tot.o}</td></tr></tfoot></table></div>`;
   main.appendChild(tb);
-  const G = window.IPL_REGISTERED;
-  if (G) {
-    const rg = document.createElement("div"); rg.className = "au-tb au-rg";
-    const pc = n => (n * 100 / G.total).toFixed(1) + "%";
-    rg.innerHTML = `<h3>Registered players by nationality</h3><p class="au-as">${G.total.toLocaleString("en-GB")} players registered for the auction (${esc(G.asof)})</p>` +
-      `<div class="rg-sum"><div><b>${G.indian}</b><span>Indian<small>${G.capped.india} capped · ${G.uncapped.india} uncapped</small></span></div><div><b>${G.overseas}</b><span>Overseas<small>${G.capped.overseas} capped · ${G.uncapped.overseas} uncapped · ${G.associate} associate</small></span></div></div>` +
-      `<div class="au-scroll"><table><thead><tr><th>Nationality</th><th>Players</th><th>Share</th></tr></thead><tbody>` +
-      G.countries.map(c => `<tr style="--c:${c.col};--ink:${ink(c.col)}" class="${c.n === "India" ? "rg-in" : ""}"><th scope="row"><span class="rg-fl">${flag(c.c)}</span>${esc(c.n)}</th><td class="au-money"><span>${c.k}</span></td><td class="rg-pc"><i style="width:${Math.max(2, c.k * 100 / G.countries[0].k)}%"></i><span>${pc(c.k)}</span></td></td></tr>`).join("") +
-      `</tbody><tfoot><tr><th scope="row">All registered</th><td class="au-open">${G.total.toLocaleString("en-GB")}</td><td></td></tr></tfoot></table></div>`;
-    main.appendChild(rg);
-    const mp = document.createElement("div"); mp.className = "au-tb au-rg au-mp";
-    mp.innerHTML = `<h3>Major Players Registered</h3><p class="au-as">Tap a player for their recent matches</p>` +
-      G.countries.filter(c => c.pl.length).map(c => `<div class="mp-c" style="--c:${c.col};--ink:${ink(c.col)}"><div class="mp-h"><span class="rg-fl">${flag(c.c)}</span><b>${esc(c.n)}</b><small>${c.pl.length} named</small></div>` +
-        [...new Set(c.pl.map(x => x[2]))].map(b => `<div class="rg-bp">${b ? "Base price " + esc(b) : "Base price not reported"}</div><div class="mp-g">` + c.pl.filter(x => x[2] === b).map(([n, r]) => `<article class="card rg-c" tabindex="0" data-n="${esc(n)}"><div class="rg-ch"><a class="nm-l" target="_blank" rel="noopener noreferrer" title="Search for ${esc(n)}" onclick="event.stopPropagation()" href="${ciUrl(n)}">${esc(n)}</a>${roleBadge(r)}</div><div class="ar"><div class="ar-h"><span>Recent matches</span><span class="ar-k">Bat&nbsp;|&nbsp;Bowl</span></div><div class="pairs">${pairs(n).map(pairChip).join("") || '<span class="dim">No recent matches found</span>'}</div></div><div class="more"></div></article>`).join("") + "</div>").join("") + "</div>").join("");
-    main.appendChild(mp);
-    wireCards(mp);
+  const AL = window.IPL_AUCTION_LIST;
+  if (AL) {
+    const rows = AL.rows, cr = l => l >= 100 ? "₹" + (l / 100) + " cr" : "₹" + l + " lakh";
+    const ind = rows.filter(r => r[4] === "in"), ovs = rows.filter(r => r[4] !== "in");
+    const cnt = (a, f) => a.filter(f).length;
+    const byBase = {}; rows.forEach(r => { byBase[r[17]] = (byBase[r[17]] || 0) + 1; });
+    const byC = {}; ovs.forEach(r => { byC[r[4]] = (byC[r[4]] || 0) + 1; });
+    const young = rows.reduce((a, r) => r[6] < a[6] ? r : a), old = rows.reduce((a, r) => r[6] > a[6] ? r : a);
+    const fl = document.createElement("div"); fl.className = "au-tb au-rg au-fl";
+    fl.innerHTML = `<h3>Final auction list</h3><p class="au-as">${rows.length} players in ${new Set(rows.map(r => r[1])).size} sets for ${A.teams ? Object.values(A.teams).reduce((t, x) => t + x.slots, 0) : 66} slots (official IPL list, ${esc(AL.asof)})</p>` +
+      `<div class="rg-sum"><div><b>${ind.length}</b><span>Indian<small>${cnt(ind, r => r[16] === "C")} capped · ${cnt(ind, r => r[16] === "U")} uncapped</small></span></div>` +
+      `<div><b>${ovs.length}</b><span>Overseas<small>${cnt(ovs, r => r[16] === "C")} capped · ${cnt(ovs, r => r[16] === "U")} uncapped · ${cnt(ovs, r => r[16] === "A")} associate</small></span></div>` +
+      `<div><b>${byBase[200] || 0}</b><span>At ₹2 cr<small>top base price</small></span></div></div>` +
+      `<div class="fl-row"><span class="fl-k">Overseas by country</span>${Object.entries(byC).sort((a, b) => b[1] - a[1]).map(([c, n]) => `<span class="fl-p">${flag(c)}${esc(CNAME[c] || c)} <b>${n}</b></span>`).join("")}</div>` +
+      `<div class="fl-row"><span class="fl-k">By base price</span>${Object.keys(byBase).map(Number).sort((a, b) => b - a).map(b => `<span class="fl-p">${cr(b)} <b>${byBase[b]}</b></span>`).join("")}</div>` +
+      `<ul class="fl-notes"><li>Youngest: ${esc(young[3])} (${young[6]}). Oldest: ${esc(old[3])} (${old[6]}).</li></ul>`;
+    main.appendChild(fl);
+    // every set, with filters
+    const SN = {BA: "Capped batters", AL: "Capped all-rounders", WK: "Capped wicketkeepers", FA: "Capped fast bowlers", SP: "Capped spinners", UBA: "Uncapped batters", UAL: "Uncapped all-rounders", UWK: "Uncapped wicketkeepers", UFA: "Uncapped fast bowlers", USP: "Uncapped spinners"};
+    const sets = []; rows.forEach(r => { let s = sets[sets.length - 1]; if (!s || s.n !== r[1]) { s = {n: r[1], code: r[2], rows: []}; sets.push(s); } s.rows.push(r); });
+    const teams = [...new Set(rows.map(r => r[14]).filter(Boolean))].sort();
+    const ex = document.createElement("div"); ex.className = "au-tb au-rg au-sets";
+    ex.innerHTML = `<h3>Auction sets</h3><p class="au-as">Players come up set by set, in this order. Tap a set to open it.</p>` +
+      `<div class="sl-f"><input type="search" class="sl-q" placeholder="Find a player" aria-label="Find a player in the auction list">` +
+      `<select class="sl-c" aria-label="Country"><option value="">All countries</option>${[...new Set(rows.map(r => r[4]))].sort((a, b) => (CNAME[a] || a).localeCompare(CNAME[b] || b)).map(c => `<option value="${c}">${esc(CNAME[c] || c)}</option>`).join("")}</select>` +
+      `<select class="sl-t26" aria-label="2026 team"><option value="">Any 2026 team</option><option value="-">No 2026 team</option>${teams.map(t => `<option value="${t}">${t}</option>`).join("")}</select>` +
+      `<select class="sl-r" aria-label="Role"><option value="">All roles</option><option value="BAT">Batters</option><option value="WK">Wicketkeepers</option><option value="AR">All-rounders</option><option value="BOWL">Bowlers</option></select></div>` +
+      `<div class="sl-list"></div>`;
+    main.appendChild(ex);
+    const list = ex.querySelector(".sl-list"), $ = c => ex.querySelector(c), open = new Set([sets[0].n]);
+    const paint = () => {
+      const q = alName($(".sl-q").value), c = $(".sl-c").value, t = $(".sl-t26").value, ro = $(".sl-r").value, on = !!(q || c || t || ro);
+      let shown = 0;
+      list.innerHTML = sets.map(s => {
+        const rs = s.rows.filter(r => (!q || alName(r[3]).includes(q)) && (!c || r[4] === c) && (!t || (t === "-" ? !r[14] : r[14] === t)) && (!ro || r[7] === ro));
+        if (!rs.length) return ""; shown += rs.length;
+        const base = s.code.replace(/\d+$/, ""), cap = s.rows[0][16] === "C";
+        return `<details class="sl-set" data-n="${s.n}"${on || open.has(s.n) ? " open" : ""}><summary><span class="sl-sn">Set ${s.n}</span><b>${esc(SN[base] || base)}</b><small>${s.code} · ${rs.length}${rs.length !== s.rows.length ? " of " + s.rows.length : ""} player${rs.length === 1 ? "" : "s"}</small></summary>` +
+          `<div class="au-scroll"><table class="sl-t"><thead><tr><th>#</th><th>Player</th><th>Age</th><th>2026 team</th><th>IPL games</th><th>Base price</th></tr></thead><tbody>` +
+          rs.map(r => { const col = r[14] ? (R.colors || {})[r[14]] : null, bp = r[17];
+            return `<tr><td class="sl-n">${r[0]}</td><th scope="row"><div class="sl-p">${nmLink({name: r[3]})}${r[16] === "A" ? ' <span class="sl-as">associate</span>' : ""}</div><div class="sl-m">${flag(r[4])}${roleBadge(r[7])}<small>${r[8]}${r[9] ? " · " + esc(r[9].toLowerCase().replace(/\b\w/g, m => m.toUpperCase()).replace("Arm", "arm")) : ""}</small></div></th><td>${r[6]}</td>` +
+              `<td>${r[14] ? `<span class="pt" style="--c:${col};--ink:${ink(col || "#444")}"><b>${esc(r[14])}</b></span>` : '<span class="dim">–</span>'}</td><td>${r[13] != null || r[15] != null ? (r[13] || 0) + (r[15] || 0) : '<span class="dim">–</span>'}</td><td><span class="sl-bp b${bp >= 200 ? 3 : bp >= 100 ? 2 : bp >= 50 ? 1 : 0}">${cr(bp)}</span></td></tr>`; }).join("") +
+          `</tbody></table></div></details>`; }).join("") || `<div class="empty nores"><b>No players match</b><span>Try a different name, country or team.</span></div>`;
+      list.querySelectorAll("details").forEach(d => d.addEventListener("toggle", () => { if (!on) { d.open ? open.add(+d.dataset.n) : open.delete(+d.dataset.n); } }));
+    };
+    ex.querySelectorAll("input,select").forEach(e => e.addEventListener("input", paint)); paint();
   }
-  main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. The registered list is the long list from media reports; the IPL trims it to a final pool about a week before the auction.</p>`);
+  main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. The final auction list and sets are from the IPL's official list of 3 Dec 2026.</p>`);
 }
 
 const TI = d => `<svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const TABICON = {
   HOME: TI("M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"),
+  DAILY: TI("M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.6 2.1-1 1.7L11 13V7z"),
   CATCHUP: TI("M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zM5 10h14v10H5zm2 2v2h4v-2z"),
   ALL: TI("M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 2 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"),
   RELEASED: TI("M10 17l5-5-5-5v3H3v4h7zM19 3h-7v2h7v14h-7v2h7a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"),
@@ -361,8 +394,8 @@ function render() {
   const FAV = getFav();
   document.documentElement.style.setProperty("--fav", FAV ? ((R.colors || {})[FAV] || "transparent") : "transparent");
   document.documentElement.classList.toggle("has-fav", !!FAV);
-  [...(FAV ? [FAV] : []), "HOME", "CATCHUP", "ALL", ...Object.keys(R.teams).filter(c => c !== FAV), ...(R.players.some(p => p.released) ? ["RELEASED"] : []), "AUCTION", "BUILD", "PREDICT", "COMPARE"].sort((x, y) => (R.teams[x] ? 1 : 0) - (R.teams[y] ? 1 : 0)).forEach(t => {
-    const b = document.createElement("button"); b.textContent = t === "HOME" ? "Home" : t === "CATCHUP" ? "Weekly catch-up" : t === "ALL" ? "All players" : t === "BUILD" ? "Build XII" : t === "PREDICT" ? "Predict 2027" : t === "COMPARE" ? "Compare" : t === "RELEASED" ? "Released" : t === "AUCTION" ? "Auction 2027" : t; b.className = t === team ? "on" : "";
+  [...(FAV ? [FAV] : []), "HOME", "DAILY", "CATCHUP", "ALL", ...Object.keys(R.teams).filter(c => c !== FAV), ...(R.players.some(p => p.released) ? ["RELEASED"] : []), "AUCTION", "BUILD", "PREDICT", "COMPARE"].sort((x, y) => (R.teams[x] ? 1 : 0) - (R.teams[y] ? 1 : 0)).forEach(t => {
+    const b = document.createElement("button"); b.textContent = t === "HOME" ? "Home" : t === "DAILY" ? "Daily update" : t === "CATCHUP" ? "Weekly catch-up" : t === "ALL" ? "All players" : t === "BUILD" ? "Build XII" : t === "PREDICT" ? "Predict 2027" : t === "COMPARE" ? "Compare" : t === "RELEASED" ? "Released" : t === "AUCTION" ? "Auction 2027" : t; b.className = t === team ? "on" : "";
     if (TABICON[t]) b.innerHTML = TABICON[t] + esc(b.textContent);
     if (t === "PREDICT") b.classList.add("predict");
     if (t === "RELEASED") b.classList.add("relt");
@@ -390,6 +423,7 @@ function render() {
   if (team === "RELEASED") { renderReleased(q, main); return; }
   if (team === "AUCTION") { renderAuction(main); return; }
   if (team === "CATCHUP") { main.appendChild(catchup()); return; }
+  if (team === "DAILY") { main.appendChild(catchup(true)); return; }
   if (team === "HOME" && !q) {
     const hero = document.createElement("div"); hero.className = "hero";
     hero.innerHTML = `<img src="assets/final.jpeg" alt="IPL 2026 champions celebrating on the field" onerror="this.parentNode.remove()"><div class="hero-txt"><small>IPL 2026 final</small><h2>Champions</h2><p>Royal Challengers Bengaluru lift the trophy</p></div><span class="credit">Photo: BCCI</span>`;
