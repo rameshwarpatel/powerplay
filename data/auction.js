@@ -51,20 +51,3 @@ window.IPL_REGISTERED = {
   ]
 };
 
-// Final auction list (the IPL cut the 1,220 registrations down to this pool). Source: ESPN report of 3 Dec 2026.
-window.IPL_SHORTLIST = {
-  asof: "3 Dec 2026",
-  total: 282, slots: 66, indian: 208, overseas: 74,
-  cappedIndian: 12, cappedOverseas: 64, uncappedOverseas: 10, associates: 2,
-  base: [["₹2 cr", 25], ["₹1.5 cr", 7]],
-  sets: [
-    ["Set 1", "Capped batters", "Karun Nair is the only Indian; Sinesh Jayawardena (Sri Lanka) is also in"],
-    ["Set 2", "Capped all-rounders", "Ben Stokes, Rachin Ravindra, Deepak Hooda, Wanindu Hasaranga, Dian Forrester, Duan Jansen, Nathan Smith, Shamar Springer"]
-  ],
-  notes: [
-    "Only two Indians are at the ₹2 crore base price: Avesh Khan and Deepak Chahar.",
-    "Cut from the long list: Mayank Agarwal and Saransh Jain. No Bangladesh players made the final list.",
-    "The two associate-nation players are Andries Gous and Amshi de Silva, both from the USA.",
-    "Youngest: Vikalp Tiwari (17). Oldest: Mohammad Nabi (42) and David Wiese (41)."
-  ]
-};

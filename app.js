@@ -51,6 +51,7 @@ function pMatch(p, q) {
   // a word that is a team code (MI, RCB...) means that team, or a name starting with it, not any name containing it
   return ws.every(w => codes.includes(w) ? p.team.toLowerCase() === w || words.some(x => x.startsWith(w)) : hay.includes(w));
 }
+const alName = s => String(s).toLowerCase().replace(/[^a-z]/g, "");
 const nmLink = p => `<a class="nm-l${p.released ? " rel" : ""}" target="_blank" rel="noopener noreferrer" title="Search for ${esc(p.name)}" onclick="event.stopPropagation()" href="${ciUrl(p.name)}">${esc(p.name)}</a>`;
 const flag = c => c ? `<img class="flag" src="assets/flags/${c}.svg" alt="${CNAME[c] || c}" title="${CNAME[c] || c}" onerror="this.remove()">` : "";
 const capBadge = p => p.captain ? '<span class="cap" title="Captain">C</span>' : "";
@@ -323,16 +324,53 @@ function renderAuction(main) {
       return `<tr style="--c:${col}"><th scope="row"><span class="au-dot"></span>${esc(R.teams[c] || c)}</th><td class="au-money"><span style="--c:${col};--ink:${ink(col)}">₹${t.purse.toFixed(2)} Cr</span></td><td class="au-open">${t.slots}</td><td class="au-sg">${seg(c, held)}</td><td class="au-open">${t.os}</td></tr>`; }).join("") +
     `</tbody><tfoot><tr><th scope="row">All teams</th><td class="au-money"><span class="tot">₹${tot.p.toFixed(2)} Cr</span></td><td class="au-open">${tot.s}</td><td class="au-sg"></td><td class="au-open">${tot.o}</td></tr></tfoot></table></div>`;
   main.appendChild(tb);
-  const G0 = () => window.IPL_REGISTERED || {total: 0};
-  const SL = window.IPL_SHORTLIST;
-  if (SL) {
+  const AL = window.IPL_AUCTION_LIST;
+  const slTag = n => { if (!AL) return ""; const r = AL.rows.find(x => alName(x[3]) === alName(n)); return r ? `<span class="sl-tag">Set ${r[1]}</span>` : '<span class="sl-tag no">Not on final list</span>'; };
+  if (AL) {
+    const rows = AL.rows, cr = l => l >= 100 ? "₹" + (l / 100) + " cr" : "₹" + l + " lakh";
+    const ind = rows.filter(r => r[4] === "in"), ovs = rows.filter(r => r[4] !== "in");
+    const cnt = (a, f) => a.filter(f).length;
+    const byBase = {}; rows.forEach(r => { byBase[r[17]] = (byBase[r[17]] || 0) + 1; });
+    const byC = {}; ovs.forEach(r => { byC[r[4]] = (byC[r[4]] || 0) + 1; });
+    const young = rows.reduce((a, r) => r[6] < a[6] ? r : a), old = rows.reduce((a, r) => r[6] > a[6] ? r : a);
     const fl = document.createElement("div"); fl.className = "au-tb au-rg au-fl";
-    fl.innerHTML = `<h3>Final auction list</h3><p class="au-as">${SL.total} players shortlisted for ${SL.slots} slots (${esc(SL.asof)}), cut down from the ${G0().total.toLocaleString("en-GB")} registered</p>` +
-      `<div class="rg-sum"><div><b>${SL.indian}</b><span>Indian<small>${SL.cappedIndian} capped · ${SL.indian - SL.cappedIndian} uncapped</small></span></div><div><b>${SL.overseas}</b><span>Overseas<small>${SL.cappedOverseas} capped · ${SL.uncappedOverseas} uncapped · ${SL.associates} associate</small></span></div>` +
-      SL.base.map(([b, n]) => `<div><b>${n}</b><span>At ${esc(b)}<small>base price</small></span></div>`).join("") + `</div>` +
-      `<div class="fl-sets">${SL.sets.map(([k, t, d]) => `<div><b>${esc(k)}</b><span>${esc(t)}</span><small>${esc(d)}</small></div>`).join("")}</div>` +
-      `<ul class="fl-notes">${SL.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>`;
+    fl.innerHTML = `<h3>Final auction list</h3><p class="au-as">${rows.length} players in ${new Set(rows.map(r => r[1])).size} sets for ${A.teams ? Object.values(A.teams).reduce((t, x) => t + x.slots, 0) : 66} slots (official IPL list, ${esc(AL.asof)})</p>` +
+      `<div class="rg-sum"><div><b>${ind.length}</b><span>Indian<small>${cnt(ind, r => r[16] === "C")} capped · ${cnt(ind, r => r[16] === "U")} uncapped</small></span></div>` +
+      `<div><b>${ovs.length}</b><span>Overseas<small>${cnt(ovs, r => r[16] === "C")} capped · ${cnt(ovs, r => r[16] === "U")} uncapped · ${cnt(ovs, r => r[16] === "A")} associate</small></span></div>` +
+      `<div><b>${byBase[200] || 0}</b><span>At ₹2 cr<small>top base price</small></span></div></div>` +
+      `<div class="fl-row"><span class="fl-k">Overseas by country</span>${Object.entries(byC).sort((a, b) => b[1] - a[1]).map(([c, n]) => `<span class="fl-p">${flag(c)}${esc(CNAME[c] || c)} <b>${n}</b></span>`).join("")}</div>` +
+      `<div class="fl-row"><span class="fl-k">By base price</span>${Object.keys(byBase).map(Number).sort((a, b) => b - a).map(b => `<span class="fl-p">${cr(b)} <b>${byBase[b]}</b></span>`).join("")}</div>` +
+      `<ul class="fl-notes"><li>Youngest: ${esc(young[3])} (${young[6]}). Oldest: ${esc(old[3])} (${old[6]}).</li></ul>`;
     main.appendChild(fl);
+    // every set, with filters
+    const SN = {BA: "Capped batters", AL: "Capped all-rounders", WK: "Capped wicketkeepers", FA: "Capped fast bowlers", SP: "Capped spinners", UBA: "Uncapped batters", UAL: "Uncapped all-rounders", UWK: "Uncapped wicketkeepers", UFA: "Uncapped fast bowlers", USP: "Uncapped spinners"};
+    const sets = []; rows.forEach(r => { let s = sets[sets.length - 1]; if (!s || s.n !== r[1]) { s = {n: r[1], code: r[2], rows: []}; sets.push(s); } s.rows.push(r); });
+    const teams = [...new Set(rows.map(r => r[14]).filter(Boolean))].sort();
+    const ex = document.createElement("div"); ex.className = "au-tb au-rg au-sets";
+    ex.innerHTML = `<h3>Auction sets</h3><p class="au-as">Players come up set by set, in this order. Tap a set to open it.</p>` +
+      `<div class="sl-f"><input type="search" class="sl-q" placeholder="Find a player" aria-label="Find a player in the auction list">` +
+      `<select class="sl-c" aria-label="Country"><option value="">All countries</option>${[...new Set(rows.map(r => r[4]))].sort((a, b) => (CNAME[a] || a).localeCompare(CNAME[b] || b)).map(c => `<option value="${c}">${esc(CNAME[c] || c)}</option>`).join("")}</select>` +
+      `<select class="sl-t26" aria-label="2026 team"><option value="">Any 2026 team</option><option value="-">No 2026 team</option>${teams.map(t => `<option value="${t}">${t}</option>`).join("")}</select>` +
+      `<select class="sl-r" aria-label="Role"><option value="">All roles</option><option value="BAT">Batters</option><option value="WK">Wicketkeepers</option><option value="AR">All-rounders</option><option value="BOWL">Bowlers</option></select></div>` +
+      `<div class="sl-list"></div>`;
+    main.appendChild(ex);
+    const list = ex.querySelector(".sl-list"), $ = c => ex.querySelector(c), open = new Set([sets[0].n]);
+    const paint = () => {
+      const q = alName($(".sl-q").value), c = $(".sl-c").value, t = $(".sl-t26").value, ro = $(".sl-r").value, on = !!(q || c || t || ro);
+      let shown = 0;
+      list.innerHTML = sets.map(s => {
+        const rs = s.rows.filter(r => (!q || alName(r[3]).includes(q)) && (!c || r[4] === c) && (!t || (t === "-" ? !r[14] : r[14] === t)) && (!ro || r[7] === ro));
+        if (!rs.length) return ""; shown += rs.length;
+        const base = s.code.replace(/\d+$/, ""), cap = s.rows[0][16] === "C";
+        return `<details class="sl-set" data-n="${s.n}"${on || open.has(s.n) ? " open" : ""}><summary><span class="sl-sn">Set ${s.n}</span><b>${esc(SN[base] || base)}</b><small>${s.code} · ${rs.length}${rs.length !== s.rows.length ? " of " + s.rows.length : ""} player${rs.length === 1 ? "" : "s"}</small></summary>` +
+          `<div class="au-scroll"><table class="sl-t"><thead><tr><th>#</th><th>Player</th><th>Age</th><th>2026 team</th><th>IPL games</th><th>Base price</th></tr></thead><tbody>` +
+          rs.map(r => { const col = r[14] ? (R.colors || {})[r[14]] : null, bp = r[17];
+            return `<tr><td class="sl-n">${r[0]}</td><th scope="row"><div class="sl-p">${nmLink({name: r[3]})}${r[16] === "A" ? ' <span class="sl-as">associate</span>' : ""}</div><div class="sl-m">${flag(r[4])}${roleBadge(r[7])}<small>${r[8]}${r[9] ? " · " + esc(r[9].toLowerCase().replace(/\b\w/g, m => m.toUpperCase()).replace("Arm", "arm")) : ""}</small></div></th><td>${r[6]}</td>` +
+              `<td>${r[14] ? `<span class="pt" style="--c:${col};--ink:${ink(col || "#444")}"><b>${esc(r[14])}</b></span>` : '<span class="dim">–</span>'}</td><td>${r[13] != null || r[15] != null ? (r[13] || 0) + (r[15] || 0) : '<span class="dim">–</span>'}</td><td><span class="sl-bp b${bp >= 200 ? 3 : bp >= 100 ? 2 : bp >= 50 ? 1 : 0}">${cr(bp)}</span></td></tr>`; }).join("") +
+          `</tbody></table></div></details>`; }).join("") || `<div class="empty nores"><b>No players match</b><span>Try a different name, country or team.</span></div>`;
+      list.querySelectorAll("details").forEach(d => d.addEventListener("toggle", () => { if (!on) { d.open ? open.add(+d.dataset.n) : open.delete(+d.dataset.n); } }));
+    };
+    ex.querySelectorAll("input,select").forEach(e => e.addEventListener("input", paint)); paint();
   }
   const G = window.IPL_REGISTERED;
   if (G) {
@@ -340,18 +378,18 @@ function renderAuction(main) {
     const pc = n => (n * 100 / G.total).toFixed(1) + "%";
     rg.innerHTML = `<h3>Registered players by nationality</h3><p class="au-as">${G.total.toLocaleString("en-GB")} players registered for the auction (${esc(G.asof)})</p>` +
       `<div class="rg-sum"><div><b>${G.indian}</b><span>Indian<small>${G.capped.india} capped · ${G.uncapped.india} uncapped</small></span></div><div><b>${G.overseas}</b><span>Overseas<small>${G.capped.overseas} capped · ${G.uncapped.overseas} uncapped · ${G.associate} associate</small></span></div></div>` +
-      `<div class="au-scroll"><table><thead><tr><th>Nationality</th><th>Players</th><th>Share</th></tr></thead><tbody>` +
-      G.countries.map(c => `<tr style="--c:${c.col};--ink:${ink(c.col)}" class="${c.n === "India" ? "rg-in" : ""}"><th scope="row"><span class="rg-fl">${flag(c.c)}</span>${esc(c.n)}</th><td class="au-money"><span>${c.k}</span></td><td class="rg-pc"><i style="width:${Math.max(2, c.k * 100 / G.countries[0].k)}%"></i><span>${pc(c.k)}</span></td></td></tr>`).join("") +
-      `</tbody><tfoot><tr><th scope="row">All registered</th><td class="au-open">${G.total.toLocaleString("en-GB")}</td><td></td></tr></tfoot></table></div>`;
+      `<div class="au-scroll"><table><thead><tr><th>Nationality</th><th>Registered</th>${AL ? "<th>Final list</th>" : ""}<th>Share</th></tr></thead><tbody>` +
+      G.countries.map(c => `<tr style="--c:${c.col};--ink:${ink(c.col)}" class="${c.n === "India" ? "rg-in" : ""}"><th scope="row"><span class="rg-fl">${flag(c.c)}</span>${esc(c.n)}</th><td class="au-money"><span>${c.k}</span></td>${AL ? `<td class="au-open">${AL.rows.filter(r => (CNAME[r[4]] || "") === c.n).length || "–"}</td>` : ""}<td class="rg-pc"><i style="width:${Math.max(2, c.k * 100 / G.countries[0].k)}%"></i><span>${pc(c.k)}</span></td></td></tr>`).join("") +
+      `</tbody><tfoot><tr><th scope="row">All registered</th><td class="au-open">${G.total.toLocaleString("en-GB")}</td>${AL ? `<td class="au-open">${AL.rows.length}</td>` : ""}<td></td></tr></tfoot></table></div>`;
     main.appendChild(rg);
     const mp = document.createElement("div"); mp.className = "au-tb au-rg au-mp";
     mp.innerHTML = `<h3>Major Players Registered</h3><p class="au-as">Tap a player for their recent matches</p>` +
       G.countries.filter(c => c.pl.length).map(c => `<div class="mp-c" style="--c:${c.col};--ink:${ink(c.col)}"><div class="mp-h"><span class="rg-fl">${flag(c.c)}</span><b>${esc(c.n)}</b><small>${c.pl.length} named</small></div>` +
-        [...new Set(c.pl.map(x => x[2]))].map(b => `<div class="rg-bp">${b ? "Base price " + esc(b) : "Base price not reported"}</div><div class="mp-g">` + c.pl.filter(x => x[2] === b).map(([n, r]) => `<article class="card rg-c" tabindex="0" data-n="${esc(n)}"><div class="rg-ch"><a class="nm-l" target="_blank" rel="noopener noreferrer" title="Search for ${esc(n)}" onclick="event.stopPropagation()" href="${ciUrl(n)}">${esc(n)}</a>${roleBadge(r)}</div><div class="ar"><div class="ar-h"><span>Recent matches</span><span class="ar-k">Bat&nbsp;|&nbsp;Bowl</span></div><div class="pairs">${pairs(n).map(pairChip).join("") || '<span class="dim">No recent matches found</span>'}</div></div><div class="more"></div></article>`).join("") + "</div>").join("") + "</div>").join("");
+        [...new Set(c.pl.map(x => x[2]))].map(b => `<div class="rg-bp">${b ? "Base price " + esc(b) : "Base price not reported"}</div><div class="mp-g">` + c.pl.filter(x => x[2] === b).map(([n, r]) => `<article class="card rg-c" tabindex="0" data-n="${esc(n)}"><div class="rg-ch"><a class="nm-l" target="_blank" rel="noopener noreferrer" title="Search for ${esc(n)}" onclick="event.stopPropagation()" href="${ciUrl(n)}">${esc(n)}</a>${roleBadge(r)}${slTag(n)}</div><div class="ar"><div class="ar-h"><span>Recent matches</span><span class="ar-k">Bat&nbsp;|&nbsp;Bowl</span></div><div class="pairs">${pairs(n).map(pairChip).join("") || '<span class="dim">No recent matches found</span>'}</div></div><div class="more"></div></article>`).join("") + "</div>").join("") + "</div>").join("");
     main.appendChild(mp);
     wireCards(mp);
   }
-  main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. The final auction list is from media reports of the IPL's 3 Dec announcement. The registered list below is the earlier long list, so some of those players did not make the final pool.</p>`);
+  main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. The final auction list and sets are from the IPL's official list of 3 Dec 2026. The registered list is the earlier long list from media reports, so some of those players did not make the final pool.</p>`);
 }
 
 const TI = d => `<svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
