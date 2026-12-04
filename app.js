@@ -140,11 +140,12 @@ function detail(name, all) {
 
 
 // Weekly catch-up: who played in the last N days, grouped by team, with their numbers
-let catchDays = 7;
-function catchup() {
-  const sec = document.createElement("section"); sec.className = "catch";
+let catchDays = 7, dailyDays = 1;
+function catchup(daily) {
+  const sec = document.createElement("section"); sec.className = "catch" + (daily ? " daily" : "");
+  const KEY = daily ? "DAILY" : "CATCHUP", sel = daily ? dailyDays : catchDays;
   const ld = t => new Date(t).toLocaleDateString("en-CA");   // viewer's own calendar day, YYYY-MM-DD
-  const cut = ld(Date.now() - catchDays * 864e5), today = ld(Date.now());
+  const today = ld(Date.now()), cut = daily && sel === 0 ? (latestMatch() || today) : ld(Date.now() - sel * 864e5);
   const byTeam = {};
   R.players.forEach(p => {
     if (p.released) return;
@@ -161,9 +162,9 @@ function catchup() {
   const latest = t => byTeam[t].reduce((m, r) => r.last > m ? r.last : m, "");
   const teams = Object.keys(R.teams).filter(t => byTeam[t]).sort((a, b) => latest(b).localeCompare(latest(a)) || R.teams[a].localeCompare(R.teams[b]));
   const total = teams.reduce((s, t) => s + byTeam[t].length, 0);
-  const btn = d => `<button class="${d === catchDays ? "on" : ""}" data-d="${d}">${d} days</button>`;
-  let h = `<div class="catch-h"><div><h2>Weekly catch-up</h2><p>${total} player${total === 1 ? "" : "s"} played between ${esc(cut)} and ${esc(today)}</p></div><div class="catch-d">${[7, 14, 30].map(btn).join("")}</div></div>`;
-  if (!teams.length) h += `<div class="empty">Nobody in the data played in the last ${catchDays} days. Try a longer range, or run the updater for fresher matches.</div>`;
+  const btn = d => `<button class="${d === sel ? "on" : ""}" data-d="${d}">${daily ? (d === 0 ? "Latest match day" : d === 1 ? "Since yesterday" : "Last " + d + " days") : d + " days"}</button>`;
+  let h = `<div class="catch-h"><div><h2>${daily ? "Daily update" : "Weekly catch-up"}</h2><p>${total} player${total === 1 ? "" : "s"} played ${daily && sel === 0 ? "on " + esc(cut) : "between " + esc(cut) + " and " + esc(today)}</p></div><div class="catch-d">${(daily ? [1, 2, 0] : [7, 14, 30]).map(btn).join("")}</div></div>`;
+  if (!teams.length) h += daily ? `<div class="empty">No matches in the data since ${esc(cut)}. The latest match recorded is ${esc(latestMatch() || "n/a")}; try <b>Latest match day</b>, or run the updater for fresher results.</div>` : `<div class="empty">Nobody in the data played in the last ${catchDays} days. Try a longer range, or run the updater for fresher matches.</div>`;
   teams.forEach(t => {
     const col = (R.colors || {})[t] || "#2f6bff";
     byTeam[t].sort((x, y) => y.last.localeCompare(x.last) || (y.runs + y.wk * 20) - (x.runs + x.wk * 20) || x.p.name.localeCompare(y.p.name));
@@ -182,16 +183,16 @@ function catchup() {
     const b = document.createElement("button"); b.type = "button"; b.className = "h2-col ct-col";
     b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
     const sync = () => { const on = ct.classList.contains("collapsed"); b.setAttribute("aria-expanded", String(!on)); b.title = on ? "Show players" : "Hide players"; b.setAttribute("aria-label", b.title + ", " + code); };
-    if ((colState.CATCHUP || []).includes(code)) ct.classList.add("collapsed");
+    if ((colState[KEY] || []).includes(code)) ct.classList.add("collapsed");
     b.onclick = e => {
       e.stopPropagation();
-      const s = new Set(colState.CATCHUP || []); s.has(code) ? s.delete(code) : s.add(code); colState.CATCHUP = [...s];
+      const s = new Set(colState[KEY] || []); s.has(code) ? s.delete(code) : s.add(code); colState[KEY] = [...s];
       try { localStorage.setItem(COLKEY, JSON.stringify(colState)); } catch {}
       ct.classList.toggle("collapsed", s.has(code)); sync();
     };
     sync(); hd.appendChild(b);
   });
-  sec.querySelectorAll(".catch-d button").forEach(b => b.onclick = () => { catchDays = +b.dataset.d; render(); });
+  sec.querySelectorAll(".catch-d button").forEach(b => b.onclick = () => { if (daily) dailyDays = +b.dataset.d; else catchDays = +b.dataset.d; render(); });
   // tapping a player opens their recent matches right under the row; it stays on this tab
   sec.querySelectorAll("tbody tr").forEach(tr => {
     const wire = (box, all) => { const vm = box.querySelector(".vm"); if (vm) vm.onclick = e => { e.stopPropagation(); box.innerHTML = detail(tr.dataset.n, vm.dataset.all === "1"); wire(box, vm.dataset.all === "1"); }; };
@@ -377,6 +378,7 @@ function renderAuction(main) {
 const TI = d => `<svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const TABICON = {
   HOME: TI("M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"),
+  DAILY: TI("M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.6 2.1-1 1.7L11 13V7z"),
   CATCHUP: TI("M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zM5 10h14v10H5zm2 2v2h4v-2z"),
   ALL: TI("M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 2 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"),
   RELEASED: TI("M10 17l5-5-5-5v3H3v4h7zM19 3h-7v2h7v14h-7v2h7a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"),
@@ -392,8 +394,8 @@ function render() {
   const FAV = getFav();
   document.documentElement.style.setProperty("--fav", FAV ? ((R.colors || {})[FAV] || "transparent") : "transparent");
   document.documentElement.classList.toggle("has-fav", !!FAV);
-  [...(FAV ? [FAV] : []), "HOME", "CATCHUP", "ALL", ...Object.keys(R.teams).filter(c => c !== FAV), ...(R.players.some(p => p.released) ? ["RELEASED"] : []), "AUCTION", "BUILD", "PREDICT", "COMPARE"].sort((x, y) => (R.teams[x] ? 1 : 0) - (R.teams[y] ? 1 : 0)).forEach(t => {
-    const b = document.createElement("button"); b.textContent = t === "HOME" ? "Home" : t === "CATCHUP" ? "Weekly catch-up" : t === "ALL" ? "All players" : t === "BUILD" ? "Build XII" : t === "PREDICT" ? "Predict 2027" : t === "COMPARE" ? "Compare" : t === "RELEASED" ? "Released" : t === "AUCTION" ? "Auction 2027" : t; b.className = t === team ? "on" : "";
+  [...(FAV ? [FAV] : []), "HOME", "DAILY", "CATCHUP", "ALL", ...Object.keys(R.teams).filter(c => c !== FAV), ...(R.players.some(p => p.released) ? ["RELEASED"] : []), "AUCTION", "BUILD", "PREDICT", "COMPARE"].sort((x, y) => (R.teams[x] ? 1 : 0) - (R.teams[y] ? 1 : 0)).forEach(t => {
+    const b = document.createElement("button"); b.textContent = t === "HOME" ? "Home" : t === "DAILY" ? "Daily update" : t === "CATCHUP" ? "Weekly catch-up" : t === "ALL" ? "All players" : t === "BUILD" ? "Build XII" : t === "PREDICT" ? "Predict 2027" : t === "COMPARE" ? "Compare" : t === "RELEASED" ? "Released" : t === "AUCTION" ? "Auction 2027" : t; b.className = t === team ? "on" : "";
     if (TABICON[t]) b.innerHTML = TABICON[t] + esc(b.textContent);
     if (t === "PREDICT") b.classList.add("predict");
     if (t === "RELEASED") b.classList.add("relt");
@@ -421,6 +423,7 @@ function render() {
   if (team === "RELEASED") { renderReleased(q, main); return; }
   if (team === "AUCTION") { renderAuction(main); return; }
   if (team === "CATCHUP") { main.appendChild(catchup()); return; }
+  if (team === "DAILY") { main.appendChild(catchup(true)); return; }
   if (team === "HOME" && !q) {
     const hero = document.createElement("div"); hero.className = "hero";
     hero.innerHTML = `<img src="assets/final.jpeg" alt="IPL 2026 champions celebrating on the field" onerror="this.parentNode.remove()"><div class="hero-txt"><small>IPL 2026 final</small><h2>Champions</h2><p>Royal Challengers Bengaluru lift the trophy</p></div><span class="credit">Photo: BCCI</span>`;
