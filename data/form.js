@@ -1948,6 +1948,19 @@ window.IPL_FORM = {
  "Heinrich Klaasen": {
   "bat": [
    {
+    "date": "2026-12-03",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "KnightRiders won by 4 wickets (with 4 balls remaining)",
+    "team": "Gulf Giants",
+    "opponent": "Abu Dhabi Knight Riders",
+    "runs": 67,
+    "balls": 45,
+    "out": false,
+    "top": true
+   },
+   {
     "date": "2026-12-01",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -4470,9 +4483,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "overs": 2,
@@ -7920,6 +7933,18 @@ window.IPL_FORM = {
  "Finn Allen": {
   "bat": [
    {
+    "date": "2026-12-03",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "KnightRiders won by 4 wickets (with 4 balls remaining)",
+    "team": "Abu Dhabi Knight Riders",
+    "opponent": "Gulf Giants",
+    "runs": 29,
+    "balls": 19,
+    "out": true
+   },
+   {
     "date": "2026-12-02",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -10267,9 +10292,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "overs": 4,
@@ -11734,7 +11759,34 @@ window.IPL_FORM = {
     "out": true
    }
   ],
-  "bowl": []
+  "bowl": [
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Sher-i-Kashmir Stadium, Srinagar",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Jammu and Kashmir",
+    "opponent": "Puducherry",
+    "overs": 9,
+    "runs": 33,
+    "wkts": 1
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Sher-i-Kashmir Stadium, Srinagar",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Jammu and Kashmir",
+    "opponent": "Puducherry",
+    "overs": 15,
+    "runs": 42,
+    "wkts": 0
+   }
+  ]
  },
  "Suryakumar Yadav": {
   "bat": [
@@ -13217,6 +13269,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-03",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "KnightRiders won by 4 wickets (with 4 balls remaining)",
+    "team": "Gulf Giants",
+    "opponent": "Abu Dhabi Knight Riders",
+    "overs": 3,
+    "runs": 31,
+    "wkts": 1
+   },
+   {
     "date": "2026-11-22",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -14057,6 +14121,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-03",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "KnightRiders won by 4 wickets (with 4 balls remaining)",
+    "team": "Abu Dhabi Knight Riders",
+    "opponent": "Gulf Giants",
+    "overs": 4,
+    "runs": 15,
+    "wkts": 0
+   },
    {
     "date": "2026-12-02",
     "format": "T20",
@@ -17560,9 +17636,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "runs": 0,
@@ -17659,9 +17735,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "overs": 4,
@@ -24584,14 +24660,15 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "runs": 4,
     "balls": 4,
-    "out": true
+    "out": true,
+    "potm": true
    },
    {
     "date": "2026-11-30",
@@ -24743,14 +24820,15 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "overs": 4,
     "runs": 29,
-    "wkts": 3
+    "wkts": 3,
+    "potm": true
    },
    {
     "date": "2026-11-30",
@@ -27116,6 +27194,32 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 4,
+    "team": "Services",
+    "opponent": "Delhi",
+    "runs": 15,
+    "balls": 15,
+    "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Services",
+    "opponent": "Delhi",
+    "runs": 58,
+    "balls": 89,
+    "out": true
+   },
+   {
     "date": "2026-05-23",
     "format": "T20",
     "competition": "Indian Premier League 2026",
@@ -27287,6 +27391,32 @@ window.IPL_FORM = {
     "overs": 0.1,
     "runs": 0,
     "wkts": 1
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 3,
+    "team": "Delhi",
+    "opponent": "Services",
+    "overs": 3,
+    "runs": 17,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Delhi",
+    "opponent": "Services",
+    "overs": 2,
+    "runs": 8,
+    "wkts": 0
    }
   ]
  },
@@ -29005,9 +29135,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "runs": 36,
@@ -29179,9 +29309,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "overs": 3,
@@ -31893,6 +32023,32 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 4,
+    "team": "Services",
+    "opponent": "Delhi",
+    "runs": 17,
+    "balls": 14,
+    "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Services",
+    "opponent": "Delhi",
+    "runs": 7,
+    "balls": 25,
+    "out": true
+   },
+   {
     "date": "2026-08-30",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -32105,6 +32261,32 @@ window.IPL_FORM = {
     "wkts": 0
    },
    {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 3,
+    "team": "Delhi",
+    "opponent": "Services",
+    "overs": 2,
+    "runs": 17,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Delhi",
+    "opponent": "Services",
+    "overs": 4,
+    "runs": 21,
+    "wkts": 0
+   },
+   {
     "date": "2026-08-30",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -32162,9 +32344,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "runs": 32,
@@ -32563,6 +32745,19 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Sher-i-Kashmir Stadium, Srinagar",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Jammu and Kashmir",
+    "opponent": "Puducherry",
+    "runs": 37,
+    "balls": 34,
+    "out": true
+   },
+   {
     "date": "2026-10-01",
     "format": "TEST",
     "competition": "Irani Cup 2026",
@@ -32775,6 +32970,19 @@ window.IPL_FORM = {
     "overs": 1,
     "runs": 12,
     "wkts": 1
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Sher-i-Kashmir Stadium, Srinagar",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Jammu and Kashmir",
+    "opponent": "Puducherry",
+    "overs": 1,
+    "runs": 13,
+    "wkts": 0
    },
    {
     "date": "2026-08-23",
@@ -33041,6 +33249,32 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Eden Gardens, Kolkata",
+    "result": "Maharashtra won by 10 wkts",
+    "inn": 2,
+    "team": "Bengal",
+    "opponent": "Maharashtra",
+    "runs": 0,
+    "balls": 15,
+    "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Eden Gardens, Kolkata",
+    "result": "Maharashtra won by 10 wkts",
+    "inn": 1,
+    "team": "Bengal",
+    "opponent": "Maharashtra",
+    "runs": 0,
+    "balls": 3,
+    "out": true
+   },
+   {
     "date": "2026-08-23",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -33139,6 +33373,32 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 34,
     "wkts": 0
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Eden Gardens, Kolkata",
+    "result": "Maharashtra won by 10 wkts",
+    "inn": 2,
+    "team": "Bengal",
+    "opponent": "Maharashtra",
+    "overs": 6.4,
+    "runs": 40,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Eden Gardens, Kolkata",
+    "result": "Maharashtra won by 10 wkts",
+    "inn": 1,
+    "team": "Bengal",
+    "opponent": "Maharashtra",
+    "overs": 18,
+    "runs": 39,
+    "wkts": 3
    },
    {
     "date": "2026-08-23",
@@ -33263,6 +33523,32 @@ window.IPL_FORM = {
     "team": "Bengal",
     "opponent": "Karnataka",
     "runs": 1,
+    "balls": 2,
+    "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Eden Gardens, Kolkata",
+    "result": "Maharashtra won by 10 wkts",
+    "inn": 2,
+    "team": "Bengal",
+    "opponent": "Maharashtra",
+    "runs": 6,
+    "balls": 12,
+    "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Eden Gardens, Kolkata",
+    "result": "Maharashtra won by 10 wkts",
+    "inn": 1,
+    "team": "Bengal",
+    "opponent": "Maharashtra",
+    "runs": 0,
     "balls": 2,
     "out": true
    },
@@ -33500,6 +33786,32 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 56,
     "wkts": 1
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Eden Gardens, Kolkata",
+    "result": "Maharashtra won by 10 wkts",
+    "inn": 2,
+    "team": "Bengal",
+    "opponent": "Maharashtra",
+    "overs": 4,
+    "runs": 25,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Eden Gardens, Kolkata",
+    "result": "Maharashtra won by 10 wkts",
+    "inn": 1,
+    "team": "Bengal",
+    "opponent": "Maharashtra",
+    "overs": 23.5,
+    "runs": 37,
+    "wkts": 4
    },
    {
     "date": "2026-09-06",
@@ -38963,9 +39275,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "runs": 1,
@@ -39949,6 +40261,18 @@ window.IPL_FORM = {
  },
  "David Miller": {
   "bat": [
+   {
+    "date": "2026-12-03",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "KnightRiders won by 4 wickets (with 4 balls remaining)",
+    "team": "Gulf Giants",
+    "opponent": "Abu Dhabi Knight Riders",
+    "runs": 2,
+    "balls": 3,
+    "out": true
+   },
    {
     "date": "2026-12-01",
     "format": "T20",
@@ -41472,6 +41796,18 @@ window.IPL_FORM = {
  "Liam Livingstone": {
   "bat": [
    {
+    "date": "2026-12-03",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "KnightRiders won by 4 wickets (with 4 balls remaining)",
+    "team": "Gulf Giants",
+    "opponent": "Abu Dhabi Knight Riders",
+    "runs": 23,
+    "balls": 23,
+    "out": true
+   },
+   {
     "date": "2026-12-01",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -41631,6 +41967,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-03",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "KnightRiders won by 4 wickets (with 4 balls remaining)",
+    "team": "Gulf Giants",
+    "opponent": "Abu Dhabi Knight Riders",
+    "overs": 2.2,
+    "runs": 21,
+    "wkts": 0
+   },
    {
     "date": "2026-12-01",
     "format": "T20",
@@ -42424,9 +42772,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "runs": 0,
@@ -42691,8 +43039,48 @@ window.IPL_FORM = {
   ]
  },
  "Navdeep Saini": {
-  "bat": [],
+  "bat": [
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Services",
+    "opponent": "Delhi",
+    "runs": 1,
+    "balls": 13,
+    "out": true
+   }
+  ],
   "bowl": [
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 3,
+    "team": "Delhi",
+    "opponent": "Services",
+    "overs": 18,
+    "runs": 79,
+    "wkts": 3
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Delhi",
+    "opponent": "Services",
+    "overs": 19,
+    "runs": 61,
+    "wkts": 3
+   },
    {
     "date": "2026-04-09",
     "format": "T20",
@@ -43732,6 +44120,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-03",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "KnightRiders won by 4 wickets (with 4 balls remaining)",
+    "team": "Gulf Giants",
+    "opponent": "Abu Dhabi Knight Riders",
+    "overs": 4,
+    "runs": 26,
+    "wkts": 1
+   },
+   {
     "date": "2026-12-01",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -44144,6 +44544,32 @@ window.IPL_FORM = {
     "opponent": "Railways",
     "overs": 4,
     "runs": 27,
+    "wkts": 1
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Sector 16 Stadium, Chandigarh",
+    "result": "Tamil Nadu won by an innings and 259 runs",
+    "inn": 2,
+    "team": "Chandigarh",
+    "opponent": "Tamil Nadu",
+    "overs": 10,
+    "runs": 44,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Sector 16 Stadium, Chandigarh",
+    "result": "Tamil Nadu won by an innings and 259 runs",
+    "inn": 1,
+    "team": "Tamil Nadu",
+    "opponent": "Chandigarh",
+    "overs": 12,
+    "runs": 34,
     "wkts": 1
    },
    {
@@ -45813,6 +46239,19 @@ window.IPL_FORM = {
     "balls": 35,
     "out": true,
     "top": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Barsapara Cricket Stadium, Guwahati",
+    "result": "Karnataka won by an innings and 314 runs",
+    "inn": 1,
+    "team": "Karnataka",
+    "opponent": "Assam",
+    "runs": 21,
+    "balls": 45,
+    "out": true
    },
    {
     "date": "2026-05-05",
@@ -47535,6 +47974,18 @@ window.IPL_FORM = {
  "Jason Holder": {
   "bat": [
    {
+    "date": "2026-12-03",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "KnightRiders won by 4 wickets (with 4 balls remaining)",
+    "team": "Abu Dhabi Knight Riders",
+    "opponent": "Gulf Giants",
+    "runs": 7,
+    "balls": 4,
+    "out": false
+   },
+   {
     "date": "2026-11-30",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -47730,6 +48181,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-03",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "KnightRiders won by 4 wickets (with 4 balls remaining)",
+    "team": "Abu Dhabi Knight Riders",
+    "opponent": "Gulf Giants",
+    "overs": 4,
+    "runs": 27,
+    "wkts": 3
+   },
    {
     "date": "2026-12-02",
     "format": "T20",
@@ -49209,6 +49672,20 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium, Ahmedabad",
+    "result": "Gujarat won by an innings and 58 runs",
+    "inn": 1,
+    "team": "Gujarat",
+    "opponent": "Kerala",
+    "runs": 210,
+    "balls": 227,
+    "out": false,
+    "top": true
+   },
+   {
     "date": "2026-08-23",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -50114,9 +50591,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "overs": 4,
@@ -52403,6 +52880,32 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Abhimanyu Cricket Academy, Dehradun",
+    "result": "Uttarakhand won by 10 wkts",
+    "inn": 2,
+    "team": "Haryana",
+    "opponent": "Uttarakhand",
+    "runs": 22,
+    "balls": 38,
+    "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Abhimanyu Cricket Academy, Dehradun",
+    "result": "Uttarakhand won by 10 wkts",
+    "inn": 1,
+    "team": "Haryana",
+    "opponent": "Uttarakhand",
+    "runs": 10,
+    "balls": 45,
+    "out": true
+   },
+   {
     "date": "2026-08-30",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -52576,6 +53079,19 @@ window.IPL_FORM = {
     "overs": 1,
     "runs": 6,
     "wkts": 0
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Abhimanyu Cricket Academy, Dehradun",
+    "result": "Uttarakhand won by 10 wkts",
+    "inn": 1,
+    "team": "Haryana",
+    "opponent": "Uttarakhand",
+    "overs": 38.4,
+    "runs": 89,
+    "wkts": 5
    },
    {
     "date": "2026-08-30",
@@ -54958,6 +55474,33 @@ window.IPL_FORM = {
     "runs": 6,
     "balls": 8,
     "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium, Ahmedabad",
+    "result": "Gujarat won by an innings and 58 runs",
+    "inn": 3,
+    "team": "Gujarat",
+    "opponent": "Kerala",
+    "runs": 39,
+    "balls": 88,
+    "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium, Ahmedabad",
+    "result": "Gujarat won by an innings and 58 runs",
+    "inn": 2,
+    "team": "Gujarat",
+    "opponent": "Kerala",
+    "runs": 66,
+    "balls": 65,
+    "out": true,
+    "top": true
    },
    {
     "date": "2026-05-14",
@@ -65821,6 +66364,32 @@ window.IPL_FORM = {
     "runs": 7,
     "balls": 8,
     "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Sher-i-Kashmir Stadium, Srinagar",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Puducherry",
+    "opponent": "Jammu and Kashmir",
+    "runs": 52,
+    "balls": 54,
+    "out": false
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Sher-i-Kashmir Stadium, Srinagar",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Puducherry",
+    "opponent": "Jammu and Kashmir",
+    "runs": 14,
+    "balls": 20,
+    "out": true
    }
   ],
   "bowl": [
@@ -65895,6 +66464,19 @@ window.IPL_FORM = {
     "opponent": "Maharashtra",
     "overs": 3,
     "runs": 23,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Sher-i-Kashmir Stadium, Srinagar",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Puducherry",
+    "opponent": "Jammu and Kashmir",
+    "overs": 12,
+    "runs": 47,
     "wkts": 0
    }
   ]
@@ -66213,6 +66795,32 @@ window.IPL_FORM = {
     "opponent": "Puducherry",
     "runs": 32,
     "balls": 25,
+    "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Eden Gardens, Kolkata",
+    "result": "Maharashtra won by 10 wkts",
+    "inn": 2,
+    "team": "Maharashtra",
+    "opponent": "Bengal",
+    "runs": 53,
+    "balls": 50,
+    "out": false
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Eden Gardens, Kolkata",
+    "result": "Maharashtra won by 10 wkts",
+    "inn": 1,
+    "team": "Maharashtra",
+    "opponent": "Bengal",
+    "runs": 12,
+    "balls": 21,
     "out": true
    },
    {
@@ -67261,6 +67869,33 @@ window.IPL_FORM = {
     "runs": 22,
     "balls": 13,
     "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Abhimanyu Cricket Academy, Dehradun",
+    "result": "Uttarakhand won by 10 wkts",
+    "inn": 2,
+    "team": "Haryana",
+    "opponent": "Uttarakhand",
+    "runs": 14,
+    "balls": 32,
+    "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Abhimanyu Cricket Academy, Dehradun",
+    "result": "Uttarakhand won by 10 wkts",
+    "inn": 1,
+    "team": "Haryana",
+    "opponent": "Uttarakhand",
+    "runs": 24,
+    "balls": 34,
+    "out": true,
+    "top": true
    }
   ],
   "bowl": [
@@ -67312,6 +67947,32 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 32,
     "wkts": 1
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Abhimanyu Cricket Academy, Dehradun",
+    "result": "Uttarakhand won by 10 wkts",
+    "inn": 2,
+    "team": "Haryana",
+    "opponent": "Uttarakhand",
+    "overs": 0.2,
+    "runs": 4,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Abhimanyu Cricket Academy, Dehradun",
+    "result": "Uttarakhand won by 10 wkts",
+    "inn": 1,
+    "team": "Haryana",
+    "opponent": "Uttarakhand",
+    "overs": 27,
+    "runs": 58,
+    "wkts": 4
    }
   ]
  },
@@ -67381,6 +68042,19 @@ window.IPL_FORM = {
     "opponent": "Haryana",
     "runs": 6,
     "balls": 8,
+    "out": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Palam A Stadium, Delhi",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Services",
+    "opponent": "Delhi",
+    "runs": 0,
+    "balls": 4,
     "out": true
    }
   ],
@@ -67990,9 +68664,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "overs": 4,
@@ -68075,6 +68749,18 @@ window.IPL_FORM = {
  },
  "Rahmanullah Gurbaz": {
   "bat": [
+   {
+    "date": "2026-12-03",
+    "format": "T20",
+    "competition": "International League T20 2026",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "KnightRiders won by 4 wickets (with 4 balls remaining)",
+    "team": "Gulf Giants",
+    "opponent": "Abu Dhabi Knight Riders",
+    "runs": 0,
+    "balls": 2,
+    "out": true
+   },
    {
     "date": "2026-12-01",
     "format": "T20",
@@ -68321,9 +69007,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-02",
     "format": "T20",
-    "competition": "International League T20 2026",
+    "competition": "International League T20 2026/27",
     "venue": "Dubai International Cricket Stadium",
-    "result": "MI Emirates won by 6 wickets (with 10 balls remaining)",
+    "result": "MI Emirates won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "runs": 33,
@@ -69113,6 +69799,19 @@ window.IPL_FORM = {
  "Shreyas Gopal": {
   "bat": [
    {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Barsapara Cricket Stadium, Guwahati",
+    "result": "Karnataka won by an innings and 314 runs",
+    "inn": 1,
+    "team": "Karnataka",
+    "opponent": "Assam",
+    "runs": 31,
+    "balls": 47,
+    "out": false
+   },
+   {
     "date": "2026-09-06",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -69140,6 +69839,32 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Barsapara Cricket Stadium, Guwahati",
+    "result": "Karnataka won by an innings and 314 runs",
+    "inn": 2,
+    "team": "Karnataka",
+    "opponent": "Assam",
+    "overs": 12,
+    "runs": 39,
+    "wkts": 4
+   },
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Barsapara Cricket Stadium, Guwahati",
+    "result": "Karnataka won by an innings and 314 runs",
+    "inn": 1,
+    "team": "Karnataka",
+    "opponent": "Assam",
+    "overs": 4,
+    "runs": 10,
+    "wkts": 0
+   },
    {
     "date": "2026-09-06",
     "format": "TEST",
@@ -69283,8 +70008,26 @@ window.IPL_FORM = {
     "wkts": 1
    }
   ]
+ },
+ "Mayank Agarwal": {
+  "bat": [
+   {
+    "date": "2026-11-02",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Barsapara Cricket Stadium, Guwahati",
+    "result": "Karnataka won by an innings and 314 runs",
+    "inn": 1,
+    "team": "Karnataka",
+    "opponent": "Assam",
+    "runs": 72,
+    "balls": 121,
+    "out": true
+   }
+  ],
+  "bowl": []
  }
 };
-window.IPL_FORM_META = {"updated": "2026-12-02", "since": "2026-03-28", "matches": 1182, "players": 289};
+window.IPL_FORM_META = {"updated": "2026-12-04", "since": "2026-03-28", "matches": 1195, "players": 290};
 window.IPL_LAST = {"season":"","stats":{},"matches":{}};
 window.IPL_CRICINFO = {"Rohit Sharma":"924355"};
