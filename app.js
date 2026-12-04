@@ -323,6 +323,17 @@ function renderAuction(main) {
       return `<tr style="--c:${col}"><th scope="row"><span class="au-dot"></span>${esc(R.teams[c] || c)}</th><td class="au-money"><span style="--c:${col};--ink:${ink(col)}">₹${t.purse.toFixed(2)} Cr</span></td><td class="au-open">${t.slots}</td><td class="au-sg">${seg(c, held)}</td><td class="au-open">${t.os}</td></tr>`; }).join("") +
     `</tbody><tfoot><tr><th scope="row">All teams</th><td class="au-money"><span class="tot">₹${tot.p.toFixed(2)} Cr</span></td><td class="au-open">${tot.s}</td><td class="au-sg"></td><td class="au-open">${tot.o}</td></tr></tfoot></table></div>`;
   main.appendChild(tb);
+  const G0 = () => window.IPL_REGISTERED || {total: 0};
+  const SL = window.IPL_SHORTLIST;
+  if (SL) {
+    const fl = document.createElement("div"); fl.className = "au-tb au-rg au-fl";
+    fl.innerHTML = `<h3>Final auction list</h3><p class="au-as">${SL.total} players shortlisted for ${SL.slots} slots (${esc(SL.asof)}), cut down from the ${G0().total.toLocaleString("en-GB")} registered</p>` +
+      `<div class="rg-sum"><div><b>${SL.indian}</b><span>Indian<small>${SL.cappedIndian} capped · ${SL.indian - SL.cappedIndian} uncapped</small></span></div><div><b>${SL.overseas}</b><span>Overseas<small>${SL.cappedOverseas} capped · ${SL.uncappedOverseas} uncapped · ${SL.associates} associate</small></span></div>` +
+      SL.base.map(([b, n]) => `<div><b>${n}</b><span>At ${esc(b)}<small>base price</small></span></div>`).join("") + `</div>` +
+      `<div class="fl-sets">${SL.sets.map(([k, t, d]) => `<div><b>${esc(k)}</b><span>${esc(t)}</span><small>${esc(d)}</small></div>`).join("")}</div>` +
+      `<ul class="fl-notes">${SL.notes.map(n => `<li>${esc(n)}</li>`).join("")}</ul>`;
+    main.appendChild(fl);
+  }
   const G = window.IPL_REGISTERED;
   if (G) {
     const rg = document.createElement("div"); rg.className = "au-tb au-rg";
@@ -340,7 +351,7 @@ function renderAuction(main) {
     main.appendChild(mp);
     wireCards(mp);
   }
-  main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. The registered list is the long list from media reports; the IPL trims it to a final pool about a week before the auction.</p>`);
+  main.insertAdjacentHTML("beforeend", `<p class="au-n">Purse in crore rupees from ₹${A.purseCap} cr. A squad holds up to ${A.squadMax} players, at most ${OS_MAX} of them overseas. The final auction list is from media reports of the IPL's 3 Dec announcement. The registered list below is the earlier long list, so some of those players did not make the final pool.</p>`);
 }
 
 const TI = d => `<svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
