@@ -14418,11 +14418,11 @@ window.IPL_FORM = {
     "format": "T10",
     "competition": "Abu Dhabi T10 2026",
     "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "Bulls won by 24 runs",
+    "result": "Bulls won by 7 wickets (with 4 balls remaining)",
     "team": "UAE Bulls",
-    "opponent": "Yas Lions",
+    "opponent": "Arabian Aces",
     "overs": 2,
-    "runs": 4,
+    "runs": 14,
     "wkts": 1
    },
    {
@@ -14430,11 +14430,11 @@ window.IPL_FORM = {
     "format": "T10",
     "competition": "Abu Dhabi T10 2026",
     "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "Bulls won by 7 wickets (with 4 balls remaining)",
+    "result": "Bulls won by 24 runs",
     "team": "UAE Bulls",
-    "opponent": "Arabian Aces",
+    "opponent": "Yas Lions",
     "overs": 2,
-    "runs": 14,
+    "runs": 4,
     "wkts": 1
    },
    {
@@ -15976,6 +15976,19 @@ window.IPL_FORM = {
  "Matthew Short": {
   "bat": [
    {
+    "date": "2026-12-02",
+    "format": "TEST",
+    "competition": "Sheffield Shield 2026",
+    "venue": "Melbourne Cricket Ground",
+    "result": "Victoria won by an innings and 118 runs",
+    "inn": 1,
+    "team": "Victoria",
+    "opponent": "Queensland",
+    "runs": 33,
+    "balls": 44,
+    "out": true
+   },
+   {
     "date": "2026-06-11",
     "format": "ODI",
     "competition": "Australia tour of Bangladesh 2026",
@@ -16074,6 +16087,19 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-02",
+    "format": "TEST",
+    "competition": "Sheffield Shield 2026",
+    "venue": "Melbourne Cricket Ground",
+    "result": "Victoria won by an innings and 118 runs",
+    "inn": 2,
+    "team": "Victoria",
+    "opponent": "Queensland",
+    "overs": 3,
+    "runs": 8,
+    "wkts": 0
+   },
    {
     "date": "2026-06-09",
     "format": "ODI",
@@ -37890,24 +37916,24 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 36 runs",
-    "team": "Warriors",
-    "opponent": "Lions",
-    "runs": 1,
-    "balls": 2,
-    "out": true
-   },
-   {
-    "date": "2026-11-14",
-    "format": "T20",
-    "competition": "CSA T20 Challenge 2026",
-    "venue": "Newlands, Cape Town",
     "result": "Warriors won by 8 wickets (with 11 balls remaining)",
     "team": "Warriors",
     "opponent": "Boland",
     "runs": 44,
     "balls": 40,
     "out": false
+   },
+   {
+    "date": "2026-11-14",
+    "format": "T20",
+    "competition": "CSA T20 Challenge 2026",
+    "venue": "Newlands, Cape Town",
+    "result": "Warriors won by 36 runs",
+    "team": "Warriors",
+    "opponent": "Lions",
+    "runs": 1,
+    "balls": 2,
+    "out": true
    },
    {
     "date": "2026-10-09",
@@ -38163,11 +38189,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 36 runs",
+    "result": "Warriors won by 8 wickets (with 11 balls remaining)",
     "team": "Warriors",
-    "opponent": "Lions",
-    "overs": 1,
-    "runs": 9,
+    "opponent": "Boland",
+    "overs": 2,
+    "runs": 20,
     "wkts": 0
    },
    {
@@ -38175,11 +38201,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 8 wickets (with 11 balls remaining)",
+    "result": "Warriors won by 36 runs",
     "team": "Warriors",
-    "opponent": "Boland",
-    "overs": 2,
-    "runs": 20,
+    "opponent": "Lions",
+    "overs": 1,
+    "runs": 9,
     "wkts": 0
    },
    {
@@ -58813,11 +58839,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 36 runs",
+    "result": "LIONS won by 16 runs",
     "team": "Lions",
-    "opponent": "Warriors",
-    "runs": 16,
-    "balls": 7,
+    "opponent": "Western Province",
+    "runs": 0,
+    "balls": 1,
     "out": false
    },
    {
@@ -58825,11 +58851,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "LIONS won by 16 runs",
+    "result": "Warriors won by 36 runs",
     "team": "Lions",
-    "opponent": "Western Province",
-    "runs": 0,
-    "balls": 1,
+    "opponent": "Warriors",
+    "runs": 16,
+    "balls": 7,
     "out": false
    },
    {
@@ -58890,11 +58916,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 36 runs",
+    "result": "LIONS won by 16 runs",
     "team": "Lions",
-    "opponent": "Warriors",
+    "opponent": "Western Province",
     "overs": 4,
-    "runs": 47,
+    "runs": 29,
     "wkts": 0
    },
    {
@@ -58902,11 +58928,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "LIONS won by 16 runs",
+    "result": "Warriors won by 36 runs",
     "team": "Lions",
-    "opponent": "Western Province",
+    "opponent": "Warriors",
     "overs": 4,
-    "runs": 29,
+    "runs": 47,
     "wkts": 0
    },
    {
@@ -63473,11 +63499,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "Warriors won by 36 runs",
+    "result": "LIONS won by 16 runs",
     "team": "Lions",
-    "opponent": "Warriors",
-    "runs": 34,
-    "balls": 23,
+    "opponent": "Western Province",
+    "runs": 38,
+    "balls": 16,
     "out": true
    },
    {
@@ -63485,11 +63511,11 @@ window.IPL_FORM = {
     "format": "T20",
     "competition": "CSA T20 Challenge 2026",
     "venue": "Newlands, Cape Town",
-    "result": "LIONS won by 16 runs",
+    "result": "Warriors won by 36 runs",
     "team": "Lions",
-    "opponent": "Western Province",
-    "runs": 38,
-    "balls": 16,
+    "opponent": "Warriors",
+    "runs": 34,
+    "balls": 23,
     "out": true
    },
    {
@@ -70577,6 +70603,96 @@ window.IPL_FORM = {
   ],
   "bowl": []
  },
+ "Md Rubel": {
+  "bat": [
+   {
+    "date": "2026-11-27",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Pakistan A",
+    "runs": 0,
+    "balls": 2,
+    "out": true
+   },
+   {
+    "date": "2026-11-23",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Sri Lanka A",
+    "runs": 4,
+    "balls": 11,
+    "out": true
+   },
+   {
+    "date": "2026-11-21",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Afghanistan A",
+    "runs": 10,
+    "balls": 30,
+    "out": true
+   }
+  ],
+  "bowl": [
+   {
+    "date": "2026-11-27",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Pakistan A",
+    "overs": 10,
+    "runs": 33,
+    "wkts": 1
+   },
+   {
+    "date": "2026-11-23",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Sri Lanka A",
+    "overs": 6,
+    "runs": 30,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-21",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Afghanistan A",
+    "overs": 10,
+    "runs": 21,
+    "wkts": 2
+   },
+   {
+    "date": "2026-11-19",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "University of Doha for Science and Technology",
+    "result": "Bangladesh A won by 8 wickets (with 54 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Hong Kong",
+    "overs": 10,
+    "runs": 43,
+    "wkts": 1
+   }
+  ]
+ },
  "Shreyas Gopal": {
   "bat": [
    {
@@ -70700,96 +70816,6 @@ window.IPL_FORM = {
    }
   ]
  },
- "Md Rubel": {
-  "bat": [
-   {
-    "date": "2026-11-27",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Pakistan A",
-    "runs": 0,
-    "balls": 2,
-    "out": true
-   },
-   {
-    "date": "2026-11-23",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Sri Lanka A",
-    "runs": 4,
-    "balls": 11,
-    "out": true
-   },
-   {
-    "date": "2026-11-21",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Afghanistan A",
-    "runs": 10,
-    "balls": 30,
-    "out": true
-   }
-  ],
-  "bowl": [
-   {
-    "date": "2026-11-27",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Pakistan A",
-    "overs": 10,
-    "runs": 33,
-    "wkts": 1
-   },
-   {
-    "date": "2026-11-23",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Sri Lanka A",
-    "overs": 6,
-    "runs": 30,
-    "wkts": 0
-   },
-   {
-    "date": "2026-11-21",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Afghanistan A",
-    "overs": 10,
-    "runs": 21,
-    "wkts": 2
-   },
-   {
-    "date": "2026-11-19",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "University of Doha for Science and Technology",
-    "result": "Bangladesh A won by 8 wickets (with 54 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Hong Kong",
-    "overs": 10,
-    "runs": 43,
-    "wkts": 1
-   }
-  ]
- },
  "Mayank Agarwal": {
   "bat": [
    {
@@ -70809,6 +70835,6 @@ window.IPL_FORM = {
   "bowl": []
  }
 };
-window.IPL_FORM_META = {"updated": "2026-12-05", "since": "2026-03-28", "matches": 1191, "players": 291};
+window.IPL_FORM_META = {"updated": "2026-12-05", "since": "2026-03-28", "matches": 1194, "players": 291};
 window.IPL_LAST = {"season":"","stats":{},"matches":{}};
 window.IPL_CRICINFO = {"Rohit Sharma":"924355"};
