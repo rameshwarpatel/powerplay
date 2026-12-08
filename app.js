@@ -1140,7 +1140,7 @@ render();
 // ---------- Share cards: render a picture of the XII or the predictions, then share or download it ----------
 (() => {
   const W = 1080, H = 1350, PAD = 64;
-  const font = (w, s) => `${w} ${s}px Sora, system-ui, -apple-system, sans-serif`;
+  const font = (w, s) => `${w} ${s}px "Google Sans Flex", system-ui, -apple-system, sans-serif`;
   const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
   const shade = (h, f) => "rgb(" + rgb(h).map(v => Math.round(v * f)).join(",") + ")";
   const rr = (c, x, y, w, h, r) => { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); };
@@ -1217,7 +1217,7 @@ render();
   }
 
   async function make(draw) {
-    try { await Promise.all([document.fonts.load("700 20px Sora"), document.fonts.load("800 20px Sora")]); } catch {}
+    try { await Promise.all([document.fonts.load("700 20px \"Google Sans Flex\""), document.fonts.load("800 20px \"Google Sans Flex\"")]); } catch {}
     const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
     const c = cv.getContext("2d"); draw(c);
     return new Promise(res => cv.toBlob(res, "image/png"));

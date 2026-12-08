@@ -1,7 +1,11 @@
-@font-face{font-family:Sora;font-weight:400;font-style:normal;font-display:swap;src:url(assets/fonts/sora-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:Sora;font-weight:600;font-style:normal;font-display:swap;src:url(assets/fonts/sora-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:Sora;font-weight:700;font-style:normal;font-display:swap;src:url(assets/fonts/sora-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:Sora;font-weight:800;font-style:normal;font-display:swap;src:url(assets/fonts/sora-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Google Sans Flex';font-weight:400;font-style:normal;font-display:swap;src:url(assets/fonts/google-sans-flex-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Google Sans Flex';font-weight:600;font-style:normal;font-display:swap;src:url(assets/fonts/google-sans-flex-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Google Sans Flex';font-weight:700;font-style:normal;font-display:swap;src:url(assets/fonts/google-sans-flex-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Google Sans Flex';font-weight:800;font-style:normal;font-display:swap;src:url(assets/fonts/google-sans-flex-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Google Sans Code';font-weight:400;font-style:normal;font-display:swap;src:url(assets/fonts/google-sans-code-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Google Sans Code';font-weight:600;font-style:normal;font-display:swap;src:url(assets/fonts/google-sans-code-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Google Sans Code';font-weight:700;font-style:normal;font-display:swap;src:url(assets/fonts/google-sans-code-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Google Sans Code';font-weight:800;font-style:normal;font-display:swap;src:url(assets/fonts/google-sans-code-latin-800-normal.woff2) format('woff2')}
 /* Material Design 3 — tonal surfaces, shape scale, type scale, state layers, motion */
 :root{
   color-scheme:dark;
@@ -15,7 +19,7 @@
   --ease:cubic-bezier(.2,0,0,1);
 }
 *{box-sizing:border-box}
-body{margin:0;font-family:Sora,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--surface);color:var(--on-surface);font-size:14px;line-height:20px;letter-spacing:.01em}
+body{margin:0;font-family:"Google Sans Flex",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--surface);color:var(--on-surface);font-size:14px;line-height:20px;letter-spacing:.01em}
 button,select,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--primary);outline-offset:2px}
 /* top app bar */
@@ -88,7 +92,7 @@ footer{padding:0 24px 32px;color:var(--on-surface-variant);font-size:12px;letter
 @media(max-width:600px){header{padding:12px 16px}nav,main,footer{padding-left:16px;padding-right:16px}#banner:not(:empty){margin-left:16px;margin-right:16px}h1{font-size:24px;line-height:32px}.cards{grid-template-columns:1fr;padding:12px}.tiles{grid-template-columns:repeat(2,1fr);gap:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.tile:hover{transform:none}}
 
-/* ---- scoreboard theme (Sora, uppercase labels, dark) ---- */
+/* ---- scoreboard theme (uppercase labels, dark) ---- */
 header{background:linear-gradient(180deg,#1a1a1d,var(--surface-container));border-bottom:var(--hair) solid var(--outline-variant)}
 h1{font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:26px}
 #sub{font-family:var(--font-num);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
@@ -315,7 +319,7 @@ header{position:static}
 #clocks::-webkit-scrollbar{display:none}
 .clk{flex:none;display:grid;gap:0;min-width:128px;padding:8px 14px;border-radius:var(--r-md);background:var(--surface);box-shadow:inset 0 0 0 var(--hair) var(--outline-variant)}
 .clk small{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--on-surface-variant)}
-.clk b{font-family:Sora,system-ui,sans-serif;font-size:24px;line-height:30px;font-weight:700;letter-spacing:0;font-variant-numeric:tabular-nums;color:var(--accent)}
+.clk b{font-family:"Google Sans Code",ui-monospace,monospace;font-size:24px;line-height:30px;font-weight:700;letter-spacing:0;font-variant-numeric:tabular-nums;color:var(--accent)}
 .clk em{font-style:normal;font-size:11px;color:var(--on-surface-variant)}
 #lastup{display:flex;flex-wrap:wrap;gap:6px 18px;margin:2px 0 6px;font-size:12px;color:var(--on-surface-variant)}
 #lastup b{font-weight:600;color:var(--on-surface)}
@@ -528,8 +532,8 @@ main{grid-template-columns:minmax(0,1fr)}
 html[data-theme="light"] .hero{background:var(--surface-container)}
 html[data-theme="light"] .hero::after{background:linear-gradient(90deg,#0a1226a6 0%,#0a122655 36%,#0a122600 64%),linear-gradient(0deg,#0a122680,#0a122600 42%)}
 
-/* ===== Typography: system font (San Francisco on Apple devices) for text, Sora for numbers and display ===== */
-:root{--font-ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display",system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--font-num:Sora,var(--font-ui)}
+/* ===== Typography: Google Sans Flex for text, Google Sans Code for numbers (see the end of this file) ===== */
+:root{--font-ui:"Google Sans Flex",-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--font-num:"Google Sans Code",ui-monospace,"SF Mono",Menlo,Consolas,monospace;--font-head:var(--font-ui)}
 body{font-family:var(--font-ui);letter-spacing:0;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 button,input,select,textarea{font-family:inherit}
 #q{letter-spacing:0}
@@ -1032,7 +1036,7 @@ nav#tabs .tg-teams button.tm.on{background:var(--c);color:var(--ink);box-shadow:
 nav#tabs .tg-teams button.tm.on::before{background:var(--ink);box-shadow:none}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){nav#tabs .tg-teams button.tm:hover{transform:translateY(-2px)}}
 
-/* Team info labels (Home ground, Coaching staff): larger, Sora, with a team-colour accent bar */
+/* Team info labels (Home ground, Coaching staff): larger, with a team-colour accent bar */
 .ti-l{display:flex;align-items:center;gap:10px;margin-bottom:12px;font-family:var(--font-num);font-size:13px;line-height:18px;font-weight:700;letter-spacing:.14em;color:var(--on-surface)}
 .ti-l::before{content:"";flex:none;width:4px;height:16px;border-radius:2px;background:var(--c,#19e0a0)}
 
@@ -1143,3 +1147,8 @@ html[data-theme="light"] .cap{box-shadow:0 0 0 2px #1a1200,0 0 0 3.5px #ffb300,0
 
 /* Weekly catch-up and Daily update: the player-name hover highlight uses the team colour, not the default green */
 .catch .ct{--hl:var(--c);--hlt:var(--ink)}
+
+
+/* Fonts: Google Sans Flex for all text and headings, Google Sans Code for numbers only */
+#sub,h1,h2,h3,.hero-txt h2,.champ b,.cta-t b,.pc-h h3,.ps-h h3,.tile b,.tr-t b,.tr-c b,.au-rg h3,.au-rg .au-as,.pl-nat,.ti-l,.cards .grp,.pcard h4,.cmp tr.sec th,.ct th,.au-tb table,.au-tb .au-hero,.au-tb td,.au-tb tfoot th,.au-tb thead th,table.inn th,.recent .inn th,.cap,.nodata b,.nores b,.ti-g>b,.ti-g>small,.lv-h b,.au-fl .fl-k,.au-fl .fl-p,.sl-set>summary,.sl-t thead th,.sl-tag,.mp-h,.rg-sum span,.rg-pc span,.au-d b{font-family:var(--font-head)}
+.au-money,.au-money span,.au-open,.sl-n,.sl-bp,.rg-bp,.rg-sum b,.au-cd b,.cap-v b{font-family:var(--font-num);font-variant-numeric:tabular-nums}
