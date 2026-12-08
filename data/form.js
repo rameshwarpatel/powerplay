@@ -2009,6 +2009,18 @@ window.IPL_FORM = {
  "Heinrich Klaasen": {
   "bat": [
    {
+    "date": "2026-12-07",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Gulf Giants won by 8 wickets",
+    "team": "Gulf Giants",
+    "opponent": "MI Emirates",
+    "runs": 57,
+    "balls": 31,
+    "out": false
+   },
+   {
     "date": "2026-12-05",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -2393,6 +2405,33 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 0,
+    "balls": 11,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 151,
+    "balls": 268,
+    "out": true,
+    "top": true
+   },
+   {
     "date": "2026-05-27",
     "format": "T20",
     "competition": "Indian Premier League 2026",
@@ -2764,6 +2803,19 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Vidarbha won by an innings and 27 runs",
+    "inn": 1,
+    "team": "Vidarbha",
+    "opponent": "Goa",
+    "runs": 22,
+    "balls": 34,
+    "out": true
+   },
+   {
     "date": "2026-08-30",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -2962,6 +3014,32 @@ window.IPL_FORM = {
     "overs": 23.1,
     "runs": 53,
     "wkts": 9
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Vidarbha won by an innings and 27 runs",
+    "inn": 2,
+    "team": "Vidarbha",
+    "opponent": "Goa",
+    "overs": 19,
+    "runs": 38,
+    "wkts": 4
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Vidarbha won by an innings and 27 runs",
+    "inn": 1,
+    "team": "Vidarbha",
+    "opponent": "Goa",
+    "overs": 19,
+    "runs": 48,
+    "wkts": 1
    },
    {
     "date": "2026-08-30",
@@ -3202,6 +3280,19 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Gujarat",
+    "opponent": "Maharashtra",
+    "runs": 4,
+    "balls": 28,
+    "out": true
+   },
+   {
     "date": "2026-05-03",
     "format": "T20",
     "competition": "Indian Premier League 2026",
@@ -3298,6 +3389,32 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 41,
     "wkts": 1
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Gujarat",
+    "opponent": "Maharashtra",
+    "overs": 3,
+    "runs": 12,
+    "wkts": 0
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Gujarat",
+    "opponent": "Maharashtra",
+    "overs": 12.1,
+    "runs": 38,
+    "wkts": 0
    },
    {
     "date": "2026-05-22",
@@ -4511,6 +4628,18 @@ window.IPL_FORM = {
  "Romario Shepherd": {
   "bat": [
    {
+    "date": "2026-12-07",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Gulf Giants won by 8 wickets",
+    "team": "MI Emirates",
+    "opponent": "Gulf Giants",
+    "runs": 16,
+    "balls": 12,
+    "out": true
+   },
+   {
     "date": "2026-12-06",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -4704,6 +4833,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-07",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Gulf Giants won by 8 wickets",
+    "team": "MI Emirates",
+    "opponent": "Gulf Giants",
+    "overs": 1,
+    "runs": 15,
+    "wkts": 0
+   },
    {
     "date": "2026-12-06",
     "format": "T20",
@@ -9336,6 +9477,34 @@ window.IPL_FORM = {
     "top": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 2,
+    "team": "Haryana",
+    "opponent": "Mumbai",
+    "runs": 67,
+    "balls": 39,
+    "out": false,
+    "top": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 1,
+    "team": "Mumbai",
+    "opponent": "Haryana",
+    "runs": 114,
+    "balls": 180,
+    "out": true,
+    "top": true
+   },
+   {
     "date": "2026-05-16",
     "format": "T20",
     "competition": "Indian Premier League 2026",
@@ -10068,6 +10237,19 @@ window.IPL_FORM = {
     "opponent": "Andhra",
     "runs": 0,
     "balls": 1,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 52,
+    "balls": 79,
     "out": true
    },
    {
@@ -15359,6 +15541,18 @@ window.IPL_FORM = {
     "wkts": 0
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "team": "Jharkhand",
+    "opponent": "Delhi",
+    "overs": 38,
+    "runs": 135,
+    "wkts": 1
+   },
+   {
     "date": "2026-08-30",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -16652,6 +16846,19 @@ window.IPL_FORM = {
     "opponent": "Railways",
     "runs": 55,
     "balls": 100,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 1,
+    "team": "Mumbai",
+    "opponent": "Haryana",
+    "runs": 40,
+    "balls": 96,
     "out": true
    },
    {
@@ -25450,6 +25657,18 @@ window.IPL_FORM = {
  "Rashid Khan": {
   "bat": [
    {
+    "date": "2026-12-07",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Gulf Giants won by 8 wickets",
+    "team": "MI Emirates",
+    "opponent": "Gulf Giants",
+    "runs": 3,
+    "balls": 8,
+    "out": true
+   },
+   {
     "date": "2026-12-02",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -25609,6 +25828,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-07",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Gulf Giants won by 8 wickets",
+    "team": "MI Emirates",
+    "opponent": "Gulf Giants",
+    "overs": 3,
+    "runs": 29,
+    "wkts": 1
+   },
    {
     "date": "2026-12-06",
     "format": "T20",
@@ -27454,6 +27685,19 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Karnataka won by an innings and 116 runs",
+    "inn": 1,
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "runs": 12,
+    "balls": 53,
+    "out": true
+   },
+   {
     "date": "2026-05-06",
     "format": "T20",
     "competition": "Indian Premier League 2026",
@@ -27526,6 +27770,32 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 28,
     "wkts": 3
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Karnataka won by an innings and 116 runs",
+    "inn": 2,
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "overs": 15,
+    "runs": 31,
+    "wkts": 2
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Karnataka won by an innings and 116 runs",
+    "inn": 1,
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "overs": 15,
+    "runs": 29,
+    "wkts": 1
    },
    {
     "date": "2026-05-23",
@@ -28036,6 +28306,18 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "team": "Delhi",
+    "opponent": "Jharkhand",
+    "runs": 39,
+    "balls": 53,
+    "out": true
+   },
+   {
     "date": "2026-05-23",
     "format": "T20",
     "competition": "Indian Premier League 2026",
@@ -28357,6 +28639,33 @@ window.IPL_FORM = {
     "opponent": "Andhra",
     "runs": 24,
     "balls": 21,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 68,
+    "balls": 76,
+    "out": true,
+    "top": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 81,
+    "balls": 126,
     "out": true
    },
    {
@@ -32942,6 +33251,19 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "team": "Delhi",
+    "opponent": "Jharkhand",
+    "runs": 210,
+    "balls": 228,
+    "out": false,
+    "top": true
+   },
+   {
     "date": "2026-08-30",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -33193,6 +33515,18 @@ window.IPL_FORM = {
     "wkts": 0
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "team": "Delhi",
+    "opponent": "Jharkhand",
+    "overs": 6,
+    "runs": 16,
+    "wkts": 1
+   },
+   {
     "date": "2026-08-30",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -33247,6 +33581,19 @@ window.IPL_FORM = {
  },
  "Nicholas Pooran": {
   "bat": [
+   {
+    "date": "2026-12-07",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Gulf Giants won by 8 wickets",
+    "team": "MI Emirates",
+    "opponent": "Gulf Giants",
+    "runs": 53,
+    "balls": 50,
+    "out": true,
+    "top": true
+   },
    {
     "date": "2026-12-06",
     "format": "T20",
@@ -35731,6 +36078,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-07",
+    "format": "ODI",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "Newlands, Cape Town",
+    "result": "South Africa won by 3 wickets",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "overs": 5.2,
+    "runs": 21,
+    "wkts": 0
+   },
    {
     "date": "2026-12-01",
     "format": "ODI",
@@ -38448,6 +38807,19 @@ window.IPL_FORM = {
  "Tristan Stubbs": {
   "bat": [
    {
+    "date": "2026-12-07",
+    "format": "ODI",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "Newlands, Cape Town",
+    "result": "South Africa won by 3 wickets",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "runs": 56,
+    "balls": 50,
+    "out": true,
+    "potm": true
+   },
+   {
     "date": "2026-12-04",
     "format": "ODI",
     "competition": "Bangladesh tour of South Africa 2026/27",
@@ -38734,6 +39106,19 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-07",
+    "format": "ODI",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "Newlands, Cape Town",
+    "result": "South Africa won by 3 wickets",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "overs": 8,
+    "runs": 52,
+    "wkts": 3,
+    "potm": true
+   },
    {
     "date": "2026-12-04",
     "format": "ODI",
@@ -40321,6 +40706,18 @@ window.IPL_FORM = {
  "Sherfane Rutherford": {
   "bat": [
    {
+    "date": "2026-12-07",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Gulf Giants won by 8 wickets",
+    "team": "MI Emirates",
+    "opponent": "Gulf Giants",
+    "runs": 2,
+    "balls": 4,
+    "out": true
+   },
+   {
     "date": "2026-12-06",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -40671,18 +41068,6 @@ window.IPL_FORM = {
     "runs": 0,
     "balls": 1,
     "out": true
-   },
-   {
-    "date": "2026-04-20",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Narendra Modi Stadium, Ahmedabad",
-    "result": "Mumbai Indians won by 99 runs",
-    "team": "MI",
-    "opponent": "GT",
-    "runs": 1,
-    "balls": 2,
-    "out": false
    }
   ],
   "bowl": [
@@ -42681,6 +43066,19 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 1,
+    "team": "Mumbai",
+    "opponent": "Haryana",
+    "runs": 19,
+    "balls": 19,
+    "out": true
+   },
+   {
     "date": "2026-08-23",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -42865,6 +43263,32 @@ window.IPL_FORM = {
     "overs": 14,
     "runs": 52,
     "wkts": 1
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 2,
+    "team": "Haryana",
+    "opponent": "Mumbai",
+    "overs": 7,
+    "runs": 21,
+    "wkts": 0
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 1,
+    "team": "Mumbai",
+    "opponent": "Haryana",
+    "overs": 10,
+    "runs": 21,
+    "wkts": 0
    },
    {
     "date": "2026-08-23",
@@ -46932,6 +47356,18 @@ window.IPL_FORM = {
  "Dewald Brevis": {
   "bat": [
    {
+    "date": "2026-12-07",
+    "format": "ODI",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "Newlands, Cape Town",
+    "result": "South Africa won by 3 wickets",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "runs": 2,
+    "balls": 5,
+    "out": true
+   },
+   {
     "date": "2026-12-04",
     "format": "ODI",
     "competition": "Bangladesh tour of South Africa 2026/27",
@@ -47686,6 +48122,19 @@ window.IPL_FORM = {
     "opponent": "Assam",
     "runs": 21,
     "balls": 45,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Karnataka won by an innings and 116 runs",
+    "inn": 1,
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "runs": 63,
+    "balls": 85,
     "out": true
    },
    {
@@ -48524,6 +48973,19 @@ window.IPL_FORM = {
     "opponent": "Vidarbha",
     "runs": 0,
     "balls": 6,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Vidarbha won by an innings and 27 runs",
+    "inn": 1,
+    "team": "Vidarbha",
+    "opponent": "Goa",
+    "runs": 56,
+    "balls": 108,
     "out": true
    },
    {
@@ -51220,6 +51682,32 @@ window.IPL_FORM = {
     "top": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Gujarat",
+    "opponent": "Maharashtra",
+    "runs": 96,
+    "balls": 72,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Gujarat",
+    "opponent": "Maharashtra",
+    "runs": 13,
+    "balls": 21,
+    "out": true
+   },
+   {
     "date": "2026-08-23",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -51331,7 +51819,21 @@ window.IPL_FORM = {
     "out": true
    }
   ],
-  "bowl": []
+  "bowl": [
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Gujarat",
+    "opponent": "Maharashtra",
+    "overs": 1,
+    "runs": 1,
+    "wkts": 0
+   }
+  ]
  },
  "Mohd Arshad Khan": {
   "bat": [
@@ -52828,6 +53330,19 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 2,
+    "balls": 7,
+    "out": true
+   },
+   {
     "date": "2026-05-17",
     "format": "T20",
     "competition": "Indian Premier League 2026",
@@ -52948,6 +53463,19 @@ window.IPL_FORM = {
     "overs": 53,
     "runs": 148,
     "wkts": 2
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "overs": 36,
+    "runs": 139,
+    "wkts": 1
    },
    {
     "date": "2026-05-17",
@@ -54576,6 +55104,33 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 2,
+    "team": "Mumbai",
+    "opponent": "Haryana",
+    "runs": 44,
+    "balls": 114,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 1,
+    "team": "Haryana",
+    "opponent": "Mumbai",
+    "runs": 105,
+    "balls": 251,
+    "out": false,
+    "top": true
+   },
+   {
     "date": "2026-08-30",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -54762,6 +55317,32 @@ window.IPL_FORM = {
     "overs": 38.4,
     "runs": 89,
     "wkts": 5
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 2,
+    "team": "Mumbai",
+    "opponent": "Haryana",
+    "overs": 5,
+    "runs": 53,
+    "wkts": 0
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 1,
+    "team": "Haryana",
+    "opponent": "Mumbai",
+    "overs": 23,
+    "runs": 105,
+    "wkts": 1
    },
    {
     "date": "2026-08-30",
@@ -56205,6 +56786,32 @@ window.IPL_FORM = {
     "wkts": 1
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Vidarbha won by an innings and 27 runs",
+    "inn": 2,
+    "team": "Vidarbha",
+    "opponent": "Goa",
+    "overs": 11,
+    "runs": 20,
+    "wkts": 1
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Vidarbha won by an innings and 27 runs",
+    "inn": 1,
+    "team": "Vidarbha",
+    "opponent": "Goa",
+    "overs": 15,
+    "runs": 35,
+    "wkts": 0
+   },
+   {
     "date": "2026-08-30",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -56847,6 +57454,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-07",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Gulf Giants won by 8 wickets",
+    "team": "Gulf Giants",
+    "opponent": "MI Emirates",
+    "overs": 3.5,
+    "runs": 38,
+    "wkts": 1
+   },
    {
     "date": "2026-12-05",
     "format": "T20",
@@ -60605,6 +61224,18 @@ window.IPL_FORM = {
  "Keshav Maharaj": {
   "bat": [
    {
+    "date": "2026-12-07",
+    "format": "ODI",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "Newlands, Cape Town",
+    "result": "South Africa won by 3 wickets",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "runs": 24,
+    "balls": 11,
+    "out": false
+   },
+   {
     "date": "2026-12-04",
     "format": "ODI",
     "competition": "Bangladesh tour of South Africa 2026/27",
@@ -60682,6 +61313,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-07",
+    "format": "ODI",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "Newlands, Cape Town",
+    "result": "South Africa won by 3 wickets",
+    "team": "South Africa",
+    "opponent": "Bangladesh",
+    "overs": 10,
+    "runs": 57,
+    "wkts": 3
+   },
    {
     "date": "2026-12-04",
     "format": "ODI",
@@ -63192,6 +63835,18 @@ window.IPL_FORM = {
  "Towhid Hridoy": {
   "bat": [
    {
+    "date": "2026-12-07",
+    "format": "ODI",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "Newlands, Cape Town",
+    "result": "South Africa won by 3 wickets",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "runs": 5,
+    "balls": 10,
+    "out": true
+   },
+   {
     "date": "2026-12-04",
     "format": "ODI",
     "competition": "Bangladesh tour of South Africa 2026/27",
@@ -63562,21 +64217,21 @@ window.IPL_FORM = {
     "out": false,
     "top": true,
     "potm": true
-   },
-   {
-    "date": "2026-04-23",
-    "format": "ODI",
-    "competition": "New Zealand tour of Bangladesh 2026",
-    "venue": "Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",
-    "result": "Bangladesh won by 55 runs",
-    "team": "Bangladesh",
-    "opponent": "New Zealand",
-    "runs": 33,
-    "balls": 29,
-    "out": false
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-07",
+    "format": "ODI",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "Newlands, Cape Town",
+    "result": "South Africa won by 3 wickets",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "overs": 0.1,
+    "runs": 1,
+    "wkts": 0
+   },
    {
     "date": "2026-12-04",
     "format": "ODI",
@@ -64875,6 +65530,18 @@ window.IPL_FORM = {
  "Parvez Hossain Emon": {
   "bat": [
    {
+    "date": "2026-12-07",
+    "format": "ODI",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "Newlands, Cape Town",
+    "result": "South Africa won by 3 wickets",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "runs": 6,
+    "balls": 14,
+    "out": true
+   },
+   {
     "date": "2026-12-04",
     "format": "ODI",
     "competition": "Bangladesh tour of South Africa 2026/27",
@@ -65070,6 +65737,156 @@ window.IPL_FORM = {
    }
   ],
   "bowl": []
+ },
+ "Ripon Mondol": {
+  "bat": [
+   {
+    "date": "2026-12-07",
+    "format": "ODI",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "Newlands, Cape Town",
+    "result": "South Africa won by 3 wickets",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "runs": 1,
+    "balls": 1,
+    "out": false
+   },
+   {
+    "date": "2026-11-27",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Pakistan A",
+    "runs": 19,
+    "balls": 12,
+    "out": false
+   },
+   {
+    "date": "2026-11-23",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Sri Lanka A",
+    "runs": 2,
+    "balls": 5,
+    "out": false
+   },
+   {
+    "date": "2026-11-21",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Afghanistan A",
+    "runs": 5,
+    "balls": 6,
+    "out": false
+   },
+   {
+    "date": "2026-05-02",
+    "format": "T20I",
+    "competition": "New Zealand tour of Bangladesh 2026",
+    "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
+    "result": "New Zealand won by 6 wickets",
+    "team": "Bangladesh",
+    "opponent": "New Zealand",
+    "runs": 0,
+    "balls": 1,
+    "out": true
+   }
+  ],
+  "bowl": [
+   {
+    "date": "2026-12-07",
+    "format": "ODI",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "Newlands, Cape Town",
+    "result": "South Africa won by 3 wickets",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "overs": 10,
+    "runs": 52,
+    "wkts": 3
+   },
+   {
+    "date": "2026-11-27",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Pakistan A",
+    "overs": 9,
+    "runs": 52,
+    "wkts": 2
+   },
+   {
+    "date": "2026-11-23",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Sri Lanka A",
+    "overs": 2,
+    "runs": 18,
+    "wkts": 0
+   },
+   {
+    "date": "2026-11-21",
+    "format": "ODI",
+    "competition": "Asia Cup Rising Stars 2026",
+    "venue": "West End Park International Cricket Stadium, Doha",
+    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
+    "team": "Bangladesh A",
+    "opponent": "Afghanistan A",
+    "overs": 8,
+    "runs": 39,
+    "wkts": 3
+   },
+   {
+    "date": "2026-11-02",
+    "format": "T20",
+    "competition": "Nepal Premier League 2026",
+    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+    "result": "Kathmandu Gorkhas won by 4 wkts",
+    "team": "Kathmandu Gorkhas",
+    "opponent": "Karnali Yaks",
+    "overs": 3,
+    "runs": 39,
+    "wkts": 0
+   },
+   {
+    "date": "2026-05-02",
+    "format": "T20I",
+    "competition": "New Zealand tour of Bangladesh 2026",
+    "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
+    "result": "New Zealand won by 6 wickets",
+    "team": "Bangladesh",
+    "opponent": "New Zealand",
+    "overs": 2,
+    "runs": 27,
+    "wkts": 0
+   },
+   {
+    "date": "2026-04-27",
+    "format": "T20I",
+    "competition": "New Zealand tour of Bangladesh 2026",
+    "venue": "Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",
+    "result": "Bangladesh won by 6 wickets",
+    "team": "Bangladesh",
+    "opponent": "New Zealand",
+    "overs": 4,
+    "runs": 39,
+    "wkts": 0
+   }
+  ]
  },
  "Hasan Mahmud": {
   "bat": [
@@ -67146,6 +67963,32 @@ window.IPL_FORM = {
     "runs": 30,
     "balls": 65,
     "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 53,
+    "balls": 119,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 12,
+    "balls": 20,
+    "out": true
    }
   ],
   "bowl": [
@@ -67184,6 +68027,19 @@ window.IPL_FORM = {
     "overs": 16,
     "runs": 47,
     "wkts": 2
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "overs": 6,
+    "runs": 15,
+    "wkts": 4
    }
   ]
  },
@@ -68088,6 +68944,19 @@ window.IPL_FORM = {
     "runs": 2,
     "balls": 7,
     "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Maharashtra",
+    "opponent": "Gujarat",
+    "runs": 1,
+    "balls": 25,
+    "out": true
    }
   ],
   "bowl": [
@@ -68163,6 +69032,32 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 23,
     "wkts": 2
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Maharashtra",
+    "opponent": "Gujarat",
+    "overs": 17,
+    "runs": 57,
+    "wkts": 1
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Maharashtra",
+    "opponent": "Gujarat",
+    "overs": 27,
+    "runs": 75,
+    "wkts": 3
    }
   ]
  },
@@ -68378,6 +69273,32 @@ window.IPL_FORM = {
     "opponent": "Bengal",
     "runs": 12,
     "balls": 21,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Maharashtra",
+    "opponent": "Gujarat",
+    "runs": 17,
+    "balls": 19,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Maharashtra",
+    "opponent": "Gujarat",
+    "runs": 0,
+    "balls": 2,
     "out": true
    },
    {
@@ -68753,6 +69674,19 @@ window.IPL_FORM = {
     "out": true
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 1,
+    "team": "Mumbai",
+    "opponent": "Haryana",
+    "runs": 109,
+    "balls": 185,
+    "out": true
+   },
+   {
     "date": "2026-08-23",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -68880,6 +69814,32 @@ window.IPL_FORM = {
     "overs": 5,
     "runs": 8,
     "wkts": 0
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 2,
+    "team": "Haryana",
+    "opponent": "Mumbai",
+    "overs": 22,
+    "runs": 75,
+    "wkts": 2
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 1,
+    "team": "Mumbai",
+    "opponent": "Haryana",
+    "overs": 31,
+    "runs": 85,
+    "wkts": 6
    },
    {
     "date": "2026-08-23",
@@ -69710,6 +70670,32 @@ window.IPL_FORM = {
     "balls": 34,
     "out": true,
     "top": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 2,
+    "team": "Mumbai",
+    "opponent": "Haryana",
+    "runs": 18,
+    "balls": 22,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 1,
+    "team": "Haryana",
+    "opponent": "Mumbai",
+    "runs": 26,
+    "balls": 60,
+    "out": true
    }
   ],
   "bowl": [
@@ -69787,6 +70773,32 @@ window.IPL_FORM = {
     "overs": 27,
     "runs": 58,
     "wkts": 4
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 2,
+    "team": "Mumbai",
+    "opponent": "Haryana",
+    "overs": 4.4,
+    "runs": 30,
+    "wkts": 0
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "inn": 1,
+    "team": "Haryana",
+    "opponent": "Mumbai",
+    "overs": 23,
+    "runs": 70,
+    "wkts": 1
    }
   ]
  },
@@ -69948,6 +70960,18 @@ window.IPL_FORM = {
     "runs": 0,
     "balls": 4,
     "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "",
+    "team": "Delhi",
+    "opponent": "Jharkhand",
+    "runs": 18,
+    "balls": 40,
+    "out": true
    }
   ],
   "bowl": []
@@ -69993,6 +71017,32 @@ window.IPL_FORM = {
     "opponent": "Andhra",
     "runs": 122,
     "balls": 150,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 14,
+    "balls": 39,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 9,
+    "balls": 25,
     "out": true
    }
   ],
@@ -70057,6 +71107,19 @@ window.IPL_FORM = {
     "overs": 34,
     "runs": 90,
     "wkts": 0
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "overs": 34.5,
+    "runs": 86,
+    "wkts": 2
    }
   ]
  },
@@ -70869,8 +71932,33 @@ window.IPL_FORM = {
   ]
  },
  "Fazalhaq Farooqi": {
-  "bat": [],
+  "bat": [
+   {
+    "date": "2026-12-07",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Gulf Giants won by 8 wickets",
+    "team": "MI Emirates",
+    "opponent": "Gulf Giants",
+    "runs": 0,
+    "balls": 1,
+    "out": false
+   }
+  ],
   "bowl": [
+   {
+    "date": "2026-12-07",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Gulf Giants won by 8 wickets",
+    "team": "MI Emirates",
+    "opponent": "Gulf Giants",
+    "overs": 4,
+    "runs": 35,
+    "wkts": 0
+   },
    {
     "date": "2026-12-06",
     "format": "T20",
@@ -71703,132 +72791,6 @@ window.IPL_FORM = {
    }
   ]
  },
- "Ripon Mondol": {
-  "bat": [
-   {
-    "date": "2026-11-27",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Pakistan A",
-    "runs": 19,
-    "balls": 12,
-    "out": false
-   },
-   {
-    "date": "2026-11-23",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Sri Lanka A",
-    "runs": 2,
-    "balls": 5,
-    "out": false
-   },
-   {
-    "date": "2026-11-21",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Afghanistan A",
-    "runs": 5,
-    "balls": 6,
-    "out": false
-   },
-   {
-    "date": "2026-05-02",
-    "format": "T20I",
-    "competition": "New Zealand tour of Bangladesh 2026",
-    "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
-    "result": "New Zealand won by 6 wickets",
-    "team": "Bangladesh",
-    "opponent": "New Zealand",
-    "runs": 0,
-    "balls": 1,
-    "out": true
-   }
-  ],
-  "bowl": [
-   {
-    "date": "2026-11-27",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Pakistan A won by 5 wickets (with 28 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Pakistan A",
-    "overs": 9,
-    "runs": 52,
-    "wkts": 2
-   },
-   {
-    "date": "2026-11-23",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Sri Lanka A won by 7 wickets (with 169 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Sri Lanka A",
-    "overs": 2,
-    "runs": 18,
-    "wkts": 0
-   },
-   {
-    "date": "2026-11-21",
-    "format": "ODI",
-    "competition": "Asia Cup Rising Stars 2026",
-    "venue": "West End Park International Cricket Stadium, Doha",
-    "result": "Bangladesh A won by 1 wicket (with 25 balls remaining)",
-    "team": "Bangladesh A",
-    "opponent": "Afghanistan A",
-    "overs": 8,
-    "runs": 39,
-    "wkts": 3
-   },
-   {
-    "date": "2026-11-02",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Kathmandu Gorkhas won by 4 wkts",
-    "team": "Kathmandu Gorkhas",
-    "opponent": "Karnali Yaks",
-    "overs": 3,
-    "runs": 39,
-    "wkts": 0
-   },
-   {
-    "date": "2026-05-02",
-    "format": "T20I",
-    "competition": "New Zealand tour of Bangladesh 2026",
-    "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
-    "result": "New Zealand won by 6 wickets",
-    "team": "Bangladesh",
-    "opponent": "New Zealand",
-    "overs": 2,
-    "runs": 27,
-    "wkts": 0
-   },
-   {
-    "date": "2026-04-27",
-    "format": "T20I",
-    "competition": "New Zealand tour of Bangladesh 2026",
-    "venue": "Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",
-    "result": "Bangladesh won by 6 wickets",
-    "team": "Bangladesh",
-    "opponent": "New Zealand",
-    "overs": 4,
-    "runs": 39,
-    "wkts": 0
-   }
-  ]
- },
  "Ben Sears": {
   "bat": [
    {
@@ -72398,6 +73360,19 @@ window.IPL_FORM = {
     "out": false
    },
    {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Karnataka won by an innings and 116 runs",
+    "inn": 1,
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "runs": 19,
+    "balls": 39,
+    "out": true
+   },
+   {
     "date": "2026-09-06",
     "format": "TEST",
     "competition": "Duleep Trophy 2026",
@@ -72450,6 +73425,32 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 10,
     "wkts": 0
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Karnataka won by an innings and 116 runs",
+    "inn": 2,
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "overs": 23.1,
+    "runs": 36,
+    "wkts": 5
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Karnataka won by an innings and 116 runs",
+    "inn": 1,
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "overs": 18,
+    "runs": 34,
+    "wkts": 1
    },
    {
     "date": "2026-09-06",
@@ -72609,11 +73610,69 @@ window.IPL_FORM = {
     "runs": 72,
     "balls": 121,
     "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Karnataka won by an innings and 116 runs",
+    "inn": 1,
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "runs": 1,
+    "balls": 9,
+    "out": true
+   }
+  ],
+  "bowl": [
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "",
+    "result": "Karnataka won by an innings and 116 runs",
+    "inn": 1,
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "overs": 1,
+    "runs": 2,
+    "wkts": 0
+   }
+  ]
+ },
+ "Harnoor Singh": {
+  "bat": [
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 2,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 28,
+    "balls": 78,
+    "out": true
+   },
+   {
+    "date": "2026-10-26",
+    "format": "TEST",
+    "competition": "Ranji Trophy Elite 2026-27",
+    "venue": "Gymkhana Ground, Hyderabad",
+    "result": "Match drawn",
+    "inn": 1,
+    "team": "Punjab",
+    "opponent": "Hyderabad",
+    "runs": 17,
+    "balls": 49,
+    "out": true
    }
   ],
   "bowl": []
  }
 };
-window.IPL_FORM_META = {"updated": "2026-12-07", "since": "2026-03-28", "matches": 1237, "players": 291};
+window.IPL_FORM_META = {"updated": "2026-12-08", "since": "2026-03-28", "matches": 1253, "players": 292};
 window.IPL_LAST = {"season":"","stats":{},"matches":{}};
 window.IPL_CRICINFO = {"Abdul Samad":"1175485","Abhinandan Singh":"1449085","Abhishek Porel":"1277545","Abhishek Sharma":"1070183","Adam Milne":"450860","Aiden Markram":"600498","Ajay Mandal":"1059570","Ajinkya Rahane":"277916","Akash Deep":"1176959","Akash Madhwal":"1206039","Akash Singh":"1175458","Akeal Hosein":"530812","Akshat Raghuwanshi":"1300795","Allah Ghazanfar":"1326798","Aman Hakim Khan":"1254269","Amit Kumar":"1512257","Angkrish Raghuvanshi":"1292495","Aniket Verma":"1409976","Anrich Nortje":"481979","Anshul Kamboj":"1175428","Anuj Rawat":"1123073","Anukul Roy":"1079839","Arjun Tendulkar":"1148776","Arshdeep Singh":"1125976","Arshin Kulkarni":"1403153","Ashok Sharma":"1299879","Ashutosh Sharma":"1131978","Ashwani Kumar":"1209126","Atharva Ankolekar":"1175467","Auqib Nabi":"1159732","Avesh Khan":"694211","Axar Patel":"554691","Ayush Badoni":"1151270","Ayush Mhatre":"1452455","Azmatullah Omarzai":"819429","Ben Duckett":"521637","Ben Dwarshuis":"679567","Bhuvneshwar Kumar":"326016","Blessing Muzarabani":"827051","Brijesh Sharma":"1515046","Cameron Green":"1076713","Connor Esterhuizen":"1070997","Cooper Connolly":"1210488","Corbin Bosch":"594322","Danish Malewar":"1421992","Dasun Shanaka":"437316","David Miller":"321777","David Payne":"362710","Deepak Chahar":"447261","Devdutt Padikkal":"1119026","Dewald Brevis":"1070665","Dhruv Jurel":"1175488","Digvesh Rathi":"1460529","Dilshan Madushanka":"793007","Donovan Ferreira":"698315","Dushmantha Chameera":"552152","Emanjot Chahal":"1454587","Eshan Malinga":"1306214","Finn Allen":"959759","George Linde":"481875","Gerald Coetzee":"596010","Glenn Phillips":"823509","Gurjapneet Singh":"1269869","Gurnoor Singh Brar":"1287033","Hardik Pandya":"625371","Harpreet Brar":"1168641","Harsh Dubey":"1216159","Harshal Patel":"390481","Harshit Rana":"1312645","Heinrich Klaasen":"436757","Himmat Singh":"805235","Ishan Kishan":"720471","Ishant Sharma":"236779","Jack Edwards":"1088610","Jacob Bethell":"1194959","Jacob Duffy":"547766","Jamie Overton":"510530","Jason Holder":"391485","Jasprit Bumrah":"625383","Jayant Yadav":"447587","Jaydev Unadkat":"390484","Jitesh Sharma":"721867","Jofra Archer":"669855","Jordan Cox":"1112537","Jos Buttler":"308967","Josh Hazlewood":"288284","Josh Inglis":"662235","KL Rahul":"422108","Kagiso Rabada":"550215","Kamindu Mendis":"784373","Kanishk Chouhan":"1490396","Kartik Sharma":"1459392","Kartik Tyagi":"1122918","Karun Nair":"398439","Keshav Maharaj":"267724","Khaleel Ahmed":"942645","Krains Fuletra":"1467631","Krish Bhagat":"1454586","Krunal Pandya":"471342","Kuldeep Yadav":"559235","Kulwant Khejroliya":"1083033","Kumar Kushagra":"1207295","Kwena Maphaka":"1294342","Kyle Jamieson":"625960","Lhuan-dre Pretorius":"1385640","Liam Livingstone":"403902","Lockie Ferguson":"493773","Luke Wood":"573170","Lungi Ngidi":"542023","Luvnith Sisodia":"1155253","Madhav Tiwari":"1460385","Mahipal Lomror":"853265","Manav Suthar":"1175426","Mangesh Yadav":"1515303","Manimaran Siddharth":"1151286","Manish Pandey":"290630","Marco Jansen":"696401","Marcus Stoinis":"325012","Matheesha Pathirana":"1194795","Matt Henry":"506612","Matthew Breetzke":"595267","Matthew Short":"605575","Mayank Markande":"1081442","Mayank Rawat":"1079847","Mayank Yadav":"1292563","Mitchell Marsh":"272450","Mitchell Owen":"1213979","Mitchell Santner":"502714","Mitchell Starc":"311592","Mohammad Izhar":"1512648","Mohammed Shami":"481896","Mohammed Siraj":"940973","Mohd Arshad Khan":"1244751","Mohsin Khan":"1132005","Mukesh Choudhary":"1125688","Mukesh Kumar":"926851","Mukul Choudhary":"1354217","Musheer Khan":"1316430","Mustafizur Rahman":"330902","Naman Dhir":"1287032","Nandre Burger":"971349","Nathan Ellis":"826915","Navdeep Saini":"700167","Nehal Wadhera":"1151273","Nicholas Pooran":"604302","Nishant Sindhu":"1292506","Nitish Kumar Reddy":"1175496","Nitish Rana":"604527","Noor Ahmad":"1182529","Nuwan Thushara":"955235","Pat Cummins":"489889","Pathum Nissanka":"1028655","Phil Salt":"669365","Prabhsimran Singh":"1161024","Praful Hinge":"1216167","Prashant Solanki":"1252337","Prashant Veer":"1403197","Prasidh Krishna":"917159","Praveen Dubey":"777515","Prince Yadav":"1350768","Prithvi Shaw":"1070168","Priyansh Arya":"1175456","Quinton de Kock":"379143","Rachin Ravindra":"959767","Raghu Sharma":"1122621","Rahul Chahar":"1064812","Rahul Tewatia":"423838","Rahul Tripathi":"446763","Raj Angad Bawa":"1292502","Rajat Patidar":"823703","Ramakrishna Ghosh":"1339053","Ramandeep Singh":"1079470","Rashid Khan":"793463","Rasikh Salam":"1161489","Ravi Bishnoi":"1175441","Ravi Singh":"1461577","Ravindra Jadeja":"234675","Rehan Ahmed":"1263691","Richard Gleeson":"473191","Rinku Singh":"723105","Rishabh Pant":"931581","Riyan Parag":"1079434","Robin Minz":"1350762","Rohit Sharma":"34102","Romario Shepherd":"677077","Rovman Powell":"820351","Ruchit Ahir":"1395884","Ruturaj Gaikwad":"1060380","Ryan Rickelton":"605661","Sahil Parakh":"1451028","Sai Kishore":"1048739","Sai Sudharsan":"1151288","Sakib Hussain":"1340422","Salil Arora":"1199281","Sam Curran":"662973","Sameer Rizvi":"1175489","Sandeep Sharma":"438362","Sanju Samson":"425943","Sarfaraz Khan":"642525","Sarthak Ranjan":"956405","Saurabh Dubey":"1206492","Shahbaz Ahmed":"1159711","Shahrukh Khan":"719719","Shardul Thakur":"475281","Shashank Singh":"377534","Sherfane Rutherford":"914541","Shimron Hetmyer":"670025","Shivam Dube":"714451","Shivam Mavi":"1079848","Shivang Kumar":"1512089","Shreyas Iyer":"642519","Shubham Dubey":"1252585","Shubman Gill":"1070173","Smaran Ravichandran":"1327722","Spencer Johnson":"1123718","Sunil Narine":"230558","Suryakumar Yadav":"446507","Suryansh Shedge":"1339698","Sushant Mishra":"1175457","Suyash Sharma":"1350792","T Natarajan":"802575","Tilak Varma":"1170265","Tim David":"892749","Tim Seifert":"625964","Tom Banton":"877051","Travis Head":"530011","Trent Boult":"277912","Tripurana Vijay":"1292527","Tristan Stubbs":"595978","Tushar Deshpande":"822553","Umran Malik":"1246528","Urvil Patel":"1131570","Vaibhav Arora":"1209292","Vaibhav Sooryavanshi":"1408688","Varun Chakravarthy":"1108375","Venkatesh Iyer":"851403","Vicky Ostwal":"1292520","Vignesh Puthur":"1460388","Vihaan Malhotra":"1354132","Vijaykumar Vyshak":"777815","Vipraj Nigam":"1449074","Virat Kohli":"253802","Vishnu Vinod":"732293","Wanindu Hasaranga":"784379","Washington Sundar":"719715","Will Jacks":"897549","Xavier Bartlett":"1050545","Yash Dayal":"1159720","Yash Punja":"1515186","Yash Thakur":"1070196","Yashasvi Jaiswal":"1151278","Yudhvir Singh":"1206052","Yuzvendra Chahal":"430246","Zak Foulkes":"1202098","Zeeshan Ansari":"942371"};
