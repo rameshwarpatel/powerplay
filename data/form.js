@@ -4,29 +4,29 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 2,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "runs": 24,
     "balls": 39,
-    "out": true
+    "out": true,
+    "inn": 2
    },
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "runs": 3,
     "balls": 12,
-    "out": true
+    "out": true,
+    "inn": 1
    },
    {
     "date": "2026-11-18",
@@ -383,16 +383,16 @@ window.IPL_FORM = {
   "bowl": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "overs": 7,
     "runs": 22,
-    "wkts": 0
+    "wkts": 0,
+    "inn": 1
    },
    {
     "date": "2026-11-18",
@@ -486,6 +486,18 @@ window.IPL_FORM = {
  },
  "Abhishek Sharma": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "runs": 34,
+    "balls": 25,
+    "out": true
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -841,22 +853,21 @@ window.IPL_FORM = {
     "runs": 0,
     "balls": 1,
     "out": true
-   },
-   {
-    "date": "2026-06-26",
-    "format": "T20I",
-    "competition": "India tour of Ireland 2026",
-    "venue": "Civil Service Cricket Club, Stormont, Belfast",
-    "result": "Ireland won by 34 runs",
-    "team": "India",
-    "opponent": "Ireland",
-    "runs": 49,
-    "balls": 20,
-    "out": true,
-    "top": true
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "overs": 2,
+    "runs": 15,
+    "wkts": 0
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -1030,6 +1041,18 @@ window.IPL_FORM = {
  },
  "Ishan Kishan": {
   "bat": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 26,
+    "balls": 27,
+    "out": true
+   },
    {
     "date": "2026-11-15",
     "format": "ODI",
@@ -1393,18 +1416,6 @@ window.IPL_FORM = {
     "runs": 12,
     "balls": 11,
     "out": true
-   },
-   {
-    "date": "2026-06-26",
-    "format": "T20I",
-    "competition": "India tour of Ireland 2026",
-    "venue": "Civil Service Cricket Club, Stormont, Belfast",
-    "result": "Ireland won by 34 runs",
-    "team": "India",
-    "opponent": "Ireland",
-    "runs": 1,
-    "balls": 5,
-    "out": true
    }
   ],
   "bowl": [
@@ -1425,6 +1436,18 @@ window.IPL_FORM = {
  },
  "Nitish Kumar Reddy": {
   "bat": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 2,
+    "balls": 4,
+    "out": true
+   },
    {
     "date": "2026-12-06",
     "format": "T20",
@@ -1693,6 +1716,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 2.1,
+    "runs": 34,
+    "wkts": 0
+   },
    {
     "date": "2026-12-06",
     "format": "T20",
@@ -2024,6 +2059,18 @@ window.IPL_FORM = {
  "Heinrich Klaasen": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "Desert Vipers won by 35 runs",
+    "team": "Gulf Giants",
+    "opponent": "Desert Vipers",
+    "runs": 5,
+    "balls": 14,
+    "out": true
+   },
+   {
     "date": "2026-12-10",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -2324,6 +2371,18 @@ window.IPL_FORM = {
  },
  "Salil Arora": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "runs": 1,
+    "balls": 3,
+    "out": true
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -2809,6 +2868,18 @@ window.IPL_FORM = {
  "Harsh Dubey": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+    "result": "Vidarbha won by 193 runs",
+    "team": "Vidarbha",
+    "opponent": "Baroda",
+    "runs": 13,
+    "balls": 10,
+    "out": false
+   },
+   {
     "date": "2026-12-04",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -3048,6 +3119,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+    "result": "Vidarbha won by 193 runs",
+    "team": "Vidarbha",
+    "opponent": "Baroda",
+    "overs": 10,
+    "runs": 42,
+    "wkts": 4
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -4396,6 +4479,18 @@ window.IPL_FORM = {
  "Bhuvneshwar Kumar": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Uttar Pradesh",
+    "opponent": "Bengal",
+    "runs": 36,
+    "balls": 28,
+    "out": false
+   },
+   {
     "date": "2026-11-24",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -4506,6 +4601,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Uttar Pradesh",
+    "opponent": "Bengal",
+    "overs": 9.5,
+    "runs": 37,
+    "wkts": 5
+   },
    {
     "date": "2026-11-24",
     "format": "T20",
@@ -4919,9 +5026,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "runs": 22,
@@ -5137,9 +5244,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "overs": 0.2,
@@ -5757,6 +5864,18 @@ window.IPL_FORM = {
  "Krunal Pandya": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+    "result": "Vidarbha won by 193 runs",
+    "team": "Baroda",
+    "opponent": "Vidarbha",
+    "runs": 11,
+    "balls": 8,
+    "out": true
+   },
+   {
     "date": "2026-12-06",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -5927,6 +6046,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+    "result": "Vidarbha won by 193 runs",
+    "team": "Baroda",
+    "opponent": "Vidarbha",
+    "overs": 10,
+    "runs": 57,
+    "wkts": 0
+   },
    {
     "date": "2026-12-06",
     "format": "T20",
@@ -6234,9 +6365,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "runs": 80,
@@ -6471,6 +6602,19 @@ window.IPL_FORM = {
  },
  "Virat Kohli": {
   "bat": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 136,
+    "balls": 96,
+    "out": true,
+    "top": true
+   },
    {
     "date": "2026-11-15",
     "format": "ODI",
@@ -7517,6 +7661,18 @@ window.IPL_FORM = {
  },
  "Jitesh Sharma": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+    "result": "Vidarbha won by 193 runs",
+    "team": "Baroda",
+    "opponent": "Vidarbha",
+    "runs": 13,
+    "balls": 12,
+    "out": true
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -9174,29 +9330,29 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 2,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "runs": 48,
     "balls": 107,
-    "out": true
+    "out": true,
+    "inn": 2
    },
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "runs": 59,
     "balls": 77,
-    "out": true
+    "out": true,
+    "inn": 1
    },
    {
     "date": "2026-11-18",
@@ -9549,16 +9705,16 @@ window.IPL_FORM = {
   "bowl": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "overs": 14,
     "runs": 36,
-    "wkts": 0
+    "wkts": 0,
+    "inn": 1
    },
    {
     "date": "2026-08-13",
@@ -9757,6 +9913,18 @@ window.IPL_FORM = {
  },
  "Angkrish Raghuvanshi": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket (3) Ground, Alur",
+    "result": "Mumbai won by 102 runs",
+    "team": "Mumbai",
+    "opponent": "Services",
+    "runs": 68,
+    "balls": 73,
+    "out": true
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -10088,6 +10256,18 @@ window.IPL_FORM = {
  },
  "Rinku Singh": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Uttar Pradesh",
+    "opponent": "Bengal",
+    "runs": 41,
+    "balls": 40,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "ODI",
@@ -10458,6 +10638,18 @@ window.IPL_FORM = {
  "Ramandeep Singh": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "runs": 0,
+    "balls": 1,
+    "out": true
+   },
+   {
     "date": "2026-12-04",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -10809,21 +11001,21 @@ window.IPL_FORM = {
     "runs": 10,
     "balls": 9,
     "out": true
-   },
-   {
-    "date": "2026-03-29",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Wankhede Stadium, Mumbai",
-    "result": "Mumbai Indians won by 6 wickets",
-    "team": "KKR",
-    "opponent": "MI",
-    "runs": 4,
-    "balls": 4,
-    "out": false
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "overs": 3,
+    "runs": 26,
+    "wkts": 1
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -11751,6 +11943,18 @@ window.IPL_FORM = {
  "Jasprit Bumrah": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 0,
+    "balls": 1,
+    "out": true
+   },
+   {
     "date": "2026-11-27",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -11814,6 +12018,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 9,
+    "runs": 49,
+    "wkts": 1
+   },
    {
     "date": "2026-11-27",
     "format": "Test",
@@ -12075,6 +12291,18 @@ window.IPL_FORM = {
  "Shardul Thakur": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket (3) Ground, Alur",
+    "result": "Mumbai won by 102 runs",
+    "team": "Mumbai",
+    "opponent": "Services",
+    "runs": 15,
+    "balls": 8,
+    "out": true
+   },
+   {
     "date": "2026-12-04",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -12173,6 +12401,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket (3) Ground, Alur",
+    "result": "Mumbai won by 102 runs",
+    "team": "Mumbai",
+    "opponent": "Services",
+    "overs": 9,
+    "runs": 34,
+    "wkts": 4
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -12705,6 +12945,18 @@ window.IPL_FORM = {
  },
  "Rohit Sharma": {
   "bat": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 116,
+    "balls": 108,
+    "out": true
+   },
    {
     "date": "2026-11-15",
     "format": "ODI",
@@ -13348,6 +13600,18 @@ window.IPL_FORM = {
  "Tilak Varma": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+    "result": "Hyderabad won by 4 runs",
+    "team": "Hyderabad (India)",
+    "opponent": "Haryana",
+    "runs": 51,
+    "balls": 70,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "ODI",
     "competition": "ACC Men's Asia Cup Rising Stars 2026",
@@ -13705,21 +13969,21 @@ window.IPL_FORM = {
     "runs": 3,
     "balls": 7,
     "out": true
-   },
-   {
-    "date": "2026-05-20",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Eden Gardens, Kolkata",
-    "result": "Kolkata Knight Riders won by 4 wickets",
-    "team": "MI",
-    "opponent": "KKR",
-    "runs": 20,
-    "balls": 32,
-    "out": true
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+    "result": "Hyderabad won by 4 runs",
+    "team": "Hyderabad (India)",
+    "opponent": "Haryana",
+    "overs": 2,
+    "runs": 15,
+    "wkts": 0
+   },
    {
     "date": "2026-11-24",
     "format": "ODI",
@@ -13761,6 +14025,18 @@ window.IPL_FORM = {
  },
  "Naman Dhir": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "runs": 10,
+    "balls": 14,
+    "out": true
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -14110,21 +14386,21 @@ window.IPL_FORM = {
     "runs": 45,
     "balls": 32,
     "out": true
-   },
-   {
-    "date": "2026-04-16",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Wankhede Stadium, Mumbai",
-    "result": "Punjab Kings won by 7 wickets",
-    "team": "MI",
-    "opponent": "PBKS",
-    "runs": 50,
-    "balls": 31,
-    "out": true
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "overs": 10,
+    "runs": 46,
+    "wkts": 1
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -15133,6 +15409,18 @@ window.IPL_FORM = {
  "Kartik Tyagi": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Uttar Pradesh",
+    "opponent": "Bengal",
+    "runs": 2,
+    "balls": 2,
+    "out": true
+   },
+   {
     "date": "2026-10-18",
     "format": "TEST",
     "competition": "Ranji Trophy Elite 2026-27",
@@ -15209,6 +15497,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Uttar Pradesh",
+    "opponent": "Bengal",
+    "overs": 8,
+    "runs": 49,
+    "wkts": 2
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -15909,6 +16209,18 @@ window.IPL_FORM = {
  "Anukul Roy": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "KSCA Cricket (2) Ground, Alur",
+    "result": "Saurashtra won by 5 wkts",
+    "team": "Jharkhand",
+    "opponent": "Saurashtra",
+    "runs": 47,
+    "balls": 40,
+    "out": true
+   },
+   {
     "date": "2026-11-24",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -16170,6 +16482,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "KSCA Cricket (2) Ground, Alur",
+    "result": "Saurashtra won by 5 wkts",
+    "team": "Jharkhand",
+    "opponent": "Saurashtra",
+    "overs": 9,
+    "runs": 68,
+    "wkts": 0
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -17504,6 +17828,18 @@ window.IPL_FORM = {
  "Sarfaraz Khan": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket (3) Ground, Alur",
+    "result": "Mumbai won by 102 runs",
+    "team": "Mumbai",
+    "opponent": "Services",
+    "runs": 16,
+    "balls": 8,
+    "out": true
+   },
+   {
     "date": "2026-12-04",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -17770,6 +18106,18 @@ window.IPL_FORM = {
  },
  "Kartik Sharma": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "ADSA Railways Cricket Ground, Ahmedabad",
+    "result": "Rajasthan won by 66 runs",
+    "team": "Rajasthan",
+    "opponent": "Chandigarh",
+    "runs": 26,
+    "balls": 35,
+    "out": true
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -18129,18 +18477,6 @@ window.IPL_FORM = {
     "runs": 54,
     "balls": 40,
     "out": false
-   },
-   {
-    "date": "2026-04-26",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "MA Chidambaram Stadium, Chennai",
-    "result": "Gujarat Titans won by 8 wickets",
-    "team": "CSK",
-    "opponent": "GT",
-    "runs": 15,
-    "balls": 9,
-    "out": true
    }
   ],
   "bowl": [
@@ -18208,6 +18544,18 @@ window.IPL_FORM = {
  },
  "Shivam Dube": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket (3) Ground, Alur",
+    "result": "Mumbai won by 102 runs",
+    "team": "Mumbai",
+    "opponent": "Services",
+    "runs": 38,
+    "balls": 26,
+    "out": true
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -18557,21 +18905,21 @@ window.IPL_FORM = {
     "runs": 13,
     "balls": 12,
     "out": false
-   },
-   {
-    "date": "2026-04-11",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "MA Chidambaram Stadium, Chennai",
-    "result": "Chennai Super Kings won by 23 runs",
-    "team": "CSK",
-    "opponent": "DC",
-    "runs": 20,
-    "balls": 10,
-    "out": false
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket (3) Ground, Alur",
+    "result": "Mumbai won by 102 runs",
+    "team": "Mumbai",
+    "opponent": "Services",
+    "overs": 8,
+    "runs": 35,
+    "wkts": 1
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -19479,9 +19827,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "overs": 4,
@@ -19760,16 +20108,16 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "runs": 0,
     "balls": 1,
-    "out": false
+    "out": false,
+    "inn": 1
    },
    {
     "date": "2026-11-27",
@@ -19892,16 +20240,16 @@ window.IPL_FORM = {
   "bowl": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "overs": 12,
     "runs": 58,
-    "wkts": 1
+    "wkts": 1,
+    "inn": 1
    },
    {
     "date": "2026-11-27",
@@ -20073,6 +20421,18 @@ window.IPL_FORM = {
  },
  "Anshul Kamboj": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+    "result": "Hyderabad won by 4 runs",
+    "team": "Haryana",
+    "opponent": "Hyderabad (India)",
+    "runs": 3,
+    "balls": 5,
+    "out": true
+   },
    {
     "date": "2026-11-27",
     "format": "Test",
@@ -20252,6 +20612,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+    "result": "Hyderabad won by 4 runs",
+    "team": "Haryana",
+    "opponent": "Hyderabad (India)",
+    "overs": 10,
+    "runs": 58,
+    "wkts": 5
+   },
    {
     "date": "2026-11-27",
     "format": "Test",
@@ -22036,6 +22408,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket Ground, Alur",
+    "result": "Gujarat won by 124 runs",
+    "team": "Gujarat",
+    "opponent": "Jammu & Kashmir",
+    "overs": 10,
+    "runs": 61,
+    "wkts": 3
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -22305,6 +22689,18 @@ window.IPL_FORM = {
  "Ravindra Jadeja": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 25,
+    "balls": 28,
+    "out": true
+   },
+   {
     "date": "2026-10-26",
     "format": "TEST",
     "competition": "Ranji Trophy Elite 2026-27",
@@ -22506,6 +22902,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 6,
+    "runs": 37,
+    "wkts": 0
+   },
    {
     "date": "2026-10-26",
     "format": "TEST",
@@ -22770,6 +23178,19 @@ window.IPL_FORM = {
  },
  "Yashasvi Jaiswal": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket (3) Ground, Alur",
+    "result": "Mumbai won by 102 runs",
+    "team": "Mumbai",
+    "opponent": "Services",
+    "runs": 93,
+    "balls": 92,
+    "out": true,
+    "top": true
+   },
    {
     "date": "2026-11-27",
     "format": "Test",
@@ -23139,6 +23560,18 @@ window.IPL_FORM = {
  "Vaibhav Sooryavanshi": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Sanosara Cricket Ground A, Rajkot",
+    "result": "Tamil Nadu won by 4 runs",
+    "team": "Bihar",
+    "opponent": "Tamil Nadu",
+    "runs": 102,
+    "balls": 42,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "ODI",
     "competition": "ACC Men's Asia Cup Rising Stars 2026",
@@ -23503,21 +23936,21 @@ window.IPL_FORM = {
     "balls": 37,
     "out": true,
     "top": true
-   },
-   {
-    "date": "2026-04-22",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
-    "result": "Rajasthan Royals won by 40 runs",
-    "team": "RR",
-    "opponent": "LSG",
-    "runs": 8,
-    "balls": 11,
-    "out": true
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Sanosara Cricket Ground A, Rajkot",
+    "result": "Tamil Nadu won by 4 runs",
+    "team": "Bihar",
+    "opponent": "Tamil Nadu",
+    "overs": 4,
+    "runs": 34,
+    "wkts": 0
+   },
    {
     "date": "2026-09-06",
     "format": "TEST",
@@ -24120,6 +24553,18 @@ window.IPL_FORM = {
   "bat": [],
   "bowl": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "ADSA Railways Cricket Ground, Ahmedabad",
+    "result": "Rajasthan won by 66 runs",
+    "team": "Rajasthan",
+    "opponent": "Chandigarh",
+    "overs": 8,
+    "runs": 50,
+    "wkts": 3
+   },
+   {
     "date": "2026-04-14",
     "format": "T20",
     "competition": "Indian Premier League 2026",
@@ -24183,6 +24628,19 @@ window.IPL_FORM = {
  },
  "Sai Sudharsan": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Sanosara Cricket Ground A, Rajkot",
+    "result": "Tamil Nadu won by 4 runs",
+    "team": "Tamil Nadu",
+    "opponent": "Bihar",
+    "runs": 231,
+    "balls": 153,
+    "out": true,
+    "top": true
+   },
    {
     "date": "2026-10-11",
     "format": "TEST",
@@ -24491,6 +24949,18 @@ window.IPL_FORM = {
  },
  "Shubman Gill": {
   "bat": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 2,
+    "balls": 7,
+    "out": true
+   },
    {
     "date": "2026-11-27",
     "format": "Test",
@@ -24856,20 +25326,6 @@ window.IPL_FORM = {
     "runs": 14,
     "balls": 13,
     "out": true
-   },
-   {
-    "date": "2026-04-17",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Narendra Modi Stadium, Ahmedabad",
-    "result": "Gujarat Titans won by 5 wickets",
-    "team": "GT",
-    "opponent": "KKR",
-    "runs": 86,
-    "balls": 50,
-    "out": true,
-    "top": true,
-    "potm": true
    }
   ],
   "bowl": [
@@ -25262,16 +25718,16 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "runs": 79,
     "balls": 154,
-    "out": true
+    "out": true,
+    "inn": 1
    },
    {
     "date": "2026-11-27",
@@ -25531,29 +25987,29 @@ window.IPL_FORM = {
   "bowl": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 2,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "overs": 37,
     "runs": 62,
-    "wkts": 0
+    "wkts": 0,
+    "inn": 2
    },
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "overs": 12,
     "runs": 36,
-    "wkts": 0
+    "wkts": 0,
+    "inn": 1
    },
    {
     "date": "2026-11-27",
@@ -26370,6 +26826,18 @@ window.IPL_FORM = {
  "Rahul Tewatia": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+    "result": "Hyderabad won by 4 runs",
+    "team": "Haryana",
+    "opponent": "Hyderabad (India)",
+    "runs": 27,
+    "balls": 21,
+    "out": false
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -26727,9 +27195,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "runs": 6,
@@ -26923,9 +27391,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "overs": 4,
@@ -27289,6 +27757,18 @@ window.IPL_FORM = {
  "Arshdeep Singh": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 0,
+    "balls": 6,
+    "out": true
+   },
+   {
     "date": "2026-11-15",
     "format": "ODI",
     "competition": "India tour of New Zealand 2026/27",
@@ -27513,6 +27993,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 7,
+    "runs": 65,
+    "wkts": 0
+   },
    {
     "date": "2026-11-15",
     "format": "ODI",
@@ -27866,18 +28358,6 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 29,
     "wkts": 0
-   },
-   {
-    "date": "2026-05-11",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
-    "result": "Delhi Capitals won by 3 wickets",
-    "team": "PBKS",
-    "opponent": "DC",
-    "overs": 4,
-    "runs": 21,
-    "wkts": 2
    }
   ]
  },
@@ -29092,6 +29572,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+    "result": "Hyderabad won by 4 runs",
+    "team": "Haryana",
+    "opponent": "Hyderabad (India)",
+    "overs": 10,
+    "runs": 76,
+    "wkts": 2
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -29323,6 +29815,18 @@ window.IPL_FORM = {
  },
  "Priyansh Arya": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "runs": 15,
+    "balls": 22,
+    "out": true
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -29660,6 +30164,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "overs": 2,
+    "runs": 10,
+    "wkts": 0
+   },
+   {
     "date": "2026-11-14",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -29714,6 +30230,18 @@ window.IPL_FORM = {
  },
  "Prabhsimran Singh": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "runs": 9,
+    "balls": 12,
+    "out": true
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -31036,6 +31564,18 @@ window.IPL_FORM = {
  "Nehal Wadhera": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Himachal Pradesh",
+    "opponent": "Punjab",
+    "runs": 71,
+    "balls": 60,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -31286,6 +31826,30 @@ window.IPL_FORM = {
  "Shashank Singh": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Usha Martin Ground, Ranchi",
+    "result": "Puducherry won by 98 runs",
+    "team": "Puducherry",
+    "opponent": "Odisha",
+    "runs": 66,
+    "balls": 38,
+    "out": false
+   },
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Bengal",
+    "opponent": "Uttar Pradesh",
+    "runs": 13,
+    "balls": 23,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -31480,6 +32044,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Usha Martin Ground, Ranchi",
+    "result": "Puducherry won by 98 runs",
+    "team": "Puducherry",
+    "opponent": "Odisha",
+    "overs": 6,
+    "runs": 24,
+    "wkts": 2
+   },
    {
     "date": "2026-11-22",
     "format": "T20",
@@ -33068,6 +33644,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "JSCA Oval Ground, Ranchi",
+    "result": "Karnataka won by 6 wickets (with 40 balls remaining)",
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "overs": 10,
+    "runs": 67,
+    "wkts": 2
+   },
+   {
     "date": "2026-11-27",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -33425,18 +34013,6 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 52,
     "wkts": 2
-   },
-   {
-    "date": "2026-04-04",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Narendra Modi Stadium, Ahmedabad",
-    "result": "Rajasthan Royals won by 6 runs",
-    "team": "GT",
-    "opponent": "RR",
-    "overs": 4,
-    "runs": 43,
-    "wkts": 1
    }
   ]
  },
@@ -33823,6 +34399,18 @@ window.IPL_FORM = {
  },
  "Rishabh Pant": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "runs": 4,
+    "balls": 6,
+    "out": true
+   },
    {
     "date": "2026-11-27",
     "format": "Test",
@@ -34537,6 +35125,18 @@ window.IPL_FORM = {
  "Ayush Badoni": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "runs": 64,
+    "balls": 93,
+    "out": true
+   },
+   {
     "date": "2026-12-04",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -34867,6 +35467,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "overs": 7,
+    "runs": 31,
+    "wkts": 0
+   },
+   {
     "date": "2026-12-04",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -35050,9 +35662,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "runs": 17,
@@ -35409,6 +36021,18 @@ window.IPL_FORM = {
  },
  "Abdul Samad": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket Ground, Alur",
+    "result": "Gujarat won by 124 runs",
+    "team": "Jammu & Kashmir",
+    "opponent": "Gujarat",
+    "runs": 7,
+    "balls": 11,
+    "out": true
+   },
    {
     "date": "2026-12-06",
     "format": "TEST",
@@ -35769,6 +36393,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket Ground, Alur",
+    "result": "Gujarat won by 124 runs",
+    "team": "Jammu & Kashmir",
+    "opponent": "Gujarat",
+    "overs": 3,
+    "runs": 22,
+    "wkts": 1
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -35860,6 +36496,18 @@ window.IPL_FORM = {
  },
  "Mukul Choudhary": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "ADSA Railways Cricket Ground, Ahmedabad",
+    "result": "Rajasthan won by 66 runs",
+    "team": "Rajasthan",
+    "opponent": "Chandigarh",
+    "runs": 39,
+    "balls": 30,
+    "out": false
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -36060,6 +36708,18 @@ window.IPL_FORM = {
  "Shahbaz Ahmed": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Bengal",
+    "opponent": "Uttar Pradesh",
+    "runs": 4,
+    "balls": 9,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "ODI",
     "competition": "ACC Men's Asia Cup Rising Stars 2026",
@@ -36226,6 +36886,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Bengal",
+    "opponent": "Uttar Pradesh",
+    "overs": 10,
+    "runs": 47,
+    "wkts": 2
+   },
    {
     "date": "2026-11-26",
     "format": "ODI",
@@ -37390,6 +38062,18 @@ window.IPL_FORM = {
  "Mukesh Kumar": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Bengal",
+    "opponent": "Uttar Pradesh",
+    "runs": 2,
+    "balls": 5,
+    "out": false
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -37480,6 +38164,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Bengal",
+    "opponent": "Uttar Pradesh",
+    "overs": 9,
+    "runs": 44,
+    "wkts": 2
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -38004,6 +38700,18 @@ window.IPL_FORM = {
  "Axar Patel": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket Ground, Alur",
+    "result": "Gujarat won by 124 runs",
+    "team": "Gujarat",
+    "opponent": "Jammu & Kashmir",
+    "runs": 65,
+    "balls": 51,
+    "out": true
+   },
+   {
     "date": "2026-11-27",
     "format": "FC",
     "competition": "Plunket Shield 2026/27",
@@ -38356,21 +39064,21 @@ window.IPL_FORM = {
     "runs": 2,
     "balls": 6,
     "out": true
-   },
-   {
-    "date": "2026-04-27",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Arun Jaitley Stadium, Delhi",
-    "result": "Royal Challengers Bengaluru won by 9 wickets",
-    "team": "DC",
-    "opponent": "RCB",
-    "runs": 0,
-    "balls": 3,
-    "out": true
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket Ground, Alur",
+    "result": "Gujarat won by 124 runs",
+    "team": "Gujarat",
+    "opponent": "Jammu & Kashmir",
+    "overs": 6,
+    "runs": 24,
+    "wkts": 0
+   },
    {
     "date": "2026-12-07",
     "format": "FC",
@@ -38723,18 +39431,6 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 38,
     "wkts": 1
-   },
-   {
-    "date": "2026-05-17",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Arun Jaitley Stadium, Delhi",
-    "result": "Delhi Capitals won by 5 wickets",
-    "team": "DC",
-    "opponent": "RR",
-    "overs": 4,
-    "runs": 31,
-    "wkts": 0
    }
   ]
  },
@@ -38879,6 +39575,18 @@ window.IPL_FORM = {
  "Kuldeep Yadav": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 1,
+    "balls": 1,
+    "out": false
+   },
+   {
     "date": "2026-11-24",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -39003,6 +39711,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 10,
+    "runs": 79,
+    "wkts": 0
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -39314,6 +40034,18 @@ window.IPL_FORM = {
  "Vipraj Nigam": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Uttar Pradesh",
+    "opponent": "Bengal",
+    "runs": 34,
+    "balls": 37,
+    "out": true
+   },
+   {
     "date": "2026-11-22",
     "format": "ODI",
     "competition": "Asia Cup Rising Stars 2026",
@@ -39363,6 +40095,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Uttar Pradesh",
+    "opponent": "Bengal",
+    "overs": 10,
+    "runs": 51,
+    "wkts": 1
+   },
    {
     "date": "2026-11-22",
     "format": "ODI",
@@ -39439,6 +40183,18 @@ window.IPL_FORM = {
  },
  "KL Rahul": {
   "bat": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 14,
+    "balls": 16,
+    "out": true
+   },
    {
     "date": "2026-11-27",
     "format": "Test",
@@ -39805,24 +40561,24 @@ window.IPL_FORM = {
     "runs": 1,
     "balls": 3,
     "out": true
-   },
-   {
-    "date": "2026-04-01",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
-    "result": "Delhi Capitals won by 6 wickets",
-    "team": "DC",
-    "opponent": "LSG",
-    "runs": 0,
-    "balls": 1,
-    "out": true
    }
   ],
   "bowl": []
  },
  "Pathum Nissanka": {
   "bat": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "runs": 9,
+    "balls": 14,
+    "out": true
+   },
    {
     "date": "2026-09-27",
     "format": "ODI",
@@ -40393,6 +41149,18 @@ window.IPL_FORM = {
  },
  "Sameer Rizvi": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Uttar Pradesh",
+    "opponent": "Bengal",
+    "runs": 6,
+    "balls": 12,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -41015,6 +41783,18 @@ window.IPL_FORM = {
  "Prince Yadav": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "runs": 1,
+    "balls": 3,
+    "out": false
+   },
+   {
     "date": "2026-12-02",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -41208,6 +41988,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "overs": 9,
+    "runs": 66,
+    "wkts": 3
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -41556,23 +42348,23 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 25,
     "wkts": 2
-   },
-   {
-    "date": "2026-04-15",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "M Chinnaswamy Stadium, Bengaluru",
-    "result": "Royal Challengers Bengaluru won by 5 wickets",
-    "team": "LSG",
-    "opponent": "RCB",
-    "overs": 3,
-    "runs": 32,
-    "wkts": 3
    }
   ]
  },
  "Shivang Kumar": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Sanosara Cricket Ground B",
+    "result": "Andhra won by 4 wickets (with 3 balls remaining)",
+    "team": "Madhya Pradesh",
+    "opponent": "Andhra",
+    "runs": 42,
+    "balls": 42,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -41795,6 +42587,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Sanosara Cricket Ground B",
+    "result": "Andhra won by 4 wickets (with 3 balls remaining)",
+    "team": "Madhya Pradesh",
+    "opponent": "Andhra",
+    "overs": 3,
+    "runs": 20,
+    "wkts": 0
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -42138,6 +42942,18 @@ window.IPL_FORM = {
  "Prashant Veer": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Uttar Pradesh",
+    "opponent": "Bengal",
+    "runs": 15,
+    "balls": 30,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -42296,6 +43112,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Uttar Pradesh",
+    "opponent": "Bengal",
+    "overs": 7,
+    "runs": 42,
+    "wkts": 0
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -42551,9 +43379,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "runs": 7,
@@ -43574,6 +44402,19 @@ window.IPL_FORM = {
  "David Miller": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "Desert Vipers won by 35 runs",
+    "team": "Gulf Giants",
+    "opponent": "Desert Vipers",
+    "runs": 64,
+    "balls": 45,
+    "out": true,
+    "top": true
+   },
+   {
     "date": "2026-12-10",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -43681,32 +44522,6 @@ window.IPL_FORM = {
     "runs": 5,
     "balls": 7,
     "out": true
-   },
-   {
-    "date": "2026-11-09",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Pokhara Avengers won by 63 runs",
-    "team": "Karnali Yaks",
-    "opponent": "Pokhara Avengers",
-    "runs": 7,
-    "balls": 9,
-    "out": true
-   },
-   {
-    "date": "2026-11-06",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Sudur Paschim Royals won by 39 runs",
-    "team": "Karnali Yaks",
-    "opponent": "Sudur Paschim Royals",
-    "runs": 93,
-    "balls": 55,
-    "out": false,
-    "top": true,
-    "potm": true
    },
    {
     "date": "2026-09-27",
@@ -43860,6 +44675,18 @@ window.IPL_FORM = {
  "Deepak Chahar": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "ADSA Railways Cricket Ground, Ahmedabad",
+    "result": "Rajasthan won by 66 runs",
+    "team": "Rajasthan",
+    "opponent": "Chandigarh",
+    "runs": 10,
+    "balls": 16,
+    "out": true
+   },
+   {
     "date": "2026-12-02",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -43957,6 +44784,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "ADSA Railways Cricket Ground, Ahmedabad",
+    "result": "Rajasthan won by 66 runs",
+    "team": "Rajasthan",
+    "opponent": "Chandigarh",
+    "overs": 4,
+    "runs": 20,
+    "wkts": 2
+   },
    {
     "date": "2026-12-02",
     "format": "T20",
@@ -44154,6 +44993,19 @@ window.IPL_FORM = {
  },
  "Shimron Hetmyer": {
   "bat": [
+   {
+    "date": "2026-12-13",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "Desert Vipers won by 35 runs",
+    "team": "Desert Vipers",
+    "opponent": "Gulf Giants",
+    "runs": 55,
+    "balls": 33,
+    "out": true,
+    "top": true
+   },
    {
     "date": "2026-12-12",
     "format": "T20",
@@ -44508,18 +45360,6 @@ window.IPL_FORM = {
     "runs": 6,
     "balls": 7,
     "out": false
-   },
-   {
-    "date": "2026-04-04",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Narendra Modi Stadium, Ahmedabad",
-    "result": "Rajasthan Royals won by 6 runs",
-    "team": "RR",
-    "opponent": "GT",
-    "runs": 18,
-    "balls": 8,
-    "out": true
    }
   ],
   "bowl": []
@@ -44753,6 +45593,18 @@ window.IPL_FORM = {
  "Kumar Kushagra": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "KSCA Cricket (2) Ground, Alur",
+    "result": "Saurashtra won by 5 wkts",
+    "team": "Jharkhand",
+    "opponent": "Saurashtra",
+    "runs": 31,
+    "balls": 38,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "ODI",
     "competition": "ACC Men's Asia Cup Rising Stars 2026",
@@ -44883,6 +45735,18 @@ window.IPL_FORM = {
  },
  "Tushar Deshpande": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket (3) Ground, Alur",
+    "result": "Mumbai won by 102 runs",
+    "team": "Mumbai",
+    "opponent": "Services",
+    "runs": 17,
+    "balls": 6,
+    "out": true
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -45060,6 +45924,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket (3) Ground, Alur",
+    "result": "Mumbai won by 102 runs",
+    "team": "Mumbai",
+    "opponent": "Services",
+    "overs": 7,
+    "runs": 50,
+    "wkts": 0
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -45387,6 +46263,18 @@ window.IPL_FORM = {
  "Liam Livingstone": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "Desert Vipers won by 35 runs",
+    "team": "Gulf Giants",
+    "opponent": "Desert Vipers",
+    "runs": 13,
+    "balls": 20,
+    "out": true
+   },
+   {
     "date": "2026-12-10",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -45583,6 +46471,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-13",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "Desert Vipers won by 35 runs",
+    "team": "Gulf Giants",
+    "opponent": "Desert Vipers",
+    "overs": 2,
+    "runs": 15,
+    "wkts": 1
+   },
+   {
     "date": "2026-12-10",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -45695,6 +46595,18 @@ window.IPL_FORM = {
  "Digvesh Rathi": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "runs": 13,
+    "balls": 7,
+    "out": true
+   },
+   {
     "date": "2026-11-30",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -45768,6 +46680,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "overs": 10,
+    "runs": 43,
+    "wkts": 2
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -46175,6 +47099,18 @@ window.IPL_FORM = {
  "Avesh Khan": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Sanosara Cricket Ground B",
+    "result": "Andhra won by 4 wickets (with 3 balls remaining)",
+    "team": "Madhya Pradesh",
+    "opponent": "Andhra",
+    "runs": 0,
+    "balls": 3,
+    "out": false
+   },
+   {
     "date": "2026-11-24",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -46287,6 +47223,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Sanosara Cricket Ground B",
+    "result": "Andhra won by 4 wickets (with 3 balls remaining)",
+    "team": "Madhya Pradesh",
+    "opponent": "Andhra",
+    "overs": 8,
+    "runs": 46,
+    "wkts": 0
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -46527,9 +47475,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "runs": 0,
@@ -46844,6 +47792,18 @@ window.IPL_FORM = {
  "Navdeep Saini": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "runs": 6,
+    "balls": 10,
+    "out": true
+   },
+   {
     "date": "2026-11-02",
     "format": "TEST",
     "competition": "Ranji Trophy Elite 2026-27",
@@ -46884,6 +47844,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "overs": 6,
+    "runs": 34,
+    "wkts": 0
+   },
    {
     "date": "2026-11-02",
     "format": "TEST",
@@ -47514,6 +48486,18 @@ window.IPL_FORM = {
  "Auqib Nabi": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket Ground, Alur",
+    "result": "Gujarat won by 124 runs",
+    "team": "Jammu & Kashmir",
+    "opponent": "Gujarat",
+    "runs": 24,
+    "balls": 30,
+    "out": true
+   },
+   {
     "date": "2026-11-15",
     "format": "ODI",
     "competition": "India tour of New Zealand 2026/27",
@@ -47602,6 +48586,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket Ground, Alur",
+    "result": "Gujarat won by 124 runs",
+    "team": "Jammu & Kashmir",
+    "opponent": "Gujarat",
+    "overs": 10,
+    "runs": 75,
+    "wkts": 0
+   },
    {
     "date": "2026-11-15",
     "format": "ODI",
@@ -47752,6 +48748,18 @@ window.IPL_FORM = {
  },
  "Ashutosh Sharma": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket Ground, Alur",
+    "result": "Gujarat won by 124 runs",
+    "team": "Gujarat",
+    "opponent": "Jammu & Kashmir",
+    "runs": 37,
+    "balls": 20,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -48040,6 +49048,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "Desert Vipers won by 35 runs",
+    "team": "Gulf Giants",
+    "opponent": "Desert Vipers",
+    "overs": 3,
+    "runs": 18,
+    "wkts": 0
+   },
    {
     "date": "2026-12-05",
     "format": "T20",
@@ -48421,6 +49441,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Sanosara Cricket Ground A, Rajkot",
+    "result": "Tamil Nadu won by 4 runs",
+    "team": "Tamil Nadu",
+    "opponent": "Bihar",
+    "overs": 10,
+    "runs": 83,
+    "wkts": 1
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -49599,6 +50631,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Sanosara Cricket Ground A, Rajkot",
+    "result": "Tamil Nadu won by 4 runs",
+    "team": "Bihar",
+    "opponent": "Tamil Nadu",
+    "overs": 10,
+    "runs": 76,
+    "wkts": 2
+   },
+   {
     "date": "2026-05-27",
     "format": "T20",
     "competition": "Indian Premier League 2026",
@@ -50477,6 +51521,18 @@ window.IPL_FORM = {
  "Karun Nair": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "JSCA Oval Ground, Ranchi",
+    "result": "Karnataka won by 6 wickets (with 40 balls remaining)",
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "runs": 0,
+    "balls": 2,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -50723,6 +51779,18 @@ window.IPL_FORM = {
  "Mukesh Choudhary": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+    "result": "Chhattisgarh won by 8 runs",
+    "team": "Maharashtra",
+    "opponent": "Chhattisgarh",
+    "runs": 8,
+    "balls": 5,
+    "out": true
+   },
+   {
     "date": "2026-11-18",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -50838,6 +51906,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+    "result": "Chhattisgarh won by 8 runs",
+    "team": "Maharashtra",
+    "opponent": "Chhattisgarh",
+    "overs": 10,
+    "runs": 79,
+    "wkts": 2
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -51237,6 +52317,18 @@ window.IPL_FORM = {
  },
  "Himmat Singh": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+    "result": "Goa won by 24 runs",
+    "team": "Delhi",
+    "opponent": "Goa",
+    "runs": 10,
+    "balls": 17,
+    "out": true
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -51779,6 +52871,18 @@ window.IPL_FORM = {
  "Ashwani Kumar": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "runs": 0,
+    "balls": 2,
+    "out": true
+   },
+   {
     "date": "2026-04-23",
     "format": "T20",
     "competition": "Indian Premier League 2026",
@@ -51792,6 +52896,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "overs": 8,
+    "runs": 66,
+    "wkts": 4
+   },
    {
     "date": "2026-04-29",
     "format": "T20",
@@ -51907,6 +53023,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "overs": 10,
+    "runs": 74,
+    "wkts": 2
+   },
    {
     "date": "2026-11-09",
     "format": "Test",
@@ -53413,6 +54541,18 @@ window.IPL_FORM = {
  "Manav Suthar": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "ADSA Railways Cricket Ground, Ahmedabad",
+    "result": "Rajasthan won by 66 runs",
+    "team": "Rajasthan",
+    "opponent": "Chandigarh",
+    "runs": 19,
+    "balls": 18,
+    "out": false
+   },
+   {
     "date": "2026-12-04",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -53579,6 +54719,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "ADSA Railways Cricket Ground, Ahmedabad",
+    "result": "Rajasthan won by 66 runs",
+    "team": "Rajasthan",
+    "opponent": "Chandigarh",
+    "overs": 10,
+    "runs": 50,
+    "wkts": 1
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -53873,29 +55025,29 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 2,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "runs": 16,
     "balls": 151,
-    "out": false
+    "out": false,
+    "inn": 2
    },
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "runs": 51,
     "balls": 79,
-    "out": true
+    "out": true,
+    "inn": 1
    },
    {
     "date": "2026-10-27",
@@ -54079,16 +55231,16 @@ window.IPL_FORM = {
   "bowl": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "overs": 32,
     "runs": 109,
-    "wkts": 2
+    "wkts": 2,
+    "inn": 1
    },
    {
     "date": "2026-10-27",
@@ -54319,6 +55471,18 @@ window.IPL_FORM = {
  },
  "Urvil Patel": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket Ground, Alur",
+    "result": "Gujarat won by 124 runs",
+    "team": "Gujarat",
+    "opponent": "Jammu & Kashmir",
+    "runs": 53,
+    "balls": 36,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -54678,6 +55842,18 @@ window.IPL_FORM = {
  "Sahil Parakh": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+    "result": "Chhattisgarh won by 8 runs",
+    "team": "Maharashtra",
+    "opponent": "Chhattisgarh",
+    "runs": 20,
+    "balls": 16,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -54958,16 +56134,16 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "runs": 10,
     "balls": 7,
-    "out": true
+    "out": true,
+    "inn": 1
    },
    {
     "date": "2026-11-27",
@@ -55100,29 +56276,29 @@ window.IPL_FORM = {
   "bowl": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 2,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "overs": 22,
     "runs": 64,
-    "wkts": 1
+    "wkts": 1,
+    "inn": 2
    },
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "overs": 21,
     "runs": 74,
-    "wkts": 2
+    "wkts": 2,
+    "inn": 1
    },
    {
     "date": "2026-11-27",
@@ -55401,6 +56577,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "overs": 8,
+    "runs": 61,
+    "wkts": 2
+   },
    {
     "date": "2026-12-06",
     "format": "T20",
@@ -56034,6 +57222,18 @@ window.IPL_FORM = {
  "Harpreet Brar": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "runs": 4,
+    "balls": 9,
+    "out": false
+   },
+   {
     "date": "2026-11-30",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -56146,6 +57346,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Gujarat College Ground, Ahmedabad",
+    "result": "Himachal won by 58 runs",
+    "team": "Punjab",
+    "opponent": "Himachal Pradesh",
+    "overs": 7,
+    "runs": 46,
+    "wkts": 1
+   },
    {
     "date": "2026-11-30",
     "format": "T20",
@@ -57110,16 +58322,16 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "runs": 17,
     "balls": 21,
-    "out": true
+    "out": true,
+    "inn": 1
    },
    {
     "date": "2026-10-27",
@@ -57278,16 +58490,16 @@ window.IPL_FORM = {
   "bowl": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "overs": 34,
     "runs": 80,
-    "wkts": 2
+    "wkts": 2,
+    "inn": 1
    },
    {
     "date": "2026-10-27",
@@ -57940,6 +59152,18 @@ window.IPL_FORM = {
  "Nishant Sindhu": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+    "result": "Hyderabad won by 4 runs",
+    "team": "Haryana",
+    "opponent": "Hyderabad (India)",
+    "runs": 38,
+    "balls": 51,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -58376,29 +59600,29 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 2,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "runs": 11,
     "balls": 53,
-    "out": true
+    "out": true,
+    "inn": 2
    },
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "Australia",
     "opponent": "New Zealand",
     "runs": 14,
     "balls": 20,
-    "out": true
+    "out": true,
+    "inn": 1
    },
    {
     "date": "2026-11-23",
@@ -58807,6 +60031,19 @@ window.IPL_FORM = {
  "Arshin Kulkarni": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+    "result": "Chhattisgarh won by 8 runs",
+    "team": "Maharashtra",
+    "opponent": "Chhattisgarh",
+    "runs": 158,
+    "balls": 133,
+    "out": true,
+    "top": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -58921,6 +60158,18 @@ window.IPL_FORM = {
  },
  "Dasun Shanaka": {
   "bat": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "runs": 26,
+    "balls": 13,
+    "out": false
+   },
    {
     "date": "2026-11-19",
     "format": "TEST",
@@ -59190,6 +60439,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "overs": 2,
+    "runs": 7,
+    "wkts": 0
+   },
    {
     "date": "2026-11-19",
     "format": "TEST",
@@ -59804,6 +61065,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+    "result": "Vidarbha won by 193 runs",
+    "team": "Vidarbha",
+    "opponent": "Baroda",
+    "overs": 7,
+    "runs": 46,
+    "wkts": 1
+   },
    {
     "date": "2026-12-04",
     "format": "T20",
@@ -61397,6 +62670,18 @@ window.IPL_FORM = {
  "Ravi Singh": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Niranjan Shah Stadium C, Rajkot",
+    "result": "Railways won by 8 wickets (with 3 balls remaining)",
+    "team": "Railways",
+    "opponent": "Uttarakhand",
+    "runs": 38,
+    "balls": 31,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -62076,6 +63361,18 @@ window.IPL_FORM = {
  "Sushant Mishra": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "KSCA Cricket (2) Ground, Alur",
+    "result": "Saurashtra won by 5 wkts",
+    "team": "Jharkhand",
+    "opponent": "Saurashtra",
+    "runs": 0,
+    "balls": 1,
+    "out": false
+   },
+   {
     "date": "2026-11-24",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -62151,6 +63448,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "KSCA Cricket (2) Ground, Alur",
+    "result": "Saurashtra won by 5 wkts",
+    "team": "Jharkhand",
+    "opponent": "Saurashtra",
+    "overs": 9,
+    "runs": 54,
+    "wkts": 1
+   },
    {
     "date": "2026-11-24",
     "format": "T20",
@@ -63082,9 +64391,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "runs": 1,
@@ -63132,9 +64441,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "overs": 3,
@@ -65305,6 +66614,18 @@ window.IPL_FORM = {
  "Gurnoor Singh Brar": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 11,
+    "balls": 6,
+    "out": true
+   },
+   {
     "date": "2026-11-27",
     "format": "Test",
     "competition": "India tour of New Zealand 2026/27",
@@ -65431,6 +66752,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 8,
+    "runs": 80,
+    "wkts": 2
+   },
    {
     "date": "2026-11-27",
     "format": "Test",
@@ -66852,6 +68185,18 @@ window.IPL_FORM = {
  "Rishad Hossain": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "T20I",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "SuperSport Park, Centurion",
+    "result": "no result",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "runs": 0,
+    "balls": 0,
+    "out": false
+   },
+   {
     "date": "2026-10-17",
     "format": "ODI",
     "competition": "UAE ODI Tri-Series 2026/27",
@@ -67158,6 +68503,18 @@ window.IPL_FORM = {
  "Saif Hassan": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "T20I",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "SuperSport Park, Centurion",
+    "result": "no result",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "runs": 2,
+    "balls": 3,
+    "out": true
+   },
+   {
     "date": "2026-12-10",
     "format": "T20I",
     "competition": "Bangladesh tour of South Africa 2026/27",
@@ -67217,18 +68574,6 @@ window.IPL_FORM = {
     "balls": 116,
     "out": false,
     "top": true
-   },
-   {
-    "date": "2026-11-05",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Lumbini Lions won by 16 runs",
-    "team": "Janakpur Bolts",
-    "opponent": "Lumbini Lions",
-    "runs": 28,
-    "balls": 25,
-    "out": true
    },
    {
     "date": "2026-11-03",
@@ -67476,18 +68821,6 @@ window.IPL_FORM = {
     "wkts": 1
    },
    {
-    "date": "2026-11-05",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Lumbini Lions won by 16 runs",
-    "team": "Janakpur Bolts",
-    "opponent": "Lumbini Lions",
-    "overs": 4,
-    "runs": 31,
-    "wkts": 0
-   },
-   {
     "date": "2026-10-17",
     "format": "ODI",
     "competition": "UAE ODI Tri-Series 2026/27",
@@ -67563,6 +68896,18 @@ window.IPL_FORM = {
  },
  "Towhid Hridoy": {
   "bat": [
+   {
+    "date": "2026-12-13",
+    "format": "T20I",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "SuperSport Park, Centurion",
+    "result": "no result",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "runs": 1,
+    "balls": 2,
+    "out": true
+   },
    {
     "date": "2026-12-10",
     "format": "T20I",
@@ -67931,19 +69276,6 @@ window.IPL_FORM = {
     "runs": 31,
     "balls": 51,
     "out": true
-   },
-   {
-    "date": "2026-05-02",
-    "format": "T20I",
-    "competition": "New Zealand tour of Bangladesh 2026",
-    "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
-    "result": "New Zealand won by 6 wickets",
-    "team": "Bangladesh",
-    "opponent": "New Zealand",
-    "runs": 33,
-    "balls": 24,
-    "out": true,
-    "top": true
    }
   ],
   "bowl": [
@@ -68002,16 +69334,16 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "runs": 3,
     "balls": 46,
-    "out": true
+    "out": true,
+    "inn": 1
    },
    {
     "date": "2026-11-28",
@@ -68132,29 +69464,29 @@ window.IPL_FORM = {
   "bowl": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 2,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "overs": 22,
     "runs": 44,
-    "wkts": 5
+    "wkts": 5,
+    "inn": 2
    },
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "overs": 22,
     "runs": 81,
-    "wkts": 1
+    "wkts": 1,
+    "inn": 1
    },
    {
     "date": "2026-11-28",
@@ -68301,30 +69633,6 @@ window.IPL_FORM = {
  "Shak Mahedi Hasan": {
   "bat": [
    {
-    "date": "2026-11-09",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Pokhara Avengers won by 63 runs",
-    "team": "Pokhara Avengers",
-    "opponent": "Karnali Yaks",
-    "runs": 5,
-    "balls": 16,
-    "out": true
-   },
-   {
-    "date": "2026-11-06",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Chitwan Rhinos won by 30 runs",
-    "team": "Pokhara Avengers",
-    "opponent": "Chitwan Rhinos",
-    "runs": 7,
-    "balls": 8,
-    "out": true
-   },
-   {
     "date": "2026-10-03",
     "format": "T20I",
     "competition": "Asian Games Men's Cricket Competition 2026",
@@ -68411,30 +69719,6 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
-   {
-    "date": "2026-11-09",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Pokhara Avengers won by 63 runs",
-    "team": "Pokhara Avengers",
-    "opponent": "Karnali Yaks",
-    "overs": 4,
-    "runs": 24,
-    "wkts": 3
-   },
-   {
-    "date": "2026-11-06",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Chitwan Rhinos won by 30 runs",
-    "team": "Pokhara Avengers",
-    "opponent": "Chitwan Rhinos",
-    "overs": 4,
-    "runs": 32,
-    "wkts": 0
-   },
    {
     "date": "2026-10-03",
     "format": "T20I",
@@ -68622,6 +69906,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-13",
+    "format": "ODI",
+    "competition": "Sri Lanka tour of India 2026/27",
+    "venue": "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+    "result": "Sri Lanka won by 6 wickets",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "overs": 10,
+    "runs": 58,
+    "wkts": 1
+   },
+   {
     "date": "2026-09-19",
     "format": "T20I",
     "competition": "Sri Lanka tour of England 2026",
@@ -68711,16 +70007,16 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "runs": 24,
     "balls": 62,
-    "out": true
+    "out": true,
+    "inn": 1
    },
    {
     "date": "2026-11-27",
@@ -68995,16 +70291,16 @@ window.IPL_FORM = {
   "bowl": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 2,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "overs": 3.1,
     "runs": 0,
-    "wkts": 0
+    "wkts": 0,
+    "inn": 2
    },
    {
     "date": "2026-11-19",
@@ -69346,6 +70642,19 @@ window.IPL_FORM = {
  "Parvez Hossain Emon": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "T20I",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "SuperSport Park, Centurion",
+    "result": "no result",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "runs": 14,
+    "balls": 10,
+    "out": true,
+    "top": true
+   },
+   {
     "date": "2026-12-10",
     "format": "T20I",
     "competition": "Bangladesh tour of South Africa 2026/27",
@@ -69429,18 +70738,6 @@ window.IPL_FORM = {
     "opponent": "Hong Kong",
     "runs": 12,
     "balls": 20,
-    "out": true
-   },
-   {
-    "date": "2026-11-05",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Lumbini Lions won by 16 runs",
-    "team": "Janakpur Bolts",
-    "opponent": "Lumbini Lions",
-    "runs": 1,
-    "balls": 5,
     "out": true
    },
    {
@@ -70078,16 +71375,16 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "runs": 68,
     "balls": 156,
-    "out": true
+    "out": true,
+    "inn": 1
    },
    {
     "date": "2026-11-27",
@@ -70241,16 +71538,16 @@ window.IPL_FORM = {
   "bat": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "runs": 12,
     "balls": 51,
-    "out": true
+    "out": true,
+    "inn": 1
    },
    {
     "date": "2026-11-27",
@@ -70402,29 +71699,29 @@ window.IPL_FORM = {
   "bowl": [
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 2,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "overs": 26,
     "runs": 62,
-    "wkts": 0
+    "wkts": 0,
+    "inn": 2
    },
    {
     "date": "2026-12-09",
-    "format": "TEST",
-    "competition": "New Zealand in Australia 2026",
+    "format": "Test",
+    "competition": "New Zealand tour of Australia 2026/27",
     "venue": "Perth Stadium",
-    "result": "Match drawn",
-    "inn": 1,
+    "result": "draw",
     "team": "New Zealand",
     "opponent": "Australia",
     "overs": 20,
     "runs": 44,
-    "wkts": 3
+    "wkts": 3,
+    "inn": 1
    },
    {
     "date": "2026-11-27",
@@ -70483,6 +71780,18 @@ window.IPL_FORM = {
  },
  "Akash Deep": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Bengal",
+    "opponent": "Uttar Pradesh",
+    "runs": 12,
+    "balls": 5,
+    "out": true
+   },
    {
     "date": "2026-11-27",
     "format": "Test",
@@ -70550,6 +71859,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Taurian World School Ground, Ranchi",
+    "result": "Uttar Pradesh won by 33 runs",
+    "team": "Bengal",
+    "opponent": "Uttar Pradesh",
+    "overs": 10,
+    "runs": 54,
+    "wkts": 0
+   },
    {
     "date": "2026-11-27",
     "format": "Test",
@@ -71940,6 +73261,18 @@ window.IPL_FORM = {
  "Ruchit Ahir": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "KSCA Cricket (2) Ground, Alur",
+    "result": "Saurashtra won by 5 wkts",
+    "team": "Saurashtra",
+    "opponent": "Jharkhand",
+    "runs": 54,
+    "balls": 44,
+    "out": false
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -72799,6 +74132,18 @@ window.IPL_FORM = {
  "Umran Malik": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket Ground, Alur",
+    "result": "Gujarat won by 124 runs",
+    "team": "Jammu & Kashmir",
+    "opponent": "Gujarat",
+    "runs": 7,
+    "balls": 3,
+    "out": false
+   },
+   {
     "date": "2026-10-18",
     "format": "TEST",
     "competition": "Ranji Trophy Elite 2026-27",
@@ -72826,6 +74171,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket Ground, Alur",
+    "result": "Gujarat won by 124 runs",
+    "team": "Jammu & Kashmir",
+    "opponent": "Gujarat",
+    "overs": 8,
+    "runs": 70,
+    "wkts": 1
+   },
    {
     "date": "2026-11-14",
     "format": "T20",
@@ -72957,6 +74314,18 @@ window.IPL_FORM = {
  },
  "Aman Hakim Khan": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Usha Martin Ground, Ranchi",
+    "result": "Puducherry won by 98 runs",
+    "team": "Puducherry",
+    "opponent": "Odisha",
+    "runs": 1,
+    "balls": 3,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -73141,6 +74510,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Usha Martin Ground, Ranchi",
+    "result": "Puducherry won by 98 runs",
+    "team": "Puducherry",
+    "opponent": "Odisha",
+    "overs": 8,
+    "runs": 41,
+    "wkts": 1
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -73270,6 +74651,18 @@ window.IPL_FORM = {
  "Vicky Ostwal": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+    "result": "Chhattisgarh won by 8 runs",
+    "team": "Maharashtra",
+    "opponent": "Chhattisgarh",
+    "runs": 20,
+    "balls": 12,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -73372,6 +74765,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+    "result": "Chhattisgarh won by 8 runs",
+    "team": "Maharashtra",
+    "opponent": "Chhattisgarh",
+    "overs": 9,
+    "runs": 54,
+    "wkts": 1
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -73629,6 +75034,18 @@ window.IPL_FORM = {
  },
  "Prithvi Shaw": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+    "result": "Chhattisgarh won by 8 runs",
+    "team": "Maharashtra",
+    "opponent": "Chhattisgarh",
+    "runs": 0,
+    "balls": 1,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -74039,6 +75456,18 @@ window.IPL_FORM = {
  "Musheer Khan": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket (3) Ground, Alur",
+    "result": "Mumbai won by 102 runs",
+    "team": "Mumbai",
+    "opponent": "Services",
+    "runs": 79,
+    "balls": 55,
+    "out": true
+   },
+   {
     "date": "2026-12-04",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -74245,6 +75674,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "KSCA Cricket (3) Ground, Alur",
+    "result": "Mumbai won by 102 runs",
+    "team": "Mumbai",
+    "opponent": "Services",
+    "overs": 10,
+    "runs": 63,
+    "wkts": 1
+   },
+   {
     "date": "2026-12-04",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -74401,6 +75842,18 @@ window.IPL_FORM = {
  "Jayant Yadav": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+    "result": "Chhattisgarh won by 8 runs",
+    "team": "Chhattisgarh",
+    "opponent": "Maharashtra",
+    "runs": 0,
+    "balls": 1,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -74477,6 +75930,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+    "result": "Chhattisgarh won by 8 runs",
+    "team": "Chhattisgarh",
+    "opponent": "Maharashtra",
+    "overs": 10,
+    "runs": 38,
+    "wkts": 2
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -74605,6 +76070,18 @@ window.IPL_FORM = {
  },
  "Ajay Mandal": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+    "result": "Chhattisgarh won by 8 runs",
+    "team": "Chhattisgarh",
+    "opponent": "Maharashtra",
+    "runs": 75,
+    "balls": 43,
+    "out": true
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -74772,6 +76249,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+    "result": "Chhattisgarh won by 8 runs",
+    "team": "Chhattisgarh",
+    "opponent": "Maharashtra",
+    "overs": 10,
+    "runs": 43,
+    "wkts": 1
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -75319,6 +76808,18 @@ window.IPL_FORM = {
  "Kanishk Chouhan": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+    "result": "Hyderabad won by 4 runs",
+    "team": "Haryana",
+    "opponent": "Hyderabad (India)",
+    "runs": 13,
+    "balls": 8,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -75436,6 +76937,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "BCCI Centre of Excellence Ground 1, Bengaluru",
+    "result": "Hyderabad won by 4 runs",
+    "team": "Haryana",
+    "opponent": "Hyderabad (India)",
+    "overs": 10,
+    "runs": 35,
+    "wkts": 0
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -76033,6 +77546,18 @@ window.IPL_FORM = {
  "Saransh Jain": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Sanosara Cricket Ground B",
+    "result": "Andhra won by 4 wickets (with 3 balls remaining)",
+    "team": "Madhya Pradesh",
+    "opponent": "Andhra",
+    "runs": 15,
+    "balls": 18,
+    "out": true
+   },
+   {
     "date": "2026-11-26",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -76240,6 +77765,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "Sanosara Cricket Ground B",
+    "result": "Andhra won by 4 wickets (with 3 balls remaining)",
+    "team": "Madhya Pradesh",
+    "opponent": "Andhra",
+    "overs": 10,
+    "runs": 39,
+    "wkts": 1
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -76635,6 +78172,18 @@ window.IPL_FORM = {
  "Tom Curran": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "Desert Vipers won by 35 runs",
+    "team": "Desert Vipers",
+    "opponent": "Gulf Giants",
+    "runs": 3,
+    "balls": 3,
+    "out": false
+   },
+   {
     "date": "2026-12-12",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -76732,6 +78281,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "Desert Vipers won by 35 runs",
+    "team": "Desert Vipers",
+    "opponent": "Gulf Giants",
+    "overs": 2,
+    "runs": 12,
+    "wkts": 2
+   },
    {
     "date": "2026-12-12",
     "format": "T20",
@@ -76907,6 +78468,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-13",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Dubai International Cricket Stadium",
+    "result": "Desert Vipers won by 35 runs",
+    "team": "Desert Vipers",
+    "opponent": "Gulf Giants",
+    "overs": 4,
+    "runs": 16,
+    "wkts": 2
+   },
+   {
     "date": "2026-12-12",
     "format": "T20",
     "competition": "International League T20 2026/27",
@@ -77035,9 +78608,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "MI Emirates",
     "opponent": "Dubai Capitals",
     "overs": 3,
@@ -77426,9 +78999,9 @@ window.IPL_FORM = {
    {
     "date": "2026-12-13",
     "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
     "team": "Dubai Capitals",
     "opponent": "MI Emirates",
     "runs": 17,
@@ -77599,6 +79172,18 @@ window.IPL_FORM = {
  "Shamim Hossain": {
   "bat": [
    {
+    "date": "2026-12-13",
+    "format": "T20I",
+    "competition": "Bangladesh tour of South Africa 2026/27",
+    "venue": "SuperSport Park, Centurion",
+    "result": "no result",
+    "team": "Bangladesh",
+    "opponent": "South Africa",
+    "runs": 0,
+    "balls": 3,
+    "out": true
+   },
+   {
     "date": "2026-12-10",
     "format": "T20I",
     "competition": "Bangladesh tour of South Africa 2026/27",
@@ -77620,18 +79205,6 @@ window.IPL_FORM = {
     "opponent": "Karnali Yaks",
     "runs": 5,
     "balls": 5,
-    "out": true
-   },
-   {
-    "date": "2026-11-05",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Lumbini Lions won by 16 runs",
-    "team": "Lumbini Lions",
-    "opponent": "Janakpur Bolts",
-    "runs": 13,
-    "balls": 13,
     "out": true
    },
    {
@@ -77710,64 +79283,21 @@ window.IPL_FORM = {
    }
   ]
  },
- "David Warner": {
-  "bat": [
-   {
-    "date": "2026-11-09",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Kathmandu Gorkhas won by 10 runs",
-    "team": "Kathmandu Gorkhas",
-    "opponent": "Chitwan Rhinos",
-    "runs": 1,
-    "balls": 6,
-    "out": true
-   },
-   {
-    "date": "2026-11-07",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Kathmandu Gorkhas won by 36 runs",
-    "team": "Kathmandu Gorkhas",
-    "opponent": "Lumbini Lions",
-    "runs": 66,
-    "balls": 50,
-    "out": true,
-    "top": true
-   },
-   {
-    "date": "2026-11-05",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026/27",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Kathmandu Gorkhas won by 9 wickets",
-    "team": "Kathmandu Gorkhas",
-    "opponent": "Biratnagar Kings",
-    "runs": 44,
-    "balls": 24,
-    "out": false,
-    "top": true
-   },
-   {
-    "date": "2026-11-02",
-    "format": "T20",
-    "competition": "Nepal Premier League 2026",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "result": "Kathmandu Gorkhas won by 4 wkts",
-    "team": "Kathmandu Gorkhas",
-    "opponent": "Karnali Yaks",
-    "runs": 16,
-    "balls": 10,
-    "out": true
-   }
-  ],
-  "bowl": []
- },
  "Amit Kumar": {
   "bat": [],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Elite 2026-27",
+    "venue": "KSCA Cricket (2) Ground, Alur",
+    "result": "Saurashtra won by 5 wkts",
+    "team": "Jharkhand",
+    "opponent": "Saurashtra",
+    "overs": 4,
+    "runs": 28,
+    "wkts": 0
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -77828,6 +79358,35 @@ window.IPL_FORM = {
    }
   ],
   "bowl": []
+ },
+ "Luke Wood": {
+  "bat": [],
+  "bowl": [
+   {
+    "date": "2026-12-13",
+    "format": "T20",
+    "competition": "International League T20 2026/27",
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "result": "Dubai Capitals won by 6 wickets",
+    "team": "Dubai Capitals",
+    "opponent": "MI Emirates",
+    "overs": 3,
+    "runs": 26,
+    "wkts": 2
+   },
+   {
+    "date": "2026-07-01",
+    "format": "T20I",
+    "competition": "India tour of England 2026",
+    "venue": "Riverside Ground, Chester-le-Street",
+    "result": "no result",
+    "team": "England",
+    "opponent": "India",
+    "overs": 3,
+    "runs": 35,
+    "wkts": 0
+   }
+  ]
  },
  "Nuwan Thushara": {
   "bat": [
@@ -77915,35 +79474,6 @@ window.IPL_FORM = {
     "opponent": "England",
     "overs": 2,
     "runs": 29,
-    "wkts": 0
-   }
-  ]
- },
- "Luke Wood": {
-  "bat": [],
-  "bowl": [
-   {
-    "date": "2026-12-13",
-    "format": "T20",
-    "competition": "International League T20 2026",
-    "venue": "Zayed Cricket Stadium, Abu Dhabi",
-    "result": "DBC won by 6 wickets (with 17 balls remaining)",
-    "team": "Dubai Capitals",
-    "opponent": "MI Emirates",
-    "overs": 3,
-    "runs": 26,
-    "wkts": 2
-   },
-   {
-    "date": "2026-07-01",
-    "format": "T20I",
-    "competition": "India tour of England 2026",
-    "venue": "Riverside Ground, Chester-le-Street",
-    "result": "no result",
-    "team": "England",
-    "opponent": "India",
-    "overs": 3,
-    "runs": 35,
     "wkts": 0
    }
   ]
@@ -78258,6 +79788,18 @@ window.IPL_FORM = {
  "Kuldip Yadav": {
   "bat": [
    {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Plate 2026",
+    "venue": "Holkar Stadium, Indore",
+    "result": "Sikkim won by 93 runs",
+    "team": "Mizoram",
+    "opponent": "Sikkim",
+    "runs": 19,
+    "balls": 12,
+    "out": true
+   },
+   {
     "date": "2026-11-24",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026",
@@ -78371,6 +79913,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy Plate 2026",
+    "venue": "Holkar Stadium, Indore",
+    "result": "Sikkim won by 93 runs",
+    "team": "Mizoram",
+    "opponent": "Sikkim",
+    "overs": 8,
+    "runs": 50,
+    "wkts": 0
+   },
    {
     "date": "2026-11-26",
     "format": "T20",
@@ -78536,6 +80090,18 @@ window.IPL_FORM = {
  },
  "Mayank Agarwal": {
   "bat": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "JSCA Oval Ground, Ranchi",
+    "result": "Karnataka won by 6 wickets (with 40 balls remaining)",
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "runs": 21,
+    "balls": 18,
+    "out": true
+   },
    {
     "date": "2026-11-02",
     "format": "TEST",
@@ -78713,6 +80279,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-14",
+    "format": "ODI",
+    "competition": "Vijay Hazare Trophy 2026",
+    "venue": "JSCA Oval Ground, Ranchi",
+    "result": "Karnataka won by 6 wickets (with 40 balls remaining)",
+    "team": "Karnataka",
+    "opponent": "Tripura",
+    "overs": 10,
+    "runs": 47,
+    "wkts": 1
+   },
    {
     "date": "2026-11-02",
     "format": "TEST",
@@ -78900,6 +80478,36 @@ window.IPL_FORM = {
     "opponent": "Goa",
     "runs": 23,
     "balls": 29,
+    "out": true
+   }
+  ],
+  "bowl": []
+ },
+ "David Warner": {
+  "bat": [
+   {
+    "date": "2026-11-07",
+    "format": "T20",
+    "competition": "Nepal Premier League 2026",
+    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+    "result": "Kathmandu Gorkhas won by 36 runs",
+    "team": "Kathmandu Gorkhas",
+    "opponent": "Lumbini Lions",
+    "runs": 66,
+    "balls": 50,
+    "out": true,
+    "top": true
+   },
+   {
+    "date": "2026-11-02",
+    "format": "T20",
+    "competition": "Nepal Premier League 2026",
+    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+    "result": "Kathmandu Gorkhas won by 4 wkts",
+    "team": "Kathmandu Gorkhas",
+    "opponent": "Karnali Yaks",
+    "runs": 16,
+    "balls": 10,
     "out": true
    }
   ],
@@ -79125,6 +80733,6 @@ window.IPL_FORM = {
   "bowl": []
  }
 };
-window.IPL_FORM_META = {"updated": "2026-12-13", "since": "2026-03-28", "matches": 1354, "players": 294};
+window.IPL_FORM_META = {"updated": "2026-12-14", "since": "2026-03-28", "matches": 1384, "players": 294};
 window.IPL_LAST = {"season":"","stats":{},"matches":{}};
 window.IPL_CRICINFO = {"Abdul Samad":"1175485","Abhinandan Singh":"1449085","Abhishek Porel":"1277545","Abhishek Sharma":"1070183","Adam Milne":"450860","Aiden Markram":"600498","Ajay Mandal":"1059570","Ajinkya Rahane":"277916","Akash Deep":"1176959","Akash Madhwal":"1206039","Akash Singh":"1175458","Akeal Hosein":"530812","Akshat Raghuwanshi":"1300795","Allah Ghazanfar":"1326798","Aman Hakim Khan":"1254269","Amit Kumar":"1512257","Angkrish Raghuvanshi":"1292495","Aniket Verma":"1409976","Anrich Nortje":"481979","Anshul Kamboj":"1175428","Anuj Rawat":"1123073","Anukul Roy":"1079839","Arjun Tendulkar":"1148776","Arshdeep Singh":"1125976","Arshin Kulkarni":"1403153","Ashok Sharma":"1299879","Ashutosh Sharma":"1131978","Ashwani Kumar":"1209126","Atharva Ankolekar":"1175467","Auqib Nabi":"1159732","Avesh Khan":"694211","Axar Patel":"554691","Ayush Badoni":"1151270","Ayush Mhatre":"1452455","Azmatullah Omarzai":"819429","Ben Duckett":"521637","Ben Dwarshuis":"679567","Bhuvneshwar Kumar":"326016","Blessing Muzarabani":"827051","Brijesh Sharma":"1515046","Cameron Green":"1076713","Connor Esterhuizen":"1070997","Cooper Connolly":"1210488","Corbin Bosch":"594322","Danish Malewar":"1421992","Dasun Shanaka":"437316","David Miller":"321777","David Payne":"362710","Deepak Chahar":"447261","Devdutt Padikkal":"1119026","Dewald Brevis":"1070665","Dhruv Jurel":"1175488","Digvesh Rathi":"1460529","Dilshan Madushanka":"793007","Donovan Ferreira":"698315","Dushmantha Chameera":"552152","Emanjot Chahal":"1454587","Eshan Malinga":"1306214","Finn Allen":"959759","George Linde":"481875","Gerald Coetzee":"596010","Glenn Phillips":"823509","Gurjapneet Singh":"1269869","Gurnoor Singh Brar":"1287033","Hardik Pandya":"625371","Harpreet Brar":"1168641","Harsh Dubey":"1216159","Harshal Patel":"390481","Harshit Rana":"1312645","Heinrich Klaasen":"436757","Himmat Singh":"805235","Ishan Kishan":"720471","Ishant Sharma":"236779","Jack Edwards":"1088610","Jacob Bethell":"1194959","Jacob Duffy":"547766","Jamie Overton":"510530","Jason Holder":"391485","Jasprit Bumrah":"625383","Jayant Yadav":"447587","Jaydev Unadkat":"390484","Jitesh Sharma":"721867","Jofra Archer":"669855","Jordan Cox":"1112537","Jos Buttler":"308967","Josh Hazlewood":"288284","Josh Inglis":"662235","KL Rahul":"422108","Kagiso Rabada":"550215","Kamindu Mendis":"784373","Kanishk Chouhan":"1490396","Kartik Sharma":"1459392","Kartik Tyagi":"1122918","Karun Nair":"398439","Keshav Maharaj":"267724","Khaleel Ahmed":"942645","Krains Fuletra":"1467631","Krish Bhagat":"1454586","Krunal Pandya":"471342","Kuldeep Yadav":"559235","Kulwant Khejroliya":"1083033","Kumar Kushagra":"1207295","Kwena Maphaka":"1294342","Kyle Jamieson":"625960","Lhuan-dre Pretorius":"1385640","Liam Livingstone":"403902","Lockie Ferguson":"493773","Luke Wood":"573170","Lungi Ngidi":"542023","Luvnith Sisodia":"1155253","Madhav Tiwari":"1460385","Mahipal Lomror":"853265","Manav Suthar":"1175426","Mangesh Yadav":"1515303","Manimaran Siddharth":"1151286","Manish Pandey":"290630","Marco Jansen":"696401","Marcus Stoinis":"325012","Matheesha Pathirana":"1194795","Matt Henry":"506612","Matthew Breetzke":"595267","Matthew Short":"605575","Mayank Markande":"1081442","Mayank Rawat":"1079847","Mayank Yadav":"1292563","Mitchell Marsh":"272450","Mitchell Owen":"1213979","Mitchell Santner":"502714","Mitchell Starc":"311592","Mohammad Izhar":"1512648","Mohammed Shami":"481896","Mohammed Siraj":"940973","Mohd Arshad Khan":"1244751","Mohsin Khan":"1132005","Mukesh Choudhary":"1125688","Mukesh Kumar":"926851","Mukul Choudhary":"1354217","Musheer Khan":"1316430","Mustafizur Rahman":"330902","Naman Dhir":"1287032","Nandre Burger":"971349","Nathan Ellis":"826915","Navdeep Saini":"700167","Nehal Wadhera":"1151273","Nicholas Pooran":"604302","Nishant Sindhu":"1292506","Nitish Kumar Reddy":"1175496","Nitish Rana":"604527","Noor Ahmad":"1182529","Nuwan Thushara":"955235","Pat Cummins":"489889","Pathum Nissanka":"1028655","Phil Salt":"669365","Prabhsimran Singh":"1161024","Praful Hinge":"1216167","Prashant Solanki":"1252337","Prashant Veer":"1403197","Prasidh Krishna":"917159","Praveen Dubey":"777515","Prince Yadav":"1350768","Prithvi Shaw":"1070168","Priyansh Arya":"1175456","Quinton de Kock":"379143","Rachin Ravindra":"959767","Raghu Sharma":"1122621","Rahul Chahar":"1064812","Rahul Tewatia":"423838","Rahul Tripathi":"446763","Raj Angad Bawa":"1292502","Rajat Patidar":"823703","Ramakrishna Ghosh":"1339053","Ramandeep Singh":"1079470","Rashid Khan":"793463","Rasikh Salam":"1161489","Ravi Bishnoi":"1175441","Ravi Singh":"1461577","Ravindra Jadeja":"234675","Rehan Ahmed":"1263691","Richard Gleeson":"473191","Rinku Singh":"723105","Rishabh Pant":"931581","Riyan Parag":"1079434","Robin Minz":"1350762","Rohit Sharma":"34102","Romario Shepherd":"677077","Rovman Powell":"820351","Ruchit Ahir":"1395884","Ruturaj Gaikwad":"1060380","Ryan Rickelton":"605661","Sahil Parakh":"1451028","Sai Kishore":"1048739","Sai Sudharsan":"1151288","Sakib Hussain":"1340422","Salil Arora":"1199281","Sam Curran":"662973","Sameer Rizvi":"1175489","Sandeep Sharma":"438362","Sanju Samson":"425943","Sarfaraz Khan":"642525","Sarthak Ranjan":"956405","Saurabh Dubey":"1206492","Shahbaz Ahmed":"1159711","Shahrukh Khan":"719719","Shardul Thakur":"475281","Shashank Singh":"377534","Sherfane Rutherford":"914541","Shimron Hetmyer":"670025","Shivam Dube":"714451","Shivam Mavi":"1079848","Shivang Kumar":"1512089","Shreyas Iyer":"642519","Shubham Dubey":"1252585","Shubman Gill":"1070173","Smaran Ravichandran":"1327722","Spencer Johnson":"1123718","Sunil Narine":"230558","Suryakumar Yadav":"446507","Suryansh Shedge":"1339698","Sushant Mishra":"1175457","Suyash Sharma":"1350792","T Natarajan":"802575","Tilak Varma":"1170265","Tim David":"892749","Tim Seifert":"625964","Tom Banton":"877051","Travis Head":"530011","Trent Boult":"277912","Tripurana Vijay":"1292527","Tristan Stubbs":"595978","Tushar Deshpande":"822553","Umran Malik":"1246528","Urvil Patel":"1131570","Vaibhav Arora":"1209292","Vaibhav Sooryavanshi":"1408688","Varun Chakravarthy":"1108375","Venkatesh Iyer":"851403","Vicky Ostwal":"1292520","Vignesh Puthur":"1460388","Vihaan Malhotra":"1354132","Vijaykumar Vyshak":"777815","Vipraj Nigam":"1449074","Virat Kohli":"253802","Vishnu Vinod":"732293","Wanindu Hasaranga":"784379","Washington Sundar":"719715","Will Jacks":"897549","Xavier Bartlett":"1050545","Yash Dayal":"1159720","Yash Punja":"1515186","Yash Thakur":"1070196","Yashasvi Jaiswal":"1151278","Yudhvir Singh":"1206052","Yuzvendra Chahal":"430246","Zak Foulkes":"1202098","Zeeshan Ansari":"942371"};
