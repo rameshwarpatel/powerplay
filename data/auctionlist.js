@@ -1,7 +1,8 @@
 // Official TATA IPL 2027 auction list (3 Dec 2026): 282 players in 39 sets. Source: the IPL's auction list PDF.
 // Row: [list no, set no, set code, name, country code, state association, age, role, bats, bowling style, Test caps, ODI caps, T20 caps, IPL matches to 2025, 2026 IPL team, 2026 IPL matches, C/U/A, reserve price in lakh]
 window.IPL_AUCTION_LIST = {
-  asof: "3 Dec 2026",
+  asof: "3 Dec 2026, updated 14 Dec",
+  withdrawn: {"Kusal Mendis": "13 Dec, signed with Peshawar Zalmi", "Jake Fraser-McGurk": "14 Dec, signed with Multan Sultans"},
   rows: [
     [1,1,"BA1","Bevon Jacobs","nz","",24,"BAT","RHB","RIGHT ARM Medium Fast",null,null,16,0,"",null,"C",200],
     [2,1,"BA1","Daryl Mitchell","nz","",35,"BAT","RHB","RIGHT ARM Medium Fast",41,65,109,15,"",null,"C",200],

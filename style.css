@@ -1152,3 +1152,8 @@ html[data-theme="light"] .cap{box-shadow:0 0 0 2px #1a1200,0 0 0 3.5px #ffb300,0
 /* Fonts: Google Sans Flex for all text and headings, Google Sans Code for numbers only */
 #sub,h1,h2,h3,.hero-txt h2,.champ b,.cta-t b,.pc-h h3,.ps-h h3,.tile b,.tr-t b,.tr-c b,.au-rg h3,.au-rg .au-as,.pl-nat,.ti-l,.cards .grp,.pcard h4,.cmp tr.sec th,.ct th,.au-tb table,.au-tb .au-hero,.au-tb td,.au-tb tfoot th,.au-tb thead th,table.inn th,.recent .inn th,.cap,.nodata b,.nores b,.ti-g>b,.ti-g>small,.lv-h b,.au-fl .fl-k,.au-fl .fl-p,.sl-set>summary,.sl-t thead th,.sl-tag,.mp-h,.rg-sum span,.rg-pc span,.au-d b{font-family:var(--font-head)}
 .au-money,.au-money span,.au-open,.sl-n,.sl-bp,.rg-bp,.rg-sum b,.au-cd b,.cap-v b{font-family:var(--font-num);font-variant-numeric:tabular-nums}
+
+/* Auction tab: not-yet-confirmed purse changes */
+.au-tb .au-pend{margin:6px 12px 10px;padding-left:20px;font-size:13px;line-height:20px;color:var(--on-surface-variant)}
+.au-tb .au-pend li{margin:2px 0}
+.au-tb .au-pend li:first-child{list-style:none;margin-left:-20px;color:var(--on-surface)}
