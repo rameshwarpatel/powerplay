@@ -3,11 +3,16 @@
 // Edit this file after trades or the auction.
 // purse = crore rupees left; slots = open squad places (max squad 25); os = open overseas places.
 window.IPL_AUCTION = {
-  asof: "3 Dec 2026 (final auction list out; trading is open until 9 Dec)",
+  asof: "14 Dec 2026 (trading closed 9 Dec and reopens 17 Dec)",
   auction: "16 December 2026, ITC Grand Goa · 11:00 AM IST",
   // countdown target: the IPL confirmed a start of 11:00 AM IST on 16 Dec 2026 (05:30 UTC) at ITC Grand Goa.
   when: "2026-12-16T05:30:00Z",
   purseCap: 130, squadMax: 25,
+  // Not confirmed by the BCCI as of 14 Dec: shown as notes only, not added to the purses above.
+  pending: [
+    "Punjab Kings: ₹24.60 cr if the BCCI restores Marco Jansen's ₹7 cr (Jansen retired; rival franchises have objected).",
+    "Lucknow Super Giants: ₹50.85 cr if the IPL restores Mitchell Marsh's ₹3.4 cr (Marsh has withdrawn from IPL 2027)."
+  ],
   teams: {
     LSG:  {purse: 47.45, slots: 7, os: 3},
     KKR:  {purse: 41.65, slots: 8, os: 3},
@@ -16,9 +21,9 @@ window.IPL_AUCTION = {
     MI:   {purse: 30.25, slots: 9, os: 2},
     CSK:  {purse: 28.05, slots: 6, os: 2},
     RR:   {purse: 27.05, slots: 6, os: 3},
-    PBKS: {purse: 25.60, slots: 6, os: 2},
+    PBKS: {purse: 17.60, slots: 6, os: 2},
     RCB:  {purse: 14.15, slots: 5, os: 1},
-    GT:   {purse: 8.75,  slots: 3, os: 2}
+    GT:   {purse: 9.05,  slots: 3, os: 2}
   }
 };
 

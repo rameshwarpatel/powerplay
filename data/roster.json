@@ -483,7 +483,7 @@
   },
   {
    "name": "Gurnoor Singh Brar",
-   "team": "GT",
+   "team": "PBKS",
    "role": "BOWL",
    "country": "in"
   },
@@ -864,7 +864,9 @@
    "name": "Mitchell Marsh",
    "team": "LSG",
    "role": "AR",
-   "country": "au"
+   "country": "au",
+   "released": true,
+   "note": "Withdrew from IPL 2027"
   },
   {
    "name": "Wanindu Hasaranga",
@@ -1175,7 +1177,7 @@
   },
   {
    "name": "Suryansh Shedge",
-   "team": "PBKS",
+   "team": "GT",
    "role": "AR",
    "country": "in"
   },

@@ -324,10 +324,11 @@ function renderAuction(main) {
     sl.map(([c, t]) => { const col = (R.colors || {})[c] || "#1d4ea2", held = A.squadMax - t.slots;
       return `<tr style="--c:${col}"><th scope="row"><span class="au-dot"></span>${esc(R.teams[c] || c)}</th><td class="au-money"><span style="--c:${col};--ink:${ink(col)}">₹${t.purse.toFixed(2)} Cr</span></td><td class="au-open">${t.slots}</td><td class="au-sg">${seg(c, held)}</td><td class="au-open">${t.os}</td></tr>`; }).join("") +
     `</tbody><tfoot><tr><th scope="row">All teams</th><td class="au-money"><span class="tot">₹${tot.p.toFixed(2)} Cr</span></td><td class="au-open">${tot.s}</td><td class="au-sg"></td><td class="au-open">${tot.o}</td></tr></tfoot></table></div>`;
+  if ((A.pending || []).length) tb.insertAdjacentHTML("beforeend", `<ul class="fl-notes au-pend"><li><b>Not confirmed:</b></li>${A.pending.map(t => `<li>${esc(t)}</li>`).join("")}</ul>`);
   main.appendChild(tb);
   const AL = window.IPL_AUCTION_LIST;
   if (AL) {
-    const rows = AL.rows, cr = l => l >= 100 ? "₹" + (l / 100) + " cr" : "₹" + l + " lakh";
+    const WD = AL.withdrawn || {}, rows = AL.rows.filter(r => !WD[r[3]]), cr = l => l >= 100 ? "₹" + (l / 100) + " cr" : "₹" + l + " lakh";
     const ind = rows.filter(r => r[4] === "in"), ovs = rows.filter(r => r[4] !== "in");
     const cnt = (a, f) => a.filter(f).length;
     const byBase = {}; rows.forEach(r => { byBase[r[17]] = (byBase[r[17]] || 0) + 1; });
@@ -340,7 +341,7 @@ function renderAuction(main) {
       `<div><b>${byBase[200] || 0}</b><span>At ₹2 cr<small>top base price</small></span></div></div>` +
       `<div class="fl-row"><span class="fl-k">Overseas by country</span>${Object.entries(byC).sort((a, b) => b[1] - a[1]).map(([c, n]) => `<span class="fl-p">${flag(c)}${esc(CNAME[c] || c)} <b>${n}</b></span>`).join("")}</div>` +
       `<div class="fl-row"><span class="fl-k">By base price</span>${Object.keys(byBase).map(Number).sort((a, b) => b - a).map(b => `<span class="fl-p">${cr(b)} <b>${byBase[b]}</b></span>`).join("")}</div>` +
-      `<ul class="fl-notes"><li>Youngest: ${esc(young[3])} (${young[6]}). Oldest: ${esc(old[3])} (${old[6]}).</li></ul>`;
+      `<ul class="fl-notes"><li>Youngest: ${esc(young[3])} (${young[6]}). Oldest: ${esc(old[3])} (${old[6]}).</li>${Object.keys(WD).length ? `<li>Withdrawn since the list was released: ${Object.entries(WD).map(([n, w]) => esc(n) + " (" + esc(w) + ")").join("; ")}.</li>` : ""}</ul>`;
     main.appendChild(fl);
     // every set, with filters
     const SN = {BA: "Capped batters", AL: "Capped all-rounders", WK: "Capped wicketkeepers", FA: "Capped fast bowlers", SP: "Capped spinners", UBA: "Uncapped batters", UAL: "Uncapped all-rounders", UWK: "Uncapped wicketkeepers", UFA: "Uncapped fast bowlers", USP: "Uncapped spinners"};
