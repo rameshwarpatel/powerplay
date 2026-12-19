@@ -507,7 +507,7 @@ function render() {
     const cur = ps.filter(x => !x.p.released), rel = ps.filter(x => x.p.released);
     if (team === c) { const ti = teamInfo(c); if (ti) s.appendChild(ti); }
     const gb = document.createElement("div"); gb.className = "grp-bar";
-    gb.innerHTML = `<select class="grp-sel${groupBy !== "none" ? " on" : ""}" aria-label="Group players"><option value="none">No grouping</option><option value="role">Group by role</option></select>` + (ps.some(x => x.p.new && !x.p.released) ? `<button type="button" class="new-tg${newOnly ? " on" : ""}" aria-pressed="${newOnly}">New for 2027 <small>${ps.filter(x => x.p.new && !x.p.released).length}</small></button>` : "");
+    gb.innerHTML = `<select class="grp-sel${groupBy !== "none" ? " on" : ""}" aria-label="Group players"><option value="none">No grouping</option><option value="role">Group by role</option></select>` + (ps.some(x => x.p.new && !x.p.released) ? `<button type="button" class="new-tg${newOnly ? " on" : ""}" aria-pressed="${newOnly}">2027 Auction Buys <small>${ps.filter(x => x.p.new && !x.p.released).length}</small></button>` : "");
     const gs = gb.firstChild; gs.value = groupBy; gs.onchange = () => { groupBy = gs.value; render(); };
     const nt = gb.querySelector(".new-tg"); if (nt) nt.onclick = () => { newOnly = !newOnly; render(); };
     s.appendChild(gb);
