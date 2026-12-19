@@ -56,8 +56,7 @@ window.IPL_ROSTER = {
    "name": "Prashant Veer",
    "team": "CSK",
    "role": "AR",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Dian Forrester",
@@ -151,10 +150,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Spencer Johnson",
-   "team": "CSK",
+   "team": "LSG",
    "role": "BOWL",
-   "country": "au",
-   "released": true
+   "country": "au"
   },
   {
    "name": "Anshul Kamboj",
@@ -243,10 +241,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Abhishek Porel",
-   "team": "DC",
+   "team": "SRH",
    "role": "WK",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Vipraj Nigam",
@@ -262,10 +259,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Nitish Rana",
-   "team": "DC",
+   "team": "CSK",
    "role": "BAT",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Mukesh Kumar",
@@ -301,10 +297,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Dushmantha Chameera",
-   "team": "DC",
+   "team": "LSG",
    "role": "BOWL",
-   "country": "lk",
-   "released": true
+   "country": "lk"
   },
   {
    "name": "Kyle Jamieson",
@@ -349,8 +344,7 @@ window.IPL_ROSTER = {
    "name": "Sahil Parakh",
    "team": "DC",
    "role": "BAT",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Prithvi Shaw",
@@ -452,10 +446,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Shahrukh Khan",
-   "team": "GT",
+   "team": "RCB",
    "role": "BAT",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Kagiso Rabada",
@@ -541,10 +534,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Rachin Ravindra",
-   "team": "KKR",
+   "team": "SRH",
    "role": "AR",
-   "country": "nz",
-   "released": true
+   "country": "nz"
   },
   {
    "name": "Manish Pandey",
@@ -606,8 +598,7 @@ window.IPL_ROSTER = {
    "name": "Rahul Tripathi",
    "team": "KKR",
    "role": "BAT",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Varun Chakravarthy",
@@ -660,9 +651,8 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Daksh Kamra",
-   "team": "KKR",
-   "country": "in",
-   "released": true
+   "team": "CSK",
+   "country": "in"
   },
   {
    "name": "Sunil Narine",
@@ -691,17 +681,15 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Matheesha Pathirana",
-   "team": "KKR",
+   "team": "MI",
    "role": "BOWL",
-   "country": "lk",
-   "released": true
+   "country": "lk"
   },
   {
    "name": "Akash Deep",
-   "team": "KKR",
+   "team": "PBKS",
    "role": "BOWL",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Mustafizur Rahman",
@@ -724,10 +712,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Avesh Khan",
-   "team": "LSG",
+   "team": "CSK",
    "role": "BOWL",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Mohammed Shami",
@@ -750,10 +737,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Anrich Nortje",
-   "team": "LSG",
+   "team": "GT",
    "role": "BOWL",
-   "country": "za",
-   "released": true
+   "country": "za"
   },
   {
    "name": "Shahbaz Ahmed",
@@ -878,8 +864,7 @@ window.IPL_ROSTER = {
   {
    "name": "Krish Bhagat",
    "team": "MI",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Tilak Varma",
@@ -896,10 +881,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Trent Boult",
-   "team": "MI",
+   "team": "PBKS",
    "role": "BOWL",
-   "country": "nz",
-   "released": true
+   "country": "nz"
   },
   {
    "name": "Naman Dhir",
@@ -952,10 +936,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Deepak Chahar",
-   "team": "MI",
+   "team": "LSG",
    "role": "BOWL",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Suryakumar Yadav",
@@ -1132,10 +1115,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Nehal Wadhera",
-   "team": "PBKS",
+   "team": "KKR",
    "role": "BAT",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Prabhsimran Singh",
@@ -1343,10 +1325,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Richard Gleeson",
-   "team": "RCB",
+   "team": "PBKS",
    "role": "BOWL",
-   "country": "gb-eng",
-   "released": true
+   "country": "gb-eng"
   },
   {
    "name": "Vicky Ostwal",
@@ -1400,10 +1381,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Ravi Singh",
-   "team": "RR",
+   "team": "SRH",
    "role": "WK",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Aman Perala",
@@ -1413,10 +1393,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Shimron Hetmyer",
-   "team": "RR",
+   "team": "SRH",
    "role": "BAT",
-   "country": "gy",
-   "released": true
+   "country": "gy"
   },
   {
    "name": "Shubham Dubey",
@@ -1444,9 +1423,8 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Emanjot Chahal",
-   "team": "RR",
-   "country": "in",
-   "released": true
+   "team": "LSG",
+   "country": "in"
   },
   {
    "name": "Ravindra Jadeja",
@@ -1463,10 +1441,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Yudhvir Singh",
-   "team": "RR",
+   "team": "KKR",
    "role": "BOWL",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Adam Milne",
@@ -1527,10 +1504,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Tushar Deshpande",
-   "team": "RR",
+   "team": "CSK",
    "role": "BOWL",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Vignesh Puthur",
@@ -1616,7 +1592,9 @@ window.IPL_ROSTER = {
    "name": "Liam Livingstone",
    "team": "CSK",
    "role": "AR",
-   "country": "gb-eng"
+   "country": "gb-eng",
+   "released": true,
+   "note": "Retired from the IPL (joined the PSL)"
   },
   {
    "name": "Brydon Carse",
@@ -1652,10 +1630,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Jaydev Unadkat",
-   "team": "SRH",
+   "team": "DC",
    "role": "BOWL",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Eshan Malinga",
@@ -1671,10 +1648,9 @@ window.IPL_ROSTER = {
   },
   {
    "name": "Onkar Tarmale",
-   "team": "SRH",
+   "team": "KKR",
    "role": "BOWL",
-   "country": "in",
-   "released": true
+   "country": "in"
   },
   {
    "name": "Sakib Hussain",
@@ -1747,6 +1723,258 @@ window.IPL_ROSTER = {
    "role": "BAT",
    "country": "in",
    "released": true
+  },
+  {
+   "name": "Samant Jakhar",
+   "team": "CSK",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "Nathan Smith",
+   "team": "CSK",
+   "role": "AR",
+   "country": "nz"
+  },
+  {
+   "name": "Rahul Kumar",
+   "team": "MI",
+   "role": "BAT",
+   "country": "in"
+  },
+  {
+   "name": "SDNV Prasad",
+   "team": "MI",
+   "role": "WK",
+   "country": "in"
+  },
+  {
+   "name": "Navpreet Singh",
+   "team": "MI",
+   "role": "BOWL",
+   "country": "in"
+  },
+  {
+   "name": "Jhathavedh Subramanyan",
+   "team": "MI",
+   "role": "BOWL",
+   "country": "in"
+  },
+  {
+   "name": "Divyansh Joshi",
+   "team": "MI",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "Kartik Yadav",
+   "team": "MI",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "Tom Curran",
+   "team": "RCB",
+   "role": "AR",
+   "country": "gb-eng"
+  },
+  {
+   "name": "Manvanth Kumar",
+   "team": "RCB",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "Pratyush Kumar",
+   "team": "RCB",
+   "role": "BOWL",
+   "country": "in"
+  },
+  {
+   "name": "Badal Rawat",
+   "team": "RCB",
+   "role": "BOWL",
+   "country": "in"
+  },
+  {
+   "name": "Ben Stokes",
+   "team": "KKR",
+   "role": "AR",
+   "country": "gb-eng"
+  },
+  {
+   "name": "Dan Lawrence",
+   "team": "KKR",
+   "role": "AR",
+   "country": "gb-eng"
+  },
+  {
+   "name": "Shamar Joseph",
+   "team": "KKR",
+   "role": "BOWL",
+   "country": "wi"
+  },
+  {
+   "name": "Sairaj Patil",
+   "team": "KKR",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "Bailapudi Yeswanth",
+   "team": "SRH",
+   "role": "BOWL",
+   "country": "in"
+  },
+  {
+   "name": "Shai Hope",
+   "team": "SRH",
+   "role": "WK",
+   "country": "wi"
+  },
+  {
+   "name": "Abhilash Shetty",
+   "team": "SRH",
+   "role": "BOWL",
+   "country": "in"
+  },
+  {
+   "name": "James Coles",
+   "team": "RR",
+   "role": "AR",
+   "country": "gb-eng"
+  },
+  {
+   "name": "Vikalp Tiwari",
+   "team": "RR",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "JJ Basson",
+   "team": "RR",
+   "role": "BOWL",
+   "country": "za"
+  },
+  {
+   "name": "Kodimela Himateja",
+   "team": "RR",
+   "role": "BAT",
+   "country": "in"
+  },
+  {
+   "name": "Pukhraj Mann",
+   "team": "RR",
+   "role": "BAT",
+   "country": "in"
+  },
+  {
+   "name": "Sonny Baker",
+   "team": "DC",
+   "role": "BOWL",
+   "country": "gb-eng"
+  },
+  {
+   "name": "Paul Walter",
+   "team": "DC",
+   "role": "BAT",
+   "country": "gb-eng"
+  },
+  {
+   "name": "Mahli Beardman",
+   "team": "DC",
+   "role": "BOWL",
+   "country": "au"
+  },
+  {
+   "name": "Sukhdeep Singh Bajwa",
+   "team": "DC",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "Ashwin Hebbar",
+   "team": "DC",
+   "role": "BAT",
+   "country": "in"
+  },
+  {
+   "name": "Vivek Shelar",
+   "team": "DC",
+   "role": "BOWL",
+   "country": "in"
+  },
+  {
+   "name": "Aryaman Singh",
+   "team": "DC",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "Nikhil Chaudhary",
+   "team": "PBKS",
+   "role": "AR",
+   "country": "au"
+  },
+  {
+   "name": "Tejasvi Dahiya",
+   "team": "PBKS",
+   "role": "WK",
+   "country": "in"
+  },
+  {
+   "name": "Kartik Chadha",
+   "team": "PBKS",
+   "role": "BOWL",
+   "country": "in"
+  },
+  {
+   "name": "Aman Khan",
+   "team": "PBKS",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "Siddharth Joon",
+   "team": "LSG",
+   "role": "WK",
+   "country": "in"
+  },
+  {
+   "name": "Uday Saharan",
+   "team": "LSG",
+   "role": "BAT",
+   "country": "in"
+  },
+  {
+   "name": "Raj Limbani",
+   "team": "LSG",
+   "role": "BOWL",
+   "country": "in"
+  },
+  {
+   "name": "Rohan Rana",
+   "team": "LSG",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "Md Kounain Quraishi",
+   "team": "GT",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "Yash Rathod",
+   "team": "GT",
+   "role": "AR",
+   "country": "in"
+  },
+  {
+   "name": "Nahid Rana",
+   "team": "RR",
+   "role": "BOWL",
+   "country": "bd"
   }
  ],
  "colors": {

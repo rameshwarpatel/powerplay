@@ -278,7 +278,7 @@ function renderReleased(q, main) {
   const all = R.players.filter(p => p.released), shown = all.filter(p => pMatch(p, q));
   const played = all.filter(p => L.stats[p.name]).length;
   const head = document.createElement("div"); head.className = "rel-head";
-  head.innerHTML = `<h2>Released players</h2><p>${all.length} players were released or retired ahead of the IPL 2027 auction (16 December, Goa). Cards show their ${esc(LSEASON)} season, ${played} of them played, grouped by the team that let them go. Tap a card for recent matches.</p>`;
+  head.innerHTML = `<h2>Released players</h2><p>${all.length} players were released or retired around the IPL 2027 auction (16 December, Goa). Cards show their ${esc(LSEASON)} season, ${played} of them played, grouped by the team that let them go. Tap a card for recent matches.</p>`;
   main.appendChild(head);
   Object.entries(R.teams).forEach(([c, n]) => {
     const ps = shown.filter(p => p.team === c);
@@ -311,7 +311,7 @@ function renderAuction(main) {
   const tick = () => {
     if (!document.body.contains(cd)) { clearInterval(window.__auT); return; }
     const s = Math.floor((dt - Date.now()) / 1000);
-    if (s <= 0) { cd.innerHTML = '<div class="au-live">Auction day</div>'; clearInterval(window.__auT); return; }
+    if (s <= 0) { cd.innerHTML = `<div class="au-live">${s < -43200 ? "Auction completed" : "Auction day"}</div>`; clearInterval(window.__auT); return; }
     const v = [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60];
     const digits = v.map(n => String(n).padStart(2, "0")).join("");
     [...digits].forEach((ch, k) => { const t = tiles[k]; if (t.textContent !== ch) { t.textContent = ch; t.classList.remove("flip"); void t.offsetWidth; t.classList.add("flip"); } });
@@ -320,7 +320,7 @@ function renderAuction(main) {
   const sl = [...rows].sort(([, x], [, y]) => y.purse - x.purse);
   const seg = (c, held) => `<div class="au-seg" title="${held} of ${A.squadMax} filled">` + Array.from({length: A.squadMax}, (_, i) => `<i class="${i < held ? "f" : ""}"></i>`).join("") + "</div>";
   const tb = document.createElement("div"); tb.className = "au-tb";
-  tb.innerHTML = `<h3>Money left and squad slots</h3><p class="au-as">As of ${esc(A.asof)}</p><div class="au-scroll"><table><thead><tr><th>Team</th><th>Money left</th><th>Open slots</th><th class="au-sg">Squad of ${A.squadMax}</th><th>Overseas open</th></tr></thead><tbody>` +
+  tb.innerHTML = `<h3>Money left and squad slots after the auction</h3><p class="au-as">As of ${esc(A.asof)}</p><div class="au-scroll"><table><thead><tr><th>Team</th><th>Money left</th><th>Open slots</th><th class="au-sg">Squad of ${A.squadMax}</th><th>Overseas open</th></tr></thead><tbody>` +
     sl.map(([c, t]) => { const col = (R.colors || {})[c] || "#1d4ea2", held = A.squadMax - t.slots;
       return `<tr style="--c:${col}"><th scope="row"><span class="au-dot"></span>${esc(R.teams[c] || c)}</th><td class="au-money"><span style="--c:${col};--ink:${ink(col)}">₹${t.purse.toFixed(2)} Cr</span></td><td class="au-open">${t.slots}</td><td class="au-sg">${seg(c, held)}</td><td class="au-open">${t.os}</td></tr>`; }).join("") +
     `</tbody><tfoot><tr><th scope="row">All teams</th><td class="au-money"><span class="tot">₹${tot.p.toFixed(2)} Cr</span></td><td class="au-open">${tot.s}</td><td class="au-sg"></td><td class="au-open">${tot.o}</td></tr></tfoot></table></div>`;
@@ -335,7 +335,7 @@ function renderAuction(main) {
     const byC = {}; ovs.forEach(r => { byC[r[4]] = (byC[r[4]] || 0) + 1; });
     const young = rows.reduce((a, r) => r[6] < a[6] ? r : a), old = rows.reduce((a, r) => r[6] > a[6] ? r : a);
     const fl = document.createElement("div"); fl.className = "au-tb au-rg au-fl";
-    fl.innerHTML = `<h3>Final auction list</h3><p class="au-as">${rows.length} players in ${new Set(rows.map(r => r[1])).size} sets for ${A.teams ? Object.values(A.teams).reduce((t, x) => t + x.slots, 0) : 66} slots (official IPL list, ${esc(AL.asof)})</p>` +
+    fl.innerHTML = `<h3>Final auction list</h3><p class="au-as">${rows.length} players in ${new Set(rows.map(r => r[1])).size} sets for ${A.slotsAtStart || 66} slots (official IPL list, ${esc(AL.asof)})</p>` +
       `<div class="rg-sum"><div><b>${ind.length}</b><span>Indian<small>${cnt(ind, r => r[16] === "C")} capped · ${cnt(ind, r => r[16] === "U")} uncapped</small></span></div>` +
       `<div><b>${ovs.length}</b><span>Overseas<small>${cnt(ovs, r => r[16] === "C")} capped · ${cnt(ovs, r => r[16] === "U")} uncapped · ${cnt(ovs, r => r[16] === "A")} associate</small></span></div>` +
       `<div><b>${byBase[200] || 0}</b><span>At ₹2 cr<small>top base price</small></span></div></div>` +
