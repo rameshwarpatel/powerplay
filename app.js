@@ -346,12 +346,13 @@ function renderAuction(main) {
     main.appendChild(fl);
     // every set, with filters
     const SN = {BA: "Capped batters", AL: "Capped all-rounders", WK: "Capped wicketkeepers", FA: "Capped fast bowlers", SP: "Capped spinners", UBA: "Uncapped batters", UAL: "Uncapped all-rounders", UWK: "Uncapped wicketkeepers", UFA: "Uncapped fast bowlers", USP: "Uncapped spinners"};
-    const sets = []; rows.forEach(r => { let s = sets[sets.length - 1]; if (!s || s.n !== r[1]) { s = {n: r[1], code: r[2], rows: []}; sets.push(s); } s.rows.push(r); });
-    const teams = [...new Set(rows.map(r => r[14]).filter(Boolean))].sort();
+    const SOLD = new Set(AL.sold || []), unsoldRows = rows.filter(r => !SOLD.has(r[3]));
+    const sets = []; unsoldRows.forEach(r => { let s = sets[sets.length - 1]; if (!s || s.n !== r[1]) { s = {n: r[1], code: r[2], rows: []}; sets.push(s); } s.rows.push(r); });
+    const teams = [...new Set(unsoldRows.map(r => r[14]).filter(Boolean))].sort();
     const ex = document.createElement("div"); ex.className = "au-tb au-rg au-sets";
-    ex.innerHTML = `<h3>Auction sets</h3><p class="au-as">Players come up set by set, in this order. Tap a set to open it.</p>` +
+    ex.innerHTML = `<h3>Unsold players</h3><p class="au-as">${unsoldRows.length} players from the auction list went unsold, in their original sets. Tap a set to open it.</p>` +
       `<div class="sl-f"><input type="search" class="sl-q" placeholder="Find a player" aria-label="Find a player in the auction list">` +
-      `<select class="sl-c" aria-label="Country"><option value="">All countries</option>${[...new Set(rows.map(r => r[4]))].sort((a, b) => (CNAME[a] || a).localeCompare(CNAME[b] || b)).map(c => `<option value="${c}">${esc(CNAME[c] || c)}</option>`).join("")}</select>` +
+      `<select class="sl-c" aria-label="Country"><option value="">All countries</option>${[...new Set(unsoldRows.map(r => r[4]))].sort((a, b) => (CNAME[a] || a).localeCompare(CNAME[b] || b)).map(c => `<option value="${c}">${esc(CNAME[c] || c)}</option>`).join("")}</select>` +
       `<select class="sl-t26" aria-label="2026 team"><option value="">Any 2026 team</option><option value="-">No 2026 team</option>${teams.map(t => `<option value="${t}">${t}</option>`).join("")}</select>` +
       `<select class="sl-r" aria-label="Role"><option value="">All roles</option><option value="BAT">Batters</option><option value="WK">Wicketkeepers</option><option value="AR">All-rounders</option><option value="BOWL">Bowlers</option></select></div>` +
       `<div class="sl-list"></div>`;
@@ -430,6 +431,22 @@ function render() {
     const hero = document.createElement("div"); hero.className = "hero";
     hero.innerHTML = `<img src="assets/final.jpeg" alt="IPL 2026 champions celebrating on the field" onerror="this.parentNode.remove()"><div class="hero-txt"><small>IPL 2026 final</small><h2>Champions</h2><p>Royal Challengers Bengaluru lift the trophy</p></div><span class="credit">Photo: BCCI</span>`;
     main.appendChild(hero);
+    const IPL_START = new Date("2027-03-27T19:00:00+05:30");
+    const ck = document.createElement("div"); ck.className = "au-hero ipl-clock";
+    ck.innerHTML = `<div class="au-d"><small>IPL 2027 starts in</small><b>27 March 2027</b><span>7:00 PM IST</span></div><div class="au-cd" id="hm-cd" aria-live="off"></div>`;
+    main.appendChild(ck);
+    const hcd = ck.querySelector("#hm-cd");
+    hcd.innerHTML = ["Days", "Hours", "Mins", "Secs"].map(l => `<div class="fl-g"><span class="fl-l">${l}</span><span class="fl-t"><i class="fl-d">0</i><i class="fl-d">0</i></span></div>`).join('<span class="fl-c">:</span>');
+    const htiles = [...hcd.querySelectorAll(".fl-d")];
+    const htick = () => {
+      if (!document.body.contains(hcd)) { clearInterval(window.__hmT); return; }
+      const t = Math.floor((IPL_START - Date.now()) / 1000);
+      if (t <= 0) { hcd.innerHTML = '<div class="au-live">IPL 2027 is under way</div>'; clearInterval(window.__hmT); return; }
+      const v = [Math.floor(t / 86400), Math.floor(t % 86400 / 3600), Math.floor(t % 3600 / 60), t % 60];
+      const digits = v.map(n => String(n).padStart(2, "0")).join("");
+      [...digits].forEach((ch, k) => { const e = htiles[k]; if (e.textContent !== ch) { e.textContent = ch; e.classList.remove("flip"); void e.offsetWidth; e.classList.add("flip"); } });
+    };
+    clearInterval(window.__hmT); htick(); window.__hmT = setInterval(htick, 1000);
     const cta = document.createElement("button"); cta.className = "cta";
     cta.innerHTML = `<span class="cta-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></span><span class="cta-t"><b>Build your playing XII</b><small>Pick 11 + an Impact Player from any squad. Drag and drop, with IPL overseas rules checked for you.</small></span><span class="cta-go"><span>Start </span>→</span>`;
     cta.onclick = () => { team = "BUILD"; render(); window.scrollTo(0, 0); };
