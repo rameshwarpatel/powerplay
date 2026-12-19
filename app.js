@@ -1,7 +1,7 @@
 const R = window.IPL_ROSTER, F = window.IPL_FORM || {}, META = window.IPL_FORM_META || {}, L = window.IPL_LAST || {season: "", stats: {}, matches: {}};
 const ink = hex => { const [r,g,b] = [1,3,5].map(i => parseInt(hex.slice(i,i+2),16)/255);
   return (0.2126*r + 0.7152*g + 0.0722*b) > 0.6 ? "#1a2233" : "#fff"; };
-let team = "HOME", fmt = "ALL", sortBy = "bat", groupBy = "none";
+let team = "HOME", fmt = "ALL", sortBy = "bat", groupBy = "none", newOnly = false;
 const RORD = ["BAT", "WK", "AR", "BOWL"], RGRP = {BAT: "Batters", WK: "Wicket-keepers", AR: "All-rounders", BOWL: "Bowlers", "": "Role not set"};
 const rord = p => { const i = RORD.indexOf(p.role); return i < 0 ? 4 : i; };
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -55,6 +55,7 @@ const alName = s => String(s).toLowerCase().replace(/[^a-z]/g, "");
 const nmLink = p => `<a class="nm-l${p.released ? " rel" : ""}" target="_blank" rel="noopener noreferrer" title="Search for ${esc(p.name)}" onclick="event.stopPropagation()" href="${ciUrl(p.name)}">${esc(p.name)}</a>`;
 const flag = c => c ? `<img class="flag" src="assets/flags/${c}.svg" alt="${CNAME[c] || c}" title="${CNAME[c] || c}" onerror="this.remove()">` : "";
 const capBadge = p => p.captain ? '<span class="cap" title="Captain">C</span>' : "";
+const newBadge = p => p.new && !p.released ? `<span class="nw" title="${p.new === "trade" ? "Joined by trade for IPL 2027" : "Bought at the IPL 2027 auction"}">NEW</span>` : "";
 const roleBadge = r => ROLE[r] ? `<span class="role" title="${ROLE[r][0]}">${ROLE[r][1].map(k => ICON[k]).join("")}</span>` : "";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const latestMatch = () => { let d = ""; Object.values(F).forEach(p => ["bat", "bowl"].forEach(k => (p[k] || []).forEach(i => { if (i.date && i.date > d) d = i.date; }))); return d.slice(0, 10); };
@@ -491,7 +492,7 @@ function render() {
       const hd = groupBy === "role" && (idx === 0 || rord(ps[idx - 1].p) !== rord(p)) ? `<h3 class="grp">${RGRP[p.role || ""] || RGRP[""]} <small>${ps.filter(x => rord(x.p) === rord(p)).length}</small></h3>` : "";
       const stale = last && META.since && last.date < META.since;
       return hd + `<article class="card${stale ? " stale" : ""}" tabindex="0" data-n="${esc(p.name)}">` +
-        `<div class="top"><span class="av">${esc(ini)}${photo(p.name)}</span><div class="who"><b class="nm">${nmLink(p)}${capBadge(p)}${potmBadge(p.name)}</b><span class="meta">${flag(p.country)}${roleBadge(p.role)}` +
+        `<div class="top"><span class="av">${esc(ini)}${photo(p.name)}</span><div class="who"><b class="nm">${nmLink(p)}${capBadge(p)}${newBadge(p)}${potmBadge(p.name)}</b><span class="meta">${flag(p.country)}${roleBadge(p.role)}` +
         `<small>${last ? "Last played " + esc(last.date) + (stale ? ' · <span class="old">not recent</span>' : "") : "No matches found"}${p.released ? ' · <span class="rl">' + esc(p.note || "released") + "</span>" : p.withdrawn ? ' · <span class="wd">withdrawn</span>' : ""}</small></span></div>` +
         `<div class="avg"><b class="${bowler ? bowlAvgTier(stat) : batAvgTier(stat)}">${stat == null ? "–" : stat.toFixed(1)}</b><small>${bowler ? "bowl avg" : "bat avg"}</small></div></div>` +
         (!last ? `<div class="nodata"><b>No matches recorded</b><span>Form will appear here once they play.</span></div>`
@@ -506,10 +507,11 @@ function render() {
     const cur = ps.filter(x => !x.p.released), rel = ps.filter(x => x.p.released);
     if (team === c) { const ti = teamInfo(c); if (ti) s.appendChild(ti); }
     const gb = document.createElement("div"); gb.className = "grp-bar";
-    gb.innerHTML = `<select class="grp-sel${groupBy !== "none" ? " on" : ""}" aria-label="Group players"><option value="none">No grouping</option><option value="role">Group by role</option></select>`;
+    gb.innerHTML = `<select class="grp-sel${groupBy !== "none" ? " on" : ""}" aria-label="Group players"><option value="none">No grouping</option><option value="role">Group by role</option></select>` + (ps.some(x => x.p.new && !x.p.released) ? `<button type="button" class="new-tg${newOnly ? " on" : ""}" aria-pressed="${newOnly}">New for 2027 <small>${ps.filter(x => x.p.new && !x.p.released).length}</small></button>` : "");
     const gs = gb.firstChild; gs.value = groupBy; gs.onchange = () => { groupBy = gs.value; render(); };
+    const nt = gb.querySelector(".new-tg"); if (nt) nt.onclick = () => { newOnly = !newOnly; render(); };
     s.appendChild(gb);
-    s.appendChild(mkGrid(cur));
+    s.appendChild(mkGrid(newOnly ? cur.filter(x => x.p.new) : cur));
     if (rel.length) {
       const d = document.createElement("details"); d.className = "rel"; d.open = !!q;
       d.innerHTML = `<summary>Released ahead of the 2027 auction <small>${rel.length}</small></summary>`;
