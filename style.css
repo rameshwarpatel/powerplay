@@ -1164,3 +1164,26 @@ html[data-theme="light"] .cap{box-shadow:0 0 0 2px #1a1200,0 0 0 3.5px #ffb300,0
 .new-tg small{opacity:.7;margin-left:4px}
 .new-tg.on{background:#e0344b;border-color:#e0344b;color:#fff}
 .grp-bar{display:flex;align-items:center;flex-wrap:wrap}
+
+/* Mobile polish */
+@media(max-width:600px){
+  #sub{display:none}
+  header{padding:10px 16px 8px}
+  h1{font-size:22px;line-height:28px}
+  #lastup{font-size:12px}
+  #pin{padding-top:6px}
+  #pin nav#tabs{gap:4px;padding:4px 0 6px}
+  #pin nav#tabs .tg{gap:6px;padding:1px 0}
+  #pin nav#tabs button{padding-top:6px;padding-bottom:6px}
+  .au-hero.ipl-clock{padding:16px 14px}
+  .ipl-clock .au-d b{font-size:22px}
+}
+@media(pointer:coarse){
+  .nm-l{display:inline-block;padding:7px 0;margin:-7px 0}
+  .h2-col{min-width:44px;min-height:44px}
+  .grp-sel,.new-tg{min-height:44px}
+  #pin nav#tabs button{min-height:38px}
+  .back{min-height:44px}
+  html{-webkit-text-size-adjust:100%}
+  input,select{font-size:16px}
+}
