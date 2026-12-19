@@ -1,29 +1,26 @@
-// Auction purse and squad slots after the IPL 2027 retention deadline (17 Nov 2026).
+// Auction purse and squad slots after the IPL 2027 mini-auction (16 Dec 2026).
 // Sources: the official IPL site's Team Purses panel (MI Rs 30.25 crore, kept as supplied) plus news roundups for the other nine. Auction start time (11:00 AM IST, ITC Grand Goa) is from the IPL's 18 Nov announcement.
 // Edit this file after trades or the auction.
 // purse = crore rupees left; slots = open squad places (max squad 25); os = open overseas places.
 window.IPL_AUCTION = {
-  asof: "14 Dec 2026 (trading closed 9 Dec and reopens 17 Dec)",
+  asof: "18 Dec 2026, after the 16 Dec auction (68 players sold for ₹223.25 cr)",
   auction: "16 December 2026, ITC Grand Goa · 11:00 AM IST",
-  // countdown target: the IPL confirmed a start of 11:00 AM IST on 16 Dec 2026 (05:30 UTC) at ITC Grand Goa.
+  // the auction has happened; the date is kept for the header card.
   when: "2026-12-16T05:30:00Z",
-  purseCap: 130, squadMax: 25,
-  // Not confirmed by the BCCI as of 14 Dec: shown as notes only, not added to the purses above.
-  pending: [
-    "Punjab Kings: ₹24.60 cr if the BCCI restores Marco Jansen's ₹7 cr (Jansen retired; rival franchises have objected).",
-    "Lucknow Super Giants: ₹50.85 cr if the IPL restores Mitchell Marsh's ₹3.4 cr (Marsh has withdrawn from IPL 2027)."
-  ],
+  purseCap: 130, squadMax: 25, slotsAtStart: 66,
+  pending: [],
+  // Final purses and open places after the auction (Yahoo, CricketVoices and CricketDream agree). MI still has 1 place.
   teams: {
-    LSG:  {purse: 47.45, slots: 7, os: 3},
-    KKR:  {purse: 41.65, slots: 8, os: 3},
-    SRH:  {purse: 40.15, slots: 7, os: 3},
-    DC:   {purse: 39.50, slots: 9, os: 4},
-    MI:   {purse: 30.25, slots: 9, os: 2},
-    CSK:  {purse: 28.05, slots: 6, os: 2},
-    RR:   {purse: 27.05, slots: 6, os: 3},
-    PBKS: {purse: 17.60, slots: 6, os: 2},
-    RCB:  {purse: 14.15, slots: 5, os: 1},
-    GT:   {purse: 9.05,  slots: 3, os: 2}
+    CSK:  {purse: 19.35, slots: 0, os: 0},
+    LSG:  {purse: 16.80, slots: 0, os: 0},
+    PBKS: {purse: 11.95, slots: 0, os: 0},
+    SRH:  {purse: 10.60, slots: 0, os: 0},
+    KKR:  {purse: 10.25, slots: 0, os: 0},
+    RCB:  {purse: 9.65,  slots: 0, os: 0},
+    GT:   {purse: 5.25,  slots: 0, os: 0},
+    DC:   {purse: 2.70,  slots: 0, os: 0},
+    RR:   {purse: 1.35,  slots: 0, os: 0},
+    MI:   {purse: 0.15,  slots: 1, os: 1}
   }
 };
 

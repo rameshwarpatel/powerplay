@@ -1,7 +1,7 @@
 const R = window.IPL_ROSTER, F = window.IPL_FORM || {}, META = window.IPL_FORM_META || {}, L = window.IPL_LAST || {season: "", stats: {}, matches: {}};
 const ink = hex => { const [r,g,b] = [1,3,5].map(i => parseInt(hex.slice(i,i+2),16)/255);
   return (0.2126*r + 0.7152*g + 0.0722*b) > 0.6 ? "#1a2233" : "#fff"; };
-let team = "HOME", fmt = "ALL", sortBy = "bat", groupBy = "none";
+let team = "HOME", fmt = "ALL", sortBy = "bat", groupBy = "none", newOnly = false;
 const RORD = ["BAT", "WK", "AR", "BOWL"], RGRP = {BAT: "Batters", WK: "Wicket-keepers", AR: "All-rounders", BOWL: "Bowlers", "": "Role not set"};
 const rord = p => { const i = RORD.indexOf(p.role); return i < 0 ? 4 : i; };
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -55,6 +55,7 @@ const alName = s => String(s).toLowerCase().replace(/[^a-z]/g, "");
 const nmLink = p => `<a class="nm-l${p.released ? " rel" : ""}" target="_blank" rel="noopener noreferrer" title="Search for ${esc(p.name)}" onclick="event.stopPropagation()" href="${ciUrl(p.name)}">${esc(p.name)}</a>`;
 const flag = c => c ? `<img class="flag" src="assets/flags/${c}.svg" alt="${CNAME[c] || c}" title="${CNAME[c] || c}" onerror="this.remove()">` : "";
 const capBadge = p => p.captain ? '<span class="cap" title="Captain">C</span>' : "";
+const newBadge = p => p.new && !p.released ? `<span class="nw" title="${p.new === "trade" ? "Joined by trade for IPL 2027" : "Bought at the IPL 2027 auction"}">NEW</span>` : "";
 const roleBadge = r => ROLE[r] ? `<span class="role" title="${ROLE[r][0]}">${ROLE[r][1].map(k => ICON[k]).join("")}</span>` : "";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const latestMatch = () => { let d = ""; Object.values(F).forEach(p => ["bat", "bowl"].forEach(k => (p[k] || []).forEach(i => { if (i.date && i.date > d) d = i.date; }))); return d.slice(0, 10); };
@@ -278,7 +279,7 @@ function renderReleased(q, main) {
   const all = R.players.filter(p => p.released), shown = all.filter(p => pMatch(p, q));
   const played = all.filter(p => L.stats[p.name]).length;
   const head = document.createElement("div"); head.className = "rel-head";
-  head.innerHTML = `<h2>Released players</h2><p>${all.length} players were released or retired ahead of the IPL 2027 auction (16 December, Goa). Cards show their ${esc(LSEASON)} season, ${played} of them played, grouped by the team that let them go. Tap a card for recent matches.</p>`;
+  head.innerHTML = `<h2>Released players</h2><p>${all.length} players were released or retired around the IPL 2027 auction (16 December, Goa). Cards show their ${esc(LSEASON)} season, ${played} of them played, grouped by the team that let them go. Tap a card for recent matches.</p>`;
   main.appendChild(head);
   Object.entries(R.teams).forEach(([c, n]) => {
     const ps = shown.filter(p => p.team === c);
@@ -311,7 +312,7 @@ function renderAuction(main) {
   const tick = () => {
     if (!document.body.contains(cd)) { clearInterval(window.__auT); return; }
     const s = Math.floor((dt - Date.now()) / 1000);
-    if (s <= 0) { cd.innerHTML = '<div class="au-live">Auction day</div>'; clearInterval(window.__auT); return; }
+    if (s <= 0) { cd.innerHTML = `<div class="au-live">${s < -43200 ? "Auction completed" : "Auction day"}</div>`; clearInterval(window.__auT); return; }
     const v = [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60];
     const digits = v.map(n => String(n).padStart(2, "0")).join("");
     [...digits].forEach((ch, k) => { const t = tiles[k]; if (t.textContent !== ch) { t.textContent = ch; t.classList.remove("flip"); void t.offsetWidth; t.classList.add("flip"); } });
@@ -320,7 +321,7 @@ function renderAuction(main) {
   const sl = [...rows].sort(([, x], [, y]) => y.purse - x.purse);
   const seg = (c, held) => `<div class="au-seg" title="${held} of ${A.squadMax} filled">` + Array.from({length: A.squadMax}, (_, i) => `<i class="${i < held ? "f" : ""}"></i>`).join("") + "</div>";
   const tb = document.createElement("div"); tb.className = "au-tb";
-  tb.innerHTML = `<h3>Money left and squad slots</h3><p class="au-as">As of ${esc(A.asof)}</p><div class="au-scroll"><table><thead><tr><th>Team</th><th>Money left</th><th>Open slots</th><th class="au-sg">Squad of ${A.squadMax}</th><th>Overseas open</th></tr></thead><tbody>` +
+  tb.innerHTML = `<h3>Money left and squad slots after the auction</h3><p class="au-as">As of ${esc(A.asof)}</p><div class="au-scroll"><table><thead><tr><th>Team</th><th>Money left</th><th>Open slots</th><th class="au-sg">Squad of ${A.squadMax}</th><th>Overseas open</th></tr></thead><tbody>` +
     sl.map(([c, t]) => { const col = (R.colors || {})[c] || "#1d4ea2", held = A.squadMax - t.slots;
       return `<tr style="--c:${col}"><th scope="row"><span class="au-dot"></span>${esc(R.teams[c] || c)}</th><td class="au-money"><span style="--c:${col};--ink:${ink(col)}">₹${t.purse.toFixed(2)} Cr</span></td><td class="au-open">${t.slots}</td><td class="au-sg">${seg(c, held)}</td><td class="au-open">${t.os}</td></tr>`; }).join("") +
     `</tbody><tfoot><tr><th scope="row">All teams</th><td class="au-money"><span class="tot">₹${tot.p.toFixed(2)} Cr</span></td><td class="au-open">${tot.s}</td><td class="au-sg"></td><td class="au-open">${tot.o}</td></tr></tfoot></table></div>`;
@@ -335,7 +336,7 @@ function renderAuction(main) {
     const byC = {}; ovs.forEach(r => { byC[r[4]] = (byC[r[4]] || 0) + 1; });
     const young = rows.reduce((a, r) => r[6] < a[6] ? r : a), old = rows.reduce((a, r) => r[6] > a[6] ? r : a);
     const fl = document.createElement("div"); fl.className = "au-tb au-rg au-fl";
-    fl.innerHTML = `<h3>Final auction list</h3><p class="au-as">${rows.length} players in ${new Set(rows.map(r => r[1])).size} sets for ${A.teams ? Object.values(A.teams).reduce((t, x) => t + x.slots, 0) : 66} slots (official IPL list, ${esc(AL.asof)})</p>` +
+    fl.innerHTML = `<h3>Final auction list</h3><p class="au-as">${rows.length} players in ${new Set(rows.map(r => r[1])).size} sets for ${A.slotsAtStart || 66} slots (official IPL list, ${esc(AL.asof)})</p>` +
       `<div class="rg-sum"><div><b>${ind.length}</b><span>Indian<small>${cnt(ind, r => r[16] === "C")} capped · ${cnt(ind, r => r[16] === "U")} uncapped</small></span></div>` +
       `<div><b>${ovs.length}</b><span>Overseas<small>${cnt(ovs, r => r[16] === "C")} capped · ${cnt(ovs, r => r[16] === "U")} uncapped · ${cnt(ovs, r => r[16] === "A")} associate</small></span></div>` +
       `<div><b>${byBase[200] || 0}</b><span>At ₹2 cr<small>top base price</small></span></div></div>` +
@@ -345,12 +346,13 @@ function renderAuction(main) {
     main.appendChild(fl);
     // every set, with filters
     const SN = {BA: "Capped batters", AL: "Capped all-rounders", WK: "Capped wicketkeepers", FA: "Capped fast bowlers", SP: "Capped spinners", UBA: "Uncapped batters", UAL: "Uncapped all-rounders", UWK: "Uncapped wicketkeepers", UFA: "Uncapped fast bowlers", USP: "Uncapped spinners"};
-    const sets = []; rows.forEach(r => { let s = sets[sets.length - 1]; if (!s || s.n !== r[1]) { s = {n: r[1], code: r[2], rows: []}; sets.push(s); } s.rows.push(r); });
-    const teams = [...new Set(rows.map(r => r[14]).filter(Boolean))].sort();
+    const SOLD = new Set(AL.sold || []), unsoldRows = rows.filter(r => !SOLD.has(r[3]));
+    const sets = []; unsoldRows.forEach(r => { let s = sets[sets.length - 1]; if (!s || s.n !== r[1]) { s = {n: r[1], code: r[2], rows: []}; sets.push(s); } s.rows.push(r); });
+    const teams = [...new Set(unsoldRows.map(r => r[14]).filter(Boolean))].sort();
     const ex = document.createElement("div"); ex.className = "au-tb au-rg au-sets";
-    ex.innerHTML = `<h3>Auction sets</h3><p class="au-as">Players come up set by set, in this order. Tap a set to open it.</p>` +
+    ex.innerHTML = `<h3>Unsold players</h3><p class="au-as">${unsoldRows.length} players from the auction list went unsold, in their original sets. Tap a set to open it.</p>` +
       `<div class="sl-f"><input type="search" class="sl-q" placeholder="Find a player" aria-label="Find a player in the auction list">` +
-      `<select class="sl-c" aria-label="Country"><option value="">All countries</option>${[...new Set(rows.map(r => r[4]))].sort((a, b) => (CNAME[a] || a).localeCompare(CNAME[b] || b)).map(c => `<option value="${c}">${esc(CNAME[c] || c)}</option>`).join("")}</select>` +
+      `<select class="sl-c" aria-label="Country"><option value="">All countries</option>${[...new Set(unsoldRows.map(r => r[4]))].sort((a, b) => (CNAME[a] || a).localeCompare(CNAME[b] || b)).map(c => `<option value="${c}">${esc(CNAME[c] || c)}</option>`).join("")}</select>` +
       `<select class="sl-t26" aria-label="2026 team"><option value="">Any 2026 team</option><option value="-">No 2026 team</option>${teams.map(t => `<option value="${t}">${t}</option>`).join("")}</select>` +
       `<select class="sl-r" aria-label="Role"><option value="">All roles</option><option value="BAT">Batters</option><option value="WK">Wicketkeepers</option><option value="AR">All-rounders</option><option value="BOWL">Bowlers</option></select></div>` +
       `<div class="sl-list"></div>`;
@@ -429,6 +431,22 @@ function render() {
     const hero = document.createElement("div"); hero.className = "hero";
     hero.innerHTML = `<img src="assets/final.jpeg" alt="IPL 2026 champions celebrating on the field" onerror="this.parentNode.remove()"><div class="hero-txt"><small>IPL 2026 final</small><h2>Champions</h2><p>Royal Challengers Bengaluru lift the trophy</p></div><span class="credit">Photo: BCCI</span>`;
     main.appendChild(hero);
+    const IPL_START = new Date("2027-03-27T19:00:00+05:30");
+    const ck = document.createElement("div"); ck.className = "au-hero ipl-clock";
+    ck.innerHTML = `<div class="au-d"><small>IPL 2027 starts in</small><b>27 March 2027</b><span>7:00 PM IST</span></div><div class="au-cd" id="hm-cd" aria-live="off"></div>`;
+    main.appendChild(ck);
+    const hcd = ck.querySelector("#hm-cd");
+    hcd.innerHTML = ["Days", "Hours", "Mins", "Secs"].map(l => `<div class="fl-g"><span class="fl-l">${l}</span><span class="fl-t"><i class="fl-d">0</i><i class="fl-d">0</i></span></div>`).join('<span class="fl-c">:</span>');
+    const htiles = [...hcd.querySelectorAll(".fl-d")];
+    const htick = () => {
+      if (!document.body.contains(hcd)) { clearInterval(window.__hmT); return; }
+      const t = Math.floor((IPL_START - Date.now()) / 1000);
+      if (t <= 0) { hcd.innerHTML = '<div class="au-live">IPL 2027 is under way</div>'; clearInterval(window.__hmT); return; }
+      const v = [Math.floor(t / 86400), Math.floor(t % 86400 / 3600), Math.floor(t % 3600 / 60), t % 60];
+      const digits = v.map(n => String(n).padStart(2, "0")).join("");
+      [...digits].forEach((ch, k) => { const e = htiles[k]; if (e.textContent !== ch) { e.textContent = ch; e.classList.remove("flip"); void e.offsetWidth; e.classList.add("flip"); } });
+    };
+    clearInterval(window.__hmT); htick(); window.__hmT = setInterval(htick, 1000);
     const cta = document.createElement("button"); cta.className = "cta";
     cta.innerHTML = `<span class="cta-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></span><span class="cta-t"><b>Build your playing XII</b><small>Pick 11 + an Impact Player from any squad. Drag and drop, with IPL overseas rules checked for you.</small></span><span class="cta-go"><span>Start </span>→</span>`;
     cta.onclick = () => { team = "BUILD"; render(); window.scrollTo(0, 0); };
@@ -491,7 +509,7 @@ function render() {
       const hd = groupBy === "role" && (idx === 0 || rord(ps[idx - 1].p) !== rord(p)) ? `<h3 class="grp">${RGRP[p.role || ""] || RGRP[""]} <small>${ps.filter(x => rord(x.p) === rord(p)).length}</small></h3>` : "";
       const stale = last && META.since && last.date < META.since;
       return hd + `<article class="card${stale ? " stale" : ""}" tabindex="0" data-n="${esc(p.name)}">` +
-        `<div class="top"><span class="av">${esc(ini)}${photo(p.name)}</span><div class="who"><b class="nm">${nmLink(p)}${capBadge(p)}${potmBadge(p.name)}</b><span class="meta">${flag(p.country)}${roleBadge(p.role)}` +
+        `<div class="top"><span class="av">${esc(ini)}${photo(p.name)}</span><div class="who"><b class="nm">${nmLink(p)}${capBadge(p)}${newBadge(p)}${potmBadge(p.name)}</b><span class="meta">${flag(p.country)}${roleBadge(p.role)}` +
         `<small>${last ? "Last played " + esc(last.date) + (stale ? ' · <span class="old">not recent</span>' : "") : "No matches found"}${p.released ? ' · <span class="rl">' + esc(p.note || "released") + "</span>" : p.withdrawn ? ' · <span class="wd">withdrawn</span>' : ""}</small></span></div>` +
         `<div class="avg"><b class="${bowler ? bowlAvgTier(stat) : batAvgTier(stat)}">${stat == null ? "–" : stat.toFixed(1)}</b><small>${bowler ? "bowl avg" : "bat avg"}</small></div></div>` +
         (!last ? `<div class="nodata"><b>No matches recorded</b><span>Form will appear here once they play.</span></div>`
@@ -506,10 +524,11 @@ function render() {
     const cur = ps.filter(x => !x.p.released), rel = ps.filter(x => x.p.released);
     if (team === c) { const ti = teamInfo(c); if (ti) s.appendChild(ti); }
     const gb = document.createElement("div"); gb.className = "grp-bar";
-    gb.innerHTML = `<select class="grp-sel${groupBy !== "none" ? " on" : ""}" aria-label="Group players"><option value="none">No grouping</option><option value="role">Group by role</option></select>`;
+    gb.innerHTML = `<select class="grp-sel${groupBy !== "none" ? " on" : ""}" aria-label="Group players"><option value="none">No grouping</option><option value="role">Group by role</option></select>` + (ps.some(x => x.p.new && !x.p.released) ? `<button type="button" class="new-tg${newOnly ? " on" : ""}" aria-pressed="${newOnly}">2027 Auction Buys <small>${ps.filter(x => x.p.new && !x.p.released).length}</small></button>` : "");
     const gs = gb.firstChild; gs.value = groupBy; gs.onchange = () => { groupBy = gs.value; render(); };
+    const nt = gb.querySelector(".new-tg"); if (nt) nt.onclick = () => { newOnly = !newOnly; render(); };
     s.appendChild(gb);
-    s.appendChild(mkGrid(cur));
+    s.appendChild(mkGrid(newOnly ? cur.filter(x => x.p.new) : cur));
     if (rel.length) {
       const d = document.createElement("details"); d.className = "rel"; d.open = !!q;
       d.innerHTML = `<summary>Released ahead of the 2027 auction <small>${rel.length}</small></summary>`;
