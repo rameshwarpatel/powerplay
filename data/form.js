@@ -503,6 +503,19 @@ window.IPL_FORM = {
  "Abhishek Sharma": {
   "bat": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 48,
+    "balls": 19,
+    "out": true,
+    "top": true
+   },
+   {
     "date": "2026-12-16",
     "format": "ODI",
     "competition": "Vijay Hazare Trophy 2026",
@@ -857,21 +870,21 @@ window.IPL_FORM = {
     "runs": 43,
     "balls": 24,
     "out": true
-   },
-   {
-    "date": "2026-07-01",
-    "format": "T20I",
-    "competition": "India tour of England 2026",
-    "venue": "Riverside Ground, Chester-le-Street",
-    "result": "no result",
-    "team": "India",
-    "opponent": "England",
-    "runs": 59,
-    "balls": 24,
-    "out": true
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 2,
+    "runs": 13,
+    "wkts": 0
+   },
    {
     "date": "2026-12-16",
     "format": "ODI",
@@ -1069,6 +1082,18 @@ window.IPL_FORM = {
  },
  "Ishan Kishan": {
   "bat": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 41,
+    "balls": 22,
+    "out": true
+   },
    {
     "date": "2026-12-16",
     "format": "ODI",
@@ -1432,18 +1457,6 @@ window.IPL_FORM = {
     "balls": 40,
     "out": true,
     "top": true
-   },
-   {
-    "date": "2026-07-01",
-    "format": "T20I",
-    "competition": "India tour of England 2026",
-    "venue": "Riverside Ground, Chester-le-Street",
-    "result": "no result",
-    "team": "India",
-    "opponent": "England",
-    "runs": 0,
-    "balls": 2,
-    "out": true
    }
   ],
   "bowl": [
@@ -8861,6 +8874,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "overs": 3,
+    "runs": 36,
+    "wkts": 1
+   },
+   {
     "date": "2026-10-29",
     "format": "ODI",
     "competition": "Pakistan ODI Tri-Series 2026/27",
@@ -9208,18 +9233,6 @@ window.IPL_FORM = {
     "overs": 2,
     "runs": 14,
     "wkts": 2
-   },
-   {
-    "date": "2026-03-28",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "M Chinnaswamy Stadium, Bengaluru",
-    "result": "Royal Challengers Bengaluru won by 6 wickets",
-    "team": "SRH",
-    "opponent": "RCB",
-    "overs": 2,
-    "runs": 35,
-    "wkts": 0
    }
   ]
  },
@@ -14343,6 +14356,18 @@ window.IPL_FORM = {
  "Tilak Varma": {
   "bat": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 21,
+    "balls": 22,
+    "out": true
+   },
+   {
     "date": "2026-12-16",
     "format": "ODI",
     "competition": "Vijay Hazare Trophy 2026",
@@ -14700,18 +14725,6 @@ window.IPL_FORM = {
     "balls": 46,
     "out": true,
     "top": true
-   },
-   {
-    "date": "2026-06-26",
-    "format": "T20I",
-    "competition": "India tour of Ireland 2026",
-    "venue": "Civil Service Cricket Club, Stormont, Belfast",
-    "result": "Ireland won by 34 runs",
-    "team": "India",
-    "opponent": "Ireland",
-    "runs": 19,
-    "balls": 21,
-    "out": true
    }
   ],
   "bowl": [
@@ -14780,6 +14793,18 @@ window.IPL_FORM = {
  },
  "Naman Dhir": {
   "bat": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 28,
+    "balls": 19,
+    "out": false
+   },
    {
     "date": "2026-12-16",
     "format": "ODI",
@@ -15129,21 +15154,21 @@ window.IPL_FORM = {
     "runs": 22,
     "balls": 17,
     "out": true
-   },
-   {
-    "date": "2026-04-23",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Wankhede Stadium, Mumbai",
-    "result": "Chennai Super Kings won by 103 runs",
-    "team": "MI",
-    "opponent": "CSK",
-    "runs": 0,
-    "balls": 3,
-    "out": true
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 1,
+    "runs": 15,
+    "wkts": 1
+   },
    {
     "date": "2026-12-16",
     "format": "ODI",
@@ -15989,6 +16014,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 4,
+    "runs": 20,
+    "wkts": 1
+   },
    {
     "date": "2026-12-19",
     "format": "ODI",
@@ -19521,6 +19558,18 @@ window.IPL_FORM = {
  "Shivam Dube": {
   "bat": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 2,
+    "balls": 5,
+    "out": false
+   },
+   {
     "date": "2026-12-14",
     "format": "ODI",
     "competition": "Vijay Hazare Trophy 2026",
@@ -19869,21 +19918,21 @@ window.IPL_FORM = {
     "runs": 21,
     "balls": 16,
     "out": true
-   },
-   {
-    "date": "2026-04-14",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "MA Chidambaram Stadium, Chennai",
-    "result": "Chennai Super Kings won by 32 runs",
-    "team": "CSK",
-    "opponent": "KKR",
-    "runs": 13,
-    "balls": 12,
-    "out": false
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 1,
+    "runs": 17,
+    "wkts": 0
+   },
    {
     "date": "2026-12-16",
     "format": "ODI",
@@ -24903,6 +24952,18 @@ window.IPL_FORM = {
  "Vaibhav Sooryavanshi": {
   "bat": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 23,
+    "balls": 9,
+    "out": true
+   },
+   {
     "date": "2026-12-19",
     "format": "ODI",
     "competition": "Vijay Hazare Trophy 2026",
@@ -25265,18 +25326,6 @@ window.IPL_FORM = {
     "opponent": "GT",
     "runs": 36,
     "balls": 16,
-    "out": true
-   },
-   {
-    "date": "2026-05-01",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Sawai Mansingh Stadium, Jaipur",
-    "result": "Delhi Capitals won by 7 wickets",
-    "team": "RR",
-    "opponent": "DC",
-    "runs": 4,
-    "balls": 2,
     "out": true
    }
   ],
@@ -29573,6 +29622,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 4,
+    "runs": 30,
+    "wkts": 0
+   },
+   {
     "date": "2026-12-13",
     "format": "ODI",
     "competition": "Sri Lanka tour of India 2026/27",
@@ -29925,18 +29986,6 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 43,
     "wkts": 1
-   },
-   {
-    "date": "2026-05-14",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
-    "result": "Mumbai Indians won by 6 wickets",
-    "team": "PBKS",
-    "opponent": "MI",
-    "overs": 4,
-    "runs": 29,
-    "wkts": 0
    }
   ]
  },
@@ -32942,6 +32991,18 @@ window.IPL_FORM = {
  "Shreyas Iyer": {
   "bat": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "runs": 2,
+    "balls": 3,
+    "out": true
+   },
+   {
     "date": "2026-12-02",
     "format": "T20",
     "competition": "Syed Mushtaq Ali Trophy 2026/27",
@@ -33295,19 +33356,6 @@ window.IPL_FORM = {
     "runs": 37,
     "balls": 22,
     "out": true
-   },
-   {
-    "date": "2026-07-01",
-    "format": "T20I",
-    "competition": "India tour of England 2026",
-    "venue": "Riverside Ground, Chester-le-Street",
-    "result": "no result",
-    "team": "India",
-    "opponent": "England",
-    "runs": 68,
-    "balls": 47,
-    "out": true,
-    "top": true
    }
   ],
   "bowl": []
@@ -41264,6 +41312,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 4,
+    "runs": 26,
+    "wkts": 4
+   },
+   {
     "date": "2026-12-16",
     "format": "ODI",
     "competition": "Vijay Hazare Trophy 2026",
@@ -41615,18 +41675,6 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 28,
     "wkts": 0
-   },
-   {
-    "date": "2026-06-26",
-    "format": "T20I",
-    "competition": "India tour of Ireland 2026",
-    "venue": "Civil Service Cricket Club, Stormont, Belfast",
-    "result": "Ireland won by 34 runs",
-    "team": "India",
-    "opponent": "Ireland",
-    "overs": 4,
-    "runs": 33,
-    "wkts": 2
    }
   ]
  },
@@ -42823,6 +42871,18 @@ window.IPL_FORM = {
  },
  "Pathum Nissanka": {
   "bat": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "runs": 1,
+    "balls": 5,
+    "out": true
+   },
    {
     "date": "2026-12-19",
     "format": "ODI",
@@ -44306,6 +44366,18 @@ window.IPL_FORM = {
   ],
   "bowl": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "India",
+    "opponent": "Sri Lanka",
+    "overs": 4,
+    "runs": 44,
+    "wkts": 1
+   },
+   {
     "date": "2026-12-16",
     "format": "ODI",
     "competition": "Vijay Hazare Trophy 2026",
@@ -44653,18 +44725,6 @@ window.IPL_FORM = {
     "overs": 4,
     "runs": 24,
     "wkts": 0
-   },
-   {
-    "date": "2026-04-22",
-    "format": "T20",
-    "competition": "Indian Premier League 2026",
-    "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
-    "result": "Rajasthan Royals won by 40 runs",
-    "team": "LSG",
-    "opponent": "RR",
-    "overs": 4,
-    "runs": 29,
-    "wkts": 2
    }
   ]
  },
@@ -54359,6 +54419,18 @@ window.IPL_FORM = {
  "Tim Seifert": {
   "bat": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Big Bash League 2026",
+    "venue": "Sydney Cricket Ground",
+    "result": "Renegades won by 25 runs",
+    "team": "Sydney Sixers",
+    "opponent": "Melbourne Renegades",
+    "runs": 12,
+    "balls": 7,
+    "out": true
+   },
+   {
     "date": "2026-12-19",
     "format": "T20",
     "competition": "Big Bash League 2026/27",
@@ -63927,6 +63999,18 @@ window.IPL_FORM = {
  "Dasun Shanaka": {
   "bat": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "runs": 9,
+    "balls": 11,
+    "out": true
+   },
+   {
     "date": "2026-12-19",
     "format": "ODI",
     "competition": "Sri Lanka tour of India 2026/27",
@@ -64231,6 +64315,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "overs": 1,
+    "runs": 5,
+    "wkts": 1
+   },
    {
     "date": "2026-12-19",
     "format": "ODI",
@@ -65246,6 +65342,18 @@ window.IPL_FORM = {
  "Ben Dwarshuis": {
   "bat": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Big Bash League 2026",
+    "venue": "Sydney Cricket Ground",
+    "result": "Renegades won by 25 runs",
+    "team": "Sydney Sixers",
+    "opponent": "Melbourne Renegades",
+    "runs": 11,
+    "balls": 7,
+    "out": true
+   },
+   {
     "date": "2026-12-19",
     "format": "T20",
     "competition": "Big Bash League 2026/27",
@@ -65357,6 +65465,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Big Bash League 2026",
+    "venue": "Sydney Cricket Ground",
+    "result": "Renegades won by 25 runs",
+    "team": "Sydney Sixers",
+    "opponent": "Melbourne Renegades",
+    "overs": 4,
+    "runs": 48,
+    "wkts": 4
+   },
    {
     "date": "2026-12-19",
     "format": "T20",
@@ -68974,6 +69094,19 @@ window.IPL_FORM = {
  "Kamindu Mendis": {
   "bat": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "runs": 58,
+    "balls": 26,
+    "out": true,
+    "top": true
+   },
+   {
     "date": "2026-12-19",
     "format": "ODI",
     "competition": "Sri Lanka tour of India 2026/27",
@@ -69334,21 +69467,21 @@ window.IPL_FORM = {
     "balls": 39,
     "out": true,
     "top": true
-   },
-   {
-    "date": "2026-06-03",
-    "format": "ODI",
-    "competition": "Sri Lanka tour of West Indies 2026",
-    "venue": "Sabina Park, Kingston",
-    "result": "Sri Lanka won by 41 runs",
-    "team": "Sri Lanka",
-    "opponent": "West Indies",
-    "runs": 12,
-    "balls": 21,
-    "out": true
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "overs": 0.3,
+    "runs": 11,
+    "wkts": 0
+   },
    {
     "date": "2026-10-22",
     "format": "ODI",
@@ -70514,6 +70647,18 @@ window.IPL_FORM = {
  "Jack Edwards": {
   "bat": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Big Bash League 2026",
+    "venue": "Sydney Cricket Ground",
+    "result": "Renegades won by 25 runs",
+    "team": "Sydney Sixers",
+    "opponent": "Melbourne Renegades",
+    "runs": 7,
+    "balls": 8,
+    "out": true
+   },
+   {
     "date": "2026-12-19",
     "format": "T20",
     "competition": "Big Bash League 2026/27",
@@ -70636,6 +70781,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Big Bash League 2026",
+    "venue": "Sydney Cricket Ground",
+    "result": "Renegades won by 25 runs",
+    "team": "Sydney Sixers",
+    "opponent": "Melbourne Renegades",
+    "overs": 4,
+    "runs": 40,
+    "wkts": 2
+   },
    {
     "date": "2026-12-19",
     "format": "T20",
@@ -76906,6 +77063,19 @@ window.IPL_FORM = {
  },
  "Jake Fraser-McGurk": {
   "bat": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Big Bash League 2026",
+    "venue": "Sydney Cricket Ground",
+    "result": "Renegades won by 25 runs",
+    "team": "Melbourne Renegades",
+    "opponent": "Sydney Sixers",
+    "runs": 136,
+    "balls": 50,
+    "out": true,
+    "top": true
+   },
    {
     "date": "2026-12-12",
     "format": "T20",
@@ -90432,6 +90602,18 @@ window.IPL_FORM = {
  "Jonny Bairstow": {
   "bat": [
    {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Big Bash League 2026",
+    "venue": "Sydney Cricket Ground",
+    "result": "Renegades won by 25 runs",
+    "team": "Melbourne Renegades",
+    "opponent": "Sydney Sixers",
+    "runs": 4,
+    "balls": 5,
+    "out": true
+   },
+   {
     "date": "2026-12-12",
     "format": "T20",
     "competition": "Big Bash League 2026/27",
@@ -91398,6 +91580,18 @@ window.IPL_FORM = {
    }
   ],
   "bowl": [
+   {
+    "date": "2026-12-22",
+    "format": "T20",
+    "competition": "Sri Lanka in India 2026",
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "result": "India won by 5 wickets (with 21 balls remaining)",
+    "team": "Sri Lanka",
+    "opponent": "India",
+    "overs": 4,
+    "runs": 31,
+    "wkts": 0
+   },
    {
     "date": "2026-10-13",
     "format": "T20I",
@@ -93596,6 +93790,6 @@ window.IPL_FORM = {
   "bowl": []
  }
 };
-window.IPL_FORM_META = {"updated": "2026-12-22", "since": "2026-03-28", "matches": 1559, "players": 329};
+window.IPL_FORM_META = {"updated": "2026-12-22", "since": "2026-03-28", "matches": 1563, "players": 329};
 window.IPL_LAST = {"season":"","stats":{},"matches":{}};
 window.IPL_CRICINFO = {"Abdul Samad":"1175485","Abhilash Shetty":"1155401","Abhinandan Singh":"1449085","Abhishek Porel":"1277545","Abhishek Sharma":"1070183","Adam Milne":"450860","Aiden Markram":"600498","Ajay Mandal":"1059570","Ajinkya Rahane":"277916","Akash Deep":"1176959","Akash Madhwal":"1206039","Akash Singh":"1175458","Akeal Hosein":"530812","Akshat Raghuwanshi":"1300795","Allah Ghazanfar":"1326798","Aman Hakim Khan":"1254269","Amit Kumar":"1512257","Angkrish Raghuvanshi":"1292495","Aniket Verma":"1409976","Anrich Nortje":"481979","Anshul Kamboj":"1175428","Anuj Rawat":"1123073","Anukul Roy":"1079839","Arjun Tendulkar":"1148776","Arshdeep Singh":"1125976","Arshin Kulkarni":"1403153","Aryaman Singh":"1319150","Ashok Sharma":"1299879","Ashutosh Sharma":"1131978","Ashwani Kumar":"1209126","Ashwin Hebbar":"801019","Atharva Ankolekar":"1175467","Auqib Nabi":"1159732","Avesh Khan":"694211","Axar Patel":"554691","Ayush Badoni":"1151270","Ayush Mhatre":"1452455","Azmatullah Omarzai":"819429","Badal Rawat":"1562294","Bailapudi Yeswanth":"1441778","Ben Duckett":"521637","Ben Dwarshuis":"679567","Ben Stokes":"311158","Bhuvneshwar Kumar":"326016","Blessing Muzarabani":"827051","Brijesh Sharma":"1515046","Cameron Green":"1076713","Connor Esterhuizen":"1070997","Cooper Connolly":"1210488","Corbin Bosch":"594322","Dan Lawrence":"641423","Danish Malewar":"1421992","Dasun Shanaka":"437316","David Miller":"321777","David Payne":"362710","Deepak Chahar":"447261","Devdutt Padikkal":"1119026","Dewald Brevis":"1070665","Dhruv Jurel":"1175488","Digvesh Rathi":"1460529","Dilshan Madushanka":"793007","Divyansh Joshi":"1207296","Donovan Ferreira":"698315","Dushmantha Chameera":"552152","Emanjot Chahal":"1454587","Eshan Malinga":"1306214","Finn Allen":"959759","George Linde":"481875","Gerald Coetzee":"596010","Glenn Phillips":"823509","Gurjapneet Singh":"1269869","Gurnoor Singh Brar":"1287033","Hardik Pandya":"625371","Harpreet Brar":"1168641","Harsh Dubey":"1216159","Harshal Patel":"390481","Harshit Rana":"1312645","Heinrich Klaasen":"436757","Himmat Singh":"805235","Ishan Kishan":"720471","Ishant Sharma":"236779","Jack Edwards":"1088610","Jacob Bethell":"1194959","Jacob Duffy":"547766","James Coles":"1231590","Jamie Overton":"510530","Jason Holder":"391485","Jasprit Bumrah":"625383","Jayant Yadav":"447587","Jaydev Unadkat":"390484","Jhathavedh Subramanyan":"919531","Jitesh Sharma":"721867","Jofra Archer":"669855","Jordan Cox":"1112537","Jos Buttler":"308967","Josh Hazlewood":"288284","Josh Inglis":"662235","KL Rahul":"422108","Kagiso Rabada":"550215","Kamindu Mendis":"784373","Kanishk Chouhan":"1490396","Kartik Chadha":"1460378","Kartik Sharma":"1459392","Kartik Tyagi":"1122918","Kartik Yadav":"1449094","Karun Nair":"398439","Keshav Maharaj":"267724","Khaleel Ahmed":"942645","Kodimela Himateja":"1454578","Krains Fuletra":"1467631","Krish Bhagat":"1454586","Krunal Pandya":"471342","Kuldeep Yadav":"559235","Kulwant Khejroliya":"1083033","Kumar Kushagra":"1207295","Kwena Maphaka":"1294342","Kyle Jamieson":"625960","Lhuan-dre Pretorius":"1385640","Liam Livingstone":"403902","Lockie Ferguson":"493773","Luke Wood":"573170","Lungi Ngidi":"542023","Luvnith Sisodia":"1155253","Madhav Tiwari":"1460385","Mahipal Lomror":"853265","Mahli Beardman":"1393948","Manav Suthar":"1175426","Mangesh Yadav":"1515303","Manimaran Siddharth":"1151286","Manish Pandey":"290630","Manvanth Kumar":"1392186","Marco Jansen":"696401","Marcus Stoinis":"325012","Matheesha Pathirana":"1194795","Matt Henry":"506612","Matthew Breetzke":"595267","Matthew Short":"605575","Mayank Markande":"1081442","Mayank Rawat":"1079847","Mayank Yadav":"1292563","Md Kounain Quraishi":"1512254","Mitchell Marsh":"272450","Mitchell Owen":"1213979","Mitchell Santner":"502714","Mitchell Starc":"311592","Mohammad Izhar":"1512648","Mohammed Shami":"481896","Mohammed Siraj":"940973","Mohd Arshad Khan":"1244751","Mohsin Khan":"1132005","Mukesh Choudhary":"1125688","Mukesh Kumar":"926851","Mukul Choudhary":"1354217","Musheer Khan":"1316430","Mustafizur Rahman":"330902","Nahid Rana":"1210511","Naman Dhir":"1287032","Nandre Burger":"971349","Nathan Ellis":"826915","Nathan Smith":"959771","Navdeep Saini":"700167","Nehal Wadhera":"1151273","Nicholas Pooran":"604302","Nikhil Chaudhary":"1079380","Nishant Sindhu":"1292506","Nitish Kumar Reddy":"1175496","Nitish Rana":"604527","Noor Ahmad":"1182529","Nuwan Thushara":"955235","Pat Cummins":"489889","Pathum Nissanka":"1028655","Paul Walter":"909225","Phil Salt":"669365","Prabhsimran Singh":"1161024","Praful Hinge":"1216167","Prashant Solanki":"1252337","Prashant Veer":"1403197","Prasidh Krishna":"917159","Pratyush Kumar":"1540626","Praveen Dubey":"777515","Prince Yadav":"1350768","Prithvi Shaw":"1070168","Priyansh Arya":"1175456","Pukhraj Mann":"1299843","Quinton de Kock":"379143","Rachin Ravindra":"959767","Raghu Sharma":"1122621","Rahul Chahar":"1064812","Rahul Tewatia":"423838","Rahul Tripathi":"446763","Raj Angad Bawa":"1292502","Raj Limbani":"1410814","Rajat Patidar":"823703","Ramakrishna Ghosh":"1339053","Ramandeep Singh":"1079470","Rashid Khan":"793463","Rasikh Salam":"1161489","Ravi Bishnoi":"1175441","Ravi Singh":"1461577","Ravindra Jadeja":"234675","Rehan Ahmed":"1263691","Richard Gleeson":"473191","Rinku Singh":"723105","Rishabh Pant":"931581","Riyan Parag":"1079434","Robin Minz":"1350762","Rohit Sharma":"34102","Romario Shepherd":"677077","Rovman Powell":"820351","Ruchit Ahir":"1395884","Ruturaj Gaikwad":"1060380","Ryan Rickelton":"605661","SDNV Prasad":"1441764","Sahil Parakh":"1451028","Sai Kishore":"1048739","Sai Sudharsan":"1151288","Sairaj Patil":"1079560","Sakib Hussain":"1340422","Salil Arora":"1199281","Sam Curran":"662973","Samant Jakhar":"1512662","Sameer Rizvi":"1175489","Sandeep Sharma":"438362","Sanju Samson":"425943","Sarfaraz Khan":"642525","Sarthak Ranjan":"956405","Saurabh Dubey":"1206492","Shahbaz Ahmed":"1159711","Shahrukh Khan":"719719","Shai Hope":"581379","Shamar Joseph":"1356971","Shardul Thakur":"475281","Shashank Singh":"377534","Sherfane Rutherford":"914541","Shimron Hetmyer":"670025","Shivam Dube":"714451","Shivam Mavi":"1079848","Shivang Kumar":"1512089","Shreyas Iyer":"642519","Shubham Dubey":"1252585","Shubman Gill":"1070173","Smaran Ravichandran":"1327722","Sonny Baker":"1191192","Spencer Johnson":"1123718","Sukhdeep Singh Bajwa":"1319155","Sunil Narine":"230558","Suryakumar Yadav":"446507","Suryansh Shedge":"1339698","Sushant Mishra":"1175457","Suyash Sharma":"1350792","T Natarajan":"802575","Tejasvi Dahiya":"1460372","Tilak Varma":"1170265","Tim David":"892749","Tim Seifert":"625964","Tom Banton":"877051","Tom Curran":"550235","Travis Head":"530011","Trent Boult":"277912","Tripurana Vijay":"1292527","Tristan Stubbs":"595978","Tushar Deshpande":"822553","Uday Saharan":"1292511","Umran Malik":"1246528","Urvil Patel":"1131570","Vaibhav Arora":"1209292","Vaibhav Sooryavanshi":"1408688","Varun Chakravarthy":"1108375","Venkatesh Iyer":"851403","Vicky Ostwal":"1292520","Vignesh Puthur":"1460388","Vihaan Malhotra":"1354132","Vijaykumar Vyshak":"777815","Vikalp Tiwari":"1490397","Vipraj Nigam":"1449074","Virat Kohli":"253802","Vishnu Vinod":"732293","Vivek Shelar":"1518676","Wanindu Hasaranga":"784379","Washington Sundar":"719715","Will Jacks":"897549","Xavier Bartlett":"1050545","Yash Dayal":"1159720","Yash Punja":"1515186","Yash Rathod":"1151269","Yash Thakur":"1070196","Yashasvi Jaiswal":"1151278","Yudhvir Singh":"1206052","Yuzvendra Chahal":"430246","Zak Foulkes":"1202098","Zeeshan Ansari":"942371"};
